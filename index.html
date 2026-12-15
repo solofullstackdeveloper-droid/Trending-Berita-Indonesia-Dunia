@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trending Berita Indonesia &amp; Dunia</title>
-<meta name="generator" content="SAQEEF.Tech — Trending Berita Indonesia &amp; Dunia v1.0.0">
+<meta name="generator" content="SAQEEF.Tech — Trending Berita Indonesia &amp; Dunia v1.0.1">
+<meta name="theme-color" content="#ffffff">
+<script>try{var t=localStorage.getItem('tb-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -13,63 +15,95 @@
    PICTURE: a force-directed spider of topics, sized by coverage, threaded by relation.
    COLOUR and TYPE: white / black / concrete planes, safety yellow only for the selected thread; three data hues = the three sorotan; Hanken Grotesk.
    LAYOUT: title + 4 figure tiles, controls in one row, graph + detail panel, ranked list and table below. */
-:root{color-scheme:light dark;
- --bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededeb);--mute:light-dark(#5e5e5a,#a3a39e);
- --plane:light-dark(#d8d8d4,#2b2b29);--plane2:light-dark(#efefec,#232321);--rule:light-dark(#c4c4bf,#3a3a37);
+:root{color-scheme:light;
+ --bg:#ffffff;--ink:#111111;--mute:#5e5e5a;--plane:#d8d8d4;--plane2:#efefec;--rule:#c4c4bf;
  --hi:#ffe600;--hiInk:#111;
- --s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s0:light-dark(#9a9a95,#6f6f6a);
- --up:light-dark(#0a7a34,#4cc47a);--down:light-dark(#c8322f,#f07572)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+ --s1:#257de0;--s2:#f47230;--s3:#00b894;--s0:#9a9a95;--up:#0a7a34;--down:#c8322f;
+ --shadow:0 -10px 34px rgba(0,0,0,.18);--top:56px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+ --bg:#1a1a19;--ink:#ededeb;--mute:#a3a39e;--plane:#2b2b29;--plane2:#232321;--rule:#3a3a37;
+ --s1:#338ced;--s2:#e76624;--s3:#00a888;--s0:#6f6f6a;--up:#4cc47a;--down:#f07572;--shadow:0 -10px 34px rgba(0,0,0,.6)}}
+:root[data-theme=dark]{color-scheme:dark;
+ --bg:#1a1a19;--ink:#ededeb;--mute:#a3a39e;--plane:#2b2b29;--plane2:#232321;--rule:#3a3a37;
+ --s1:#338ced;--s2:#e76624;--s3:#00a888;--s0:#6f6f6a;--up:#4cc47a;--down:#f07572;--shadow:0 -10px 34px rgba(0,0,0,.6)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(22px,3.4vw,48px) max(5vw,16px)}
+html{scroll-padding-top:calc(var(--top) + 12px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;transition:background-color .2s,color .2s}
+.band{padding:clamp(18px,3vw,40px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-size:clamp(28px,3.6vw,44px);line-height:1.08;font-weight:600;margin:6px 0 10px;text-wrap:balance;max-width:24ch}
-.dek{color:var(--mute);max-width:68ch;margin:0}
-.brand{font-size:15px;font-weight:700;letter-spacing:.02em;margin:0 0 10px;display:flex;align-items:center;gap:8px}.brand:before{content:"";width:12px;height:12px;background:var(--hi);display:inline-block}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:40;padding:0 max(5vw,16px);background:var(--bg);background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:var(--top)}
+.brand{font-size:15px;font-weight:700;letter-spacing:.02em;margin:0;display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand:before{content:"";width:12px;height:12px;background:var(--hi);display:inline-block;flex:none}
+.theme{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:2px;flex:none}
+.theme button{font:inherit;font-size:13px;font-weight:600;border:0;background:none;color:var(--mute);min-height:36px;min-width:36px;padding:0 12px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.theme button:hover{color:var(--ink)}
+.theme button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.theme svg{width:16px;height:16px;flex:none}
+/* header */
+h1{font-size:clamp(24px,2.6vw,34px);line-height:1.12;font-weight:600;margin:8px 0 10px;text-wrap:balance;max-width:36ch}
+#refs a,#radarList a{color:var(--ink)}
+.dek{color:var(--mute);max-width:72ch;margin:0}
 .foot{margin-top:28px;padding-top:14px;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute)}.foot b{color:var(--ink)}
-.meta{font-size:13px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.meta{font-size:13px;color:var(--mute);display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center}
 .stamp{background:var(--hi);color:var(--hiInk);padding:2px 8px;font-weight:600}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--rule);margin-top:22px;border:2px solid var(--rule)}
-.tile{background:var(--bg);padding:14px 16px;text-decoration:none;color:inherit;display:block}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--rule);margin-top:20px;border:2px solid var(--rule)}
+.tile{background:var(--bg);padding:12px 16px;text-decoration:none;color:inherit;display:block}
 .tile:hover{background:var(--plane2)}
-.tile b{display:block;font-size:13px;font-weight:500;color:var(--mute)}
-.tile .v{display:block;font-size:clamp(22px,2.4vw,30px);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tile b{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:500;color:var(--mute)}
+.tile b i{font-style:normal;opacity:.7}
+.tile .v{display:block;font-size:clamp(20px,2.2vw,28px);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis}
 .tile .v small{font-size:13px;color:var(--mute);font-weight:500}
 .tile .c{display:block;font-size:13px;font-weight:600}.c.down{color:var(--down)}.c.up{color:var(--up)}.c.flat{color:var(--mute)}
-.tile .n{display:block;font-size:13px;color:var(--mute)}
-.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:14px 0;border-bottom:2px solid var(--ink)}
+.tile .n{font-size:13px;line-height:1.45;color:var(--mute);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px}
+/* controls */
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:flex-end;padding:12px 0;border-bottom:2px solid var(--ink)}
 .seg{display:flex;flex-wrap:wrap;gap:4px}
-.seg button{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.seg button{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:none}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.seg button:focus-visible,input:focus-visible,.tile:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,.tile:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 .lbl{font-size:13px;color:var(--mute)}
-input[type=search]{font:inherit;font-size:16px;min-height:40px;padding:6px 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);width:min(260px,100%)}
-.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0;border-bottom:2px solid var(--ink)}
-.fig{position:relative;min-height:620px;background:var(--plane2);overflow:hidden;touch-action:none}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);padding:10px 0}
-g.n:focus{outline:none}g.n:focus-visible .halo{stroke:var(--hi)}
+input[type=search],select{font:inherit;font-size:16px;min-height:40px;padding:6px 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);width:min(260px,100%)}
+.legendbox summary{font-size:13px;color:var(--mute);min-height:38px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);padding:2px 0 10px}
 .legend span{display:flex;align-items:center;gap:8px}
 .ring{width:10px;height:10px;border-radius:50%;border:2px dashed var(--ink);display:inline-block}
 .solid{width:10px;height:10px;border-radius:50%;background:var(--ink);display:inline-block}
+/* graph + panel */
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0;border-bottom:2px solid var(--ink)}
+.fig{position:relative;height:640px;background:var(--plane2);overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.fig.locked svg,.fig.locked g.n{touch-action:pan-y!important}
+g.n:focus{outline:none}g.n:focus-visible .halo{stroke:var(--hi)}
 .zoom{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:4px}
-.zoom button{width:40px;height:40px;font:600 18px "Hanken Grotesk",sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
-.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;font-size:13px;max-width:260px;opacity:0;transition:opacity .12s}
-aside{padding:20px;border-left:2px solid var(--ink);max-height:620px;overflow:auto}
-aside h2{font-size:22px;line-height:1.15;margin:4px 0 8px;font-weight:600}
-aside .tag{font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-aside p{margin:10px 0}
-aside ul{padding-left:18px;margin:6px 0}aside li{margin:6px 0}
-aside a{color:var(--ink)}
+.zoom button{width:40px;height:40px;font:600 18px "Hanken Grotesk",sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.zoom button svg{width:18px;height:18px}
+#zlock{display:none}#zlock[aria-pressed=true]{background:var(--hi);color:var(--hiInk);border-color:var(--hi)}
+@media(pointer:coarse){#zlock{display:flex}}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;font-size:13px;max-width:280px;opacity:0;transition:opacity .12s;z-index:2}
+.hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:7px 14px;font-size:13px;border-radius:999px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:calc(100% - 28px);text-align:center;z-index:2}
+.hint.on{opacity:.94}
+aside{padding:20px;border-left:2px solid var(--ink);max-height:640px;overflow:auto}
+aside h2,.sheet h2{font-size:22px;line-height:1.15;margin:4px 0 8px;font-weight:600}
+.tag{font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+aside p,.sheet p{margin:10px 0}
+aside ul,.sheet ul{padding-left:18px;margin:6px 0}aside li,.sheet li{margin:6px 0}
+aside a,.sheet a{color:var(--ink)}
 .rel{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.rel button{font:inherit;font-size:13px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:4px 10px;min-height:32px;cursor:pointer;text-align:left}
-.score{display:flex;gap:10px;align-items:center;font-size:14px;margin:8px 0 12px;padding:10px;background:var(--plane2)}.score b{font-size:20px}.score small{color:var(--mute)}.score .tot{background:var(--hi);color:var(--hiInk);padding:4px 8px}.score .tot small{color:var(--hiInk)}
-.tier{display:inline-block;min-width:24px;text-align:center;font-weight:700;font-size:13px;padding:1px 6px;border:1px solid var(--ink)}.tA{background:var(--ink);color:var(--bg)}.tC{border-style:dashed;color:var(--mute)}
-.refs-old{columns:2 320px;column-gap:32px;font-size:14px}.refs section{break-inside:avoid;margin-bottom:14px}.refs h4{margin:0 0 4px;font-size:15px}.refs ol{margin:0;padding-left:20px}.refs li{margin:2px 0}.refs a{color:var(--ink)}
+.rel button{font:inherit;font-size:13px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:4px 10px;min-height:36px;cursor:pointer;text-align:left}
+.btn{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);min-height:40px;padding:6px 14px;cursor:pointer}
+.score{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;margin:8px 0 12px;padding:10px;background:var(--plane2)}.score b{font-size:20px}.score small{color:var(--mute)}.score .tot{background:var(--hi);color:var(--hiInk);padding:4px 8px}.score .tot small{color:var(--hiInk)}
+.top-item{all:unset;cursor:pointer;font-weight:600;display:inline-flex;gap:8px;align-items:baseline}.top-item .dot{transform:translateY(-1px)}
+.top-item:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+/* bottom sheet (mobile) */
+.scrim,.sheet,.grab,.sheet-x{display:none}
+@keyframes up{from{transform:translateY(40px);opacity:.3}to{transform:none;opacity:1}}
+/* lists + tables */
 .rank{display:grid;gap:6px;margin-top:10px}
-.row{display:grid;grid-template-columns:1.4em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px;cursor:pointer;background:none;border:0;color:inherit;font-family:inherit;text-align:left;padding:2px 0}
+.row{display:grid;grid-template-columns:1.6em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px;cursor:pointer;background:none;border:0;color:inherit;font-family:inherit;text-align:left;padding:4px 0;min-height:40px}
+.row:hover .lab{text-decoration:underline}
 .row .bar{height:8px;border-radius:0 4px 4px 0;margin-top:3px}
 .row .num{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
 .below{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
@@ -78,20 +112,51 @@ table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font-weight:600;border-bottom:2px solid var(--ink)}
 td.r{text-align:right;font-variant-numeric:tabular-nums}
-details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
+details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center;gap:8px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"▸";font-size:12px;transition:transform .15s}
+details[open]>summary:before{transform:rotate(90deg)}
 .note{font-size:13px;color:var(--mute);max-width:80ch}
 .scroll{overflow-x:auto}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}aside{border-left:0;border-top:2px solid var(--ink);max-height:none}.below{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{min-height:640px}
- table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
-@media(prefers-reduced-motion:reduce){.tip{transition:none}}
+.more{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+/* tablet */
+@media(max-width:1100px){.main{grid-template-columns:minmax(0,1fr)}.fig{height:560px;height:min(66svh,580px)}aside{border-left:0;border-top:2px solid var(--ink);max-height:none}}
+@media(max-width:760px){.below{grid-template-columns:minmax(0,1fr);gap:28px}}
+/* mobile */
+@media(max-width:600px){
+ :root{--top:52px}
+ .theme button span{display:none}.theme button{padding:0 9px}
+ .brand .long{display:none}
+ h1{font-size:23px}.dek{font-size:15px}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{padding:10px 12px}.tile .n{display:none}.tile .v{font-size:21px}
+ .controls{gap:10px}.controls>div{width:100%}
+ .seg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(-1 * max(5vw,16px));padding-right:16px}.seg::-webkit-scrollbar{display:none}
+ input[type=search],select{width:100%}
+ .fig{height:min(64svh,500px)}
+ aside{padding:18px 0}
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}
+ body.sheet-open .scrim{display:block;position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.4)}
+ body.sheet-open .sheet{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;max-height:80svh;overflow:auto;overscroll-behavior:contain;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:var(--shadow);padding:6px 18px calc(18px + env(safe-area-inset-bottom));animation:up .22s ease-out}
+ .sheet .grab{display:block;width:44px;height:5px;border-radius:3px;background:var(--rule);margin:4px auto 6px}
+ .sheet .sheet-x{display:flex;position:sticky;top:0;margin-left:auto;margin-bottom:-36px;width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:18px;align-items:center;justify-content:center;cursor:pointer;z-index:1}
+}
+@media(prefers-reduced-motion:reduce){.tip,.hint,body{transition:none}body.sheet-open .sheet{animation:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<div class="topbar">
+ <div class="wrap">
+  <p class="brand">Trending Berita <span class="long">Indonesia &amp; Dunia</span></p>
+  <div class="theme" id="theme" role="group" aria-label="Mode baca">
+   <button data-t="auto" aria-pressed="true" title="Ikuti pengaturan perangkat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span>Otomatis</span></button>
+   <button data-t="light" aria-pressed="false" title="Mode terang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Terang</span></button>
+   <button data-t="dark" aria-pressed="false" title="Mode gelap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><span>Gelap</span></button>
+  </div>
+ </div>
+</div>
 <header class="band" style="padding-bottom:0">
  <div class="wrap">
-  <p class="brand">Trending Berita Indonesia &amp; Dunia</p>
   <div class="meta"><span class="stamp" id="stamp">Memuat data…</span><span id="window"></span></div>
   <h1 id="headline">Jaringan topik berita Indonesia dan dunia</h1>
   <p class="dek" id="dek">Ukuran simpul menunjukkan bobot pemberitaan, garis menunjukkan topik yang saling terkait.</p>
@@ -113,6 +178,7 @@ details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;alig
     <button data-v="energi" aria-pressed="false"><span class="dot" style="background:var(--s3)"></span>Energi, Migas &amp; EPC</button></div></div>
    <div><label class="lbl" for="q">Cari topik</label><br><input type="search" id="q" placeholder="mis. rupiah, LNG, MPR"></div>
   </div>
+  <details class="legendbox" id="legendbox"><summary>Keterangan warna &amp; garis</summary>
   <div class="legend" id="legend">
      <span><i class="dot" style="background:var(--s1)"></i>Politik &amp; Kebijakan</span>
      <span><i class="dot" style="background:var(--s2)"></i>Ekonomi &amp; Pasar</span>
@@ -120,12 +186,13 @@ details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;alig
      <span><i class="dot" style="background:var(--s0)"></i>Sosial, teknologi, lainnya</span>
      <span><i class="solid"></i>Indonesia &nbsp;<i class="ring"></i>Dunia</span>
      <span>━ dibahas dalam artikel yang sama &nbsp;┄ aktor/entitas sama</span>
-    </div>
+    </div></details>
   <div class="main">
    <div class="fig" id="fig">
     <svg id="svg" role="img" aria-label="Grafik jaringan topik berita"></svg>
-    <div class="zoom"><button id="zin" aria-label="Perbesar">+</button><button id="zout" aria-label="Perkecil">−</button><button id="zfit" aria-label="Pas layar">⤢</button></div>
+    <div class="zoom"><button id="zlock" aria-pressed="false" aria-label="Jelajahi grafik: geser dan zoom dengan jari" title="Jelajahi grafik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></svg></button><button id="zin" aria-label="Perbesar">+</button><button id="zout" aria-label="Perkecil">−</button><button id="zfit" aria-label="Pas layar">⤢</button></div>
     <div class="tip" id="tip"></div>
+    <div class="hint" id="hint" aria-live="polite"></div>
    </div>
    <aside id="panel" aria-live="polite"></aside>
   </div>
@@ -158,9 +225,12 @@ details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;alig
   <p class="note" id="refstat"></p>
   <div class="controls" style="border:0;padding:6px 0"><div><label class="lbl" for="outf">Media</label><br><select id="outf" style="font:inherit;font-size:16px;min-height:40px;padding:6px 10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)"><option value="all">Semua media</option></select></div><div><label class="lbl" for="refq">Cari judul/topik</label><br><input type="search" id="refq"></div><span class="lbl" id="refn"></span></div>
   <div class="scroll"><table class="stack" id="refs"><thead><tr><th>No</th><th>Media</th><th>Judul artikel</th><th>Topik</th></tr></thead><tbody></tbody></table></div>
-  <footer class="foot"><span>Dikembangkan oleh <b>SAQEEF.Tech®</b></span><span>Version <b id="appver">1.0.0</b></span><span id="datadate">Data –</span><span>Periksa sumber asli untuk keputusan penting.</span></footer>
+  <div class="more" id="refmore"></div>
+  <footer class="foot"><span>Dikembangkan oleh <b>SAQEEF.Tech®</b></span><span>Version <b id="appver">1.0.1</b></span><span id="datadate">Data –</span><span>Periksa sumber asli untuk keputusan penting.</span></footer>
  </div>
 </section>
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Detail topik"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
@@ -173,6 +243,19 @@ const gVar={politik:'--s1',ekonomi:'--s2',energi:'--s3',umum:'--s0'};
 const gName={politik:'Politik & Kebijakan',ekonomi:'Ekonomi & Pasar',energi:'Energi & Migas',umum:'Lainnya'};
 const scopeName={id:'Indonesia',world:'Dunia'};
 let D,nodes,links,catName={},state={scope:'all',focus:'all',q:'',sel:null},sim,zoom,gRoot,nodeSel,linkSel,labelSel,colors={};
+const mqMobile=matchMedia('(max-width: 600px)'),coarse=matchMedia('(pointer: coarse)').matches;
+let explore=!coarse;
+// Short graph label: text before ":" or ";", max ~32 characters, cut at a word boundary
+function shortLabel(s){s=String(s||'');let t=s.split(/[:;]/)[0].trim();if(t.length<8)t=s;if(t.length>32){t=t.slice(0,32);const i=t.lastIndexOf(' ');t=(i>18?t.slice(0,i):t).replace(/[,.\s-]+$/,'')+'…'}return t}
+// Reading mode: auto / light / dark, remembered per browser
+function applyTheme(t){const r=document.documentElement;if(t==='light'||t==='dark')r.dataset.theme=t;else delete r.dataset.theme;
+ document.querySelectorAll('#theme button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===(t==='light'||t==='dark'?t:'auto'))));
+ try{t==='light'||t==='dark'?localStorage.setItem('tb-theme',t):localStorage.removeItem('tb-theme')}catch(e){}
+ const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.body).backgroundColor}
+document.querySelectorAll('#theme button').forEach(b=>b.onclick=()=>applyTheme(b.dataset.t));
+applyTheme(document.documentElement.dataset.theme||'auto');
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.body).backgroundColor});
+let hintT;function hint(msg,ms=2600){const h=$('#hint');h.textContent=msg;h.classList.add('on');clearTimeout(hintT);hintT=setTimeout(()=>h.classList.remove('on'),ms)}
 
 function readColors(){const cs=getComputedStyle(document.documentElement);for(const k in gVar)colors[k]=cs.getPropertyValue(gVar[k]).trim()||'#888';
  colors.ink=cs.getPropertyValue('--ink').trim();colors.bg=cs.getPropertyValue('--bg').trim();colors.rule=cs.getPropertyValue('--rule').trim();colors.mute=cs.getPropertyValue('--mute').trim();}
@@ -186,8 +269,8 @@ function init(d){
  D=d;d.categories.forEach(c=>catName[c.id]=c.label);
  $('#stamp').textContent='Diperbarui '+d.updatedLabel;$('#datadate').textContent='Data '+String(d.updatedLabel||'').split(' · ')[0].replace(/^[^,]+,\s*/,'');$('#window').textContent=d.window||'';
  if(d.headline)$('#headline').textContent=d.headline;if(d.dek)$('#dek').textContent=d.dek;
- $('#tiles').innerHTML=(d.metrics||[]).map(m=>`<a class="tile" href="${esc(safeUrl(m.src))}" target="_blank" rel="noopener"><b>${esc(m.label)}</b><span class="v">${esc(m.value)}<small>${esc(m.unit)}</small></span><span class="c ${esc(m.dir)}">${m.dir==='down'?'▼ ':m.dir==='up'?'▲ ':''}${esc(m.change)}</span><span class="n">${esc(m.note)}</span></a>`).join('');
- nodes=d.nodes.map(n=>({...n,group:n.group||(n.focus&&n.focus[0])||'umum',r:6+n.w*2.4,sources:n.articles||[]}));
+ $('#tiles').innerHTML=(d.metrics||[]).map(m=>`<a class="tile" href="${esc(safeUrl(m.src))}" target="_blank" rel="noopener" title="${esc(m.note)} — buka sumber"><b>${esc(m.label)}<i aria-hidden="true">↗</i></b><span class="v">${esc(m.value)}<small>${esc(m.unit)}</small></span><span class="c ${esc(m.dir)}">${m.dir==='down'?'▼ ':m.dir==='up'?'▲ ':''}${esc(m.change)}</span><span class="n">${esc(m.note)}</span></a>`).join('');
+ nodes=d.nodes.map(n=>({...n,short:shortLabel(n.label),group:n.group||(n.focus&&n.focus[0])||'umum',r:6+n.w*2.4,sources:n.articles||[]}));
  const byId=new Map(nodes.map(n=>[n.id,n]));
  links=d.links.filter(l=>byId.has(l[0])&&byId.has(l[1])).map(l=>({source:l[0],target:l[1],w:l[2],label:l[3],kind:l[4]||'co'}));
  nodes.forEach(n=>n.nb=new Set());links.forEach(l=>{byId.get(l.source).nb.add(l.target);byId.get(l.target).nb.add(l.source)});
@@ -206,30 +289,37 @@ function buildGraph(){
  ng.append('circle').attr('class','core').attr('r',d=>d.r).attr('stroke-width',d=>d.scope==='world'?2:2)
   .attr('stroke-dasharray',d=>d.scope==='world'?'4 3':null);
  ng.append('text').attr('class','t').attr('text-anchor','middle').attr('dy',d=>d.r+15).style('font-size',d=>d.w>=8?'14px':'13px').style('font-weight',d=>d.w>=8?600:500)
-  .style('paint-order','stroke').attr('stroke-width',4).attr('stroke-linejoin','round').text(d=>d.label);
+  .style('paint-order','stroke').attr('stroke-width',4).attr('stroke-linejoin','round').text(d=>d.short);
+ ng.append('title').text(d=>d.label);
  nodeSel=ng;labelSel=ng.select('text');
  const fig=$('#fig');const W=fig.clientWidth,H=fig.clientHeight;
  sim=d3.forceSimulation(nodes)
   .force('link',d3.forceLink(links).id(d=>d.id).distance(l=>l.kind==='entity'?150:110-l.w*12).strength(l=>l.kind==='entity'?.04:.25+l.w*.12))
   .force('charge',d3.forceManyBody().strength(d=>(W<600?-220:-260)-d.w*(W<600?22:30)))
-  .force('collide',d3.forceCollide().radius(d=>d.r+(W<600?Math.min(60,d.label.length*3.2):Math.min(95,d.label.length*4.4))).iterations(2))
+  .force('collide',d3.forceCollide().radius(d=>d.r+(W<600?Math.min(48,d.short.length*2.6):Math.min(92,d.short.length*4.1))).iterations(3))
   .force('x',d3.forceX(d=>W<600?W/2:(d.scope==='id'?W*.36:W*.64)).strength(.07))
   .force('y',d3.forceY(d=>W<600?(d.scope==='id'?H*.33:H*.67):H/2).strength(.07))
   .on('tick',tick);
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){sim.stop();for(let i=0;i<300;i++)sim.tick();tick();fit(0)}
- else sim.on('end',()=>fit(600));
- ng.call(d3.drag().on('start',(e,d)=>{if(!e.active)sim.alphaTarget(.2).restart();d.fx=d.x;d.fy=d.y})
+ else{sim.on('end',()=>fit(600));setTimeout(()=>fit(600),1600)}
+ ng.call(d3.drag().filter(e=>e.type.startsWith('touch')?explore:!e.button).on('start',(e,d)=>{if(!e.active)sim.alphaTarget(.2).restart();d.fx=d.x;d.fy=d.y})
   .on('drag',(e,d)=>{d.fx=e.x;d.fy=e.y}).on('end',(e,d)=>{if(!e.active)sim.alphaTarget(0);d.fx=null;d.fy=null}));
  zoom=d3.zoom().scaleExtent([.3,3]).on('zoom',e=>{gRoot.attr('transform',e.transform);const pk=curK;curK=e.transform.k;if((pk<1.4)!==(curK<1.4))paint();const m=Math.min(1.8,Math.max(1,1/e.transform.k));labelSel.style('font-size',d=>((d.w>=8?14:12.5)*m)+'px').attr('dy',d=>d.r+15*m).attr('stroke-width',4*m)});
+ // Wheel zoom needs Ctrl/⌘ so the page keeps scrolling; on touch screens the graph only pans/zooms in "explore" mode
+ zoom.filter(e=>{if(e.type==='wheel'){if(e.ctrlKey||e.metaKey)return true;hint('Tahan Ctrl (⌘ di Mac) sambil menggulir untuk zoom');return false}
+  if(e.type.startsWith('touch'))return explore;return !e.button&&!e.ctrlKey});
  svg.call(zoom).on('dblclick.zoom',null);
- svg.on('click',e=>{if(e.target.tagName==='svg'){state.sel=null;refresh();showDefault()}});
+ fig.classList.toggle('locked',!explore);
+ svg.on('click',e=>{if(e.target.tagName==='svg')clearSel()});
  const tip=$('#tip');
  ng.on('mouseenter',(e,d)=>{tip.textContent=`${d.label} · ${d.nOutlets} media · ${d.nArticles} artikel · skor ${d.w}`;tip.style.opacity=1;hover=d;paint()})
   .on('mousemove',e=>{const b=fig.getBoundingClientRect();let x=e.clientX-b.left+14,y=e.clientY-b.top+14;if(x>b.width-270)x-=290;tip.style.left=x+'px';tip.style.top=y+'px'})
   .on('mouseleave',()=>{tip.style.opacity=0;hover=null;paint()})
   .on('click',(e,d)=>{e.stopPropagation();select(d.id)})
   .on('keydown',(e,d)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(d.id)}});
- new ResizeObserver(()=>{const w=fig.clientWidth,h=fig.clientHeight;sim.force('x').x(d=>w<600?w/2:(d.scope==='id'?w*.36:w*.64));sim.force('y').y(d=>w<600?(d.scope==='id'?h*.33:h*.67):h/2)}).observe(fig);
+ let rT,lastW=fig.clientWidth;
+ new ResizeObserver(()=>{const w=fig.clientWidth,h=fig.clientHeight;sim.force('x').x(d=>w<600?w/2:(d.scope==='id'?w*.36:w*.64));sim.force('y').y(d=>w<600?(d.scope==='id'?h*.33:h*.67):h/2);
+  if(Math.abs(w-lastW)>40){lastW=w;clearTimeout(rT);rT=setTimeout(()=>{sim.alpha(.3).restart();paint()},150)}}).observe(fig);
 }
 let hover=null,curK=1;
 function tick(){linkSel.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);nodeSel.attr('transform',d=>`translate(${d.x},${d.y})`)}
@@ -247,7 +337,9 @@ function paint(){
  nodeSel.style('display',d=>visible(d)?null:'none');
  nodeSel.select('.core').attr('fill',d=>colors[d.group]).attr('stroke',d=>d.scope==='world'?colors.ink:colors.bg).attr('opacity',d=>active(d)?1:.16);
  nodeSel.select('.halo').attr('stroke',d=>d.id===state.sel?colors.hi:'transparent');
- const narrow=$('#fig').clientWidth<600;labelSel.style('display',d=>narrow&&d.w<8&&curK<1.4&&!(s&&(d.id===s||d.nb.has(s)))?'none':null);
+ const narrow=$('#fig').clientWidth<600;
+ const topIds=new Set(nodes.filter(d=>visible(d)&&matches(d)).sort((a,b)=>b.w-a.w).slice(0,narrow?8:($('#fig').clientWidth<1000?12:16)).map(d=>d.id));
+ labelSel.style('display',d=>topIds.has(d.id)||curK>=1.4||(s&&(d.id===s||d.nb.has(s)))?null:'none');
  labelSel.attr('fill',colors.ink).attr('stroke',colors.bg).attr('opacity',d=>active(d)?1:.22);
  linkSel.style('display',l=>visible(l.source)&&visible(l.target)?null:'none')
   .attr('stroke',l=>s&&(l.source.id===s||l.target.id===s)?colors.ink:colors.mute)
@@ -257,32 +349,38 @@ function paint(){
 function refresh(){paint();renderRank();renderPairs();renderAll()}
 
 function select(id){state.sel=id;refresh();showNode(nodes.find(n=>n.id===id))}
+function clearSel(){state.sel=null;closeSheet();refresh();showDefault()}
+function closeSheet(){if(!document.body.classList.contains('sheet-open'))return;document.body.classList.remove('sheet-open');$('#sheet').innerHTML='';if(lastFocus&&lastFocus.focus)try{lastFocus.focus({preventScroll:true})}catch(e){}}
+let lastFocus=null;
 function showNode(n){
  if(!n)return showDefault();
+ const mob=mqMobile.matches,box=mob?$('#sheet'):$('#panel');
+ if(mob){if(!document.body.classList.contains('sheet-open'))lastFocus=document.activeElement;document.body.classList.add('sheet-open');showDefault()}else closeSheet();
  const rel=[...n.nb].map(id=>nodes.find(x=>x.id===id)).sort((a,b)=>b.w-a.w);
  const lk=id=>links.find(l=>(l.source.id===n.id&&l.target.id===id)||(l.target.id===n.id&&l.source.id===id));
  const sc=n.score||{};const pct=v=>Math.round((v||0)*100);
- $('#panel').innerHTML=`<div class="tag"><span class="dot" style="background:${esc(colors[n.group])}"></span>${esc(catName[n.cat]||n.cat)} · ${esc(scopeName[n.scope])}</div>
+ box.innerHTML=`${mob?'<span class="grab" aria-hidden="true"></span><button class="sheet-x" id="sheetx" aria-label="Tutup detail">✕</button>':''}<div class="tag"><span class="dot" style="background:${esc(colors[n.group])}"></span>${esc(catName[n.cat]||n.cat)} · ${esc(scopeName[n.scope])}</div>
  <h2>${esc(n.label)}</h2><p>${esc(n.summary)}</p>
  <div class="score"><span><b>${esc(n.nOutlets)}</b> media<br><small>sebaran ${pct(sc.sebaran)}%</small></span><span><b>${esc(n.nArticles)}</b> artikel<br><small>volume ${pct(sc.volume)}%</small></span><span><b>${esc(n.nPopular)}</b> terpopuler<br><small>dari 5 daftar</small></span><span class="tot"><b>${esc(n.w)}</b> skor</span></div>
  <p class="note">Diberitakan oleh: ${esc((n.outletList||[]).join(', '))}</p>
  <details open><summary>Artikel (${(n.articles||[]).length})</summary><ul>${(n.articles||[]).map(a=>`<li>${a.pop?'<b title="Muncul di daftar terpopuler">★</b> ':''}<a href="${esc(safeUrl(a.u))}" target="_blank" rel="noopener">${esc(a.t)}</a> <span style="color:var(--mute)">— ${esc((D.outlets[a.o]||{}).name||a.o)}</span></li>`).join('')}</ul></details>
  <b>Terkait</b><div class="rel">${rel.map(r=>`<button data-id="${esc(r.id)}">${esc(r.label)} <span style="color:var(--mute)">— ${esc(lk(r.id)?.label||'')}</span></button>`).join('')}</div>
- <p><button id="back" style="font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);min-height:40px;padding:6px 14px;cursor:pointer">← Kembali ke ringkasan</button></p>`;
- $('#panel').querySelectorAll('.rel button').forEach(b=>b.onclick=()=>select(b.dataset.id));
- $('#back').onclick=()=>{state.sel=null;refresh();showDefault()};
+ <p><button class="btn" data-back>${mob?'Tutup':'← Kembali ke ringkasan'}</button></p>`;
+ box.querySelectorAll('.rel button').forEach(b=>b.onclick=()=>select(b.dataset.id));
+ box.querySelectorAll('[data-back],#sheetx').forEach(b=>b.onclick=clearSel);
+ box.scrollTop=0;if(mob){const x=$('#sheetx');if(x)x.focus({preventScroll:true})}
 }
 function showDefault(){
  const top=nodes.filter(d=>visible(d)&&matches(d)).sort((a,b)=>b.w-a.w).slice(0,6);
  $('#panel').innerHTML=`<div class="tag">Ringkasan cepat</div><h2>Yang paling ramai</h2>
- ${top.map(n=>`<p><button class="rel-h" data-id="${esc(n.id)}" style="all:unset;cursor:pointer;font-weight:600;display:inline-flex;gap:8px;align-items:center"><span class="dot" style="background:${esc(colors[n.group])}"></span>${esc(n.label)}</button><br><span style="font-size:13px;color:var(--mute)">${esc(n.nOutlets)} media · ${esc(n.nArticles)} artikel · skor ${esc(n.w)}</span><br><span style="font-size:14px;color:var(--mute)">${esc(n.summary.split('. ')[0].replace(/\.$/,''))}.</span></p>`).join('')||'<p>Tidak ada topik yang cocok dengan filter.</p>'}
- <p class="note">Klik simpul di grafik untuk ringkasan lengkap, sumber, dan topik terkait. Seret untuk menata ulang, gulir untuk zoom.</p>`;
+ ${top.map(n=>`<p><button class="rel-h top-item" data-id="${esc(n.id)}"><span class="dot" style="background:${esc(colors[n.group])}"></span><span>${esc(n.label)}</span></button><br><span style="font-size:13px;color:var(--mute)">${esc(n.nOutlets)} media · ${esc(n.nArticles)} artikel · skor ${esc(n.w)}</span><br><span style="font-size:14px;color:var(--mute)">${esc(n.summary.split('. ')[0].replace(/\.$/,''))}.</span></p>`).join('')||'<p>Tidak ada topik yang cocok dengan filter.</p>'}
+ <p class="note">${coarse?'Sentuh simpul di grafik untuk ringkasan lengkap, sumber, dan topik terkait. Untuk menggeser dan zoom grafik dengan jari, ketuk tombol panah di kanan atas grafik.':'Klik simpul di grafik untuk ringkasan lengkap, sumber, dan topik terkait. Seret untuk menata ulang; tahan Ctrl (⌘ di Mac) sambil menggulir untuk zoom.'}</p>`;
  $('#panel').querySelectorAll('.rel-h').forEach(b=>b.onclick=()=>select(b.dataset.id));
 }
 function renderRank(){
  const list=nodes.filter(d=>visible(d)&&matches(d)).sort((a,b)=>b.w-a.w).slice(0,12);
- $('#rank').innerHTML=list.map((n,i)=>`<button class="row" data-id="${esc(n.id)}"><span class="num" style="text-align:left">${i+1}</span><span>${esc(n.label)} <span style="color:var(--mute);font-size:13px">· ${esc(scopeName[n.scope])}</span><div class="bar" style="width:${n.w*10}%;background:${esc(colors[n.group])}"></div></span><span class="num">${esc(n.w)}</span></button>`).join('')||'<p class="note">Tidak ada topik yang cocok.</p>';
- $('#rank').querySelectorAll('.row').forEach(b=>b.onclick=()=>{select(b.dataset.id);$('#fig').scrollIntoView({behavior:'smooth',block:'center'})});
+ $('#rank').innerHTML=list.map((n,i)=>`<button class="row" data-id="${esc(n.id)}"><span class="num" style="text-align:left">${i+1}</span><span><span class="lab">${esc(n.label)}</span> <span style="color:var(--mute);font-size:13px">· ${esc(scopeName[n.scope])}</span><div class="bar" style="width:${n.w*10}%;background:${esc(colors[n.group])}"></div></span><span class="num">${esc(n.w)}</span></button>`).join('')||'<p class="note">Tidak ada topik yang cocok.</p>';
+ $('#rank').querySelectorAll('.row').forEach(b=>b.onclick=()=>{select(b.dataset.id);if(!mqMobile.matches)$('#fig').scrollIntoView({behavior:'smooth',block:'center'})});
 }
 function renderPairs(){
  const L=links.filter(l=>visible(l.source)&&visible(l.target)&&matches(l.source)&&matches(l.target)).sort((a,b)=>b.w-a.w||a.source.label.localeCompare(b.target.label)).slice(0,10);
@@ -299,21 +397,33 @@ function renderMethod(){const c=D.cutoff||{},st=D.stats||{},O=D.outlets||{};
  <p><b>Rumus skor:</b> ${esc(D.method||'')}</p>
  <p><b>Kaitan:</b> garis tebal = jumlah artikel yang membahas dua topik sekaligus; garis putus-putus = kedua topik melibatkan aktor/entitas yang sama (mis. Presiden, Polri, Danantara, Timur Tengah).</p>
  <p><b>Batasan:</b> pengelompokan judul menjadi topik dilakukan oleh Claude dan bisa keliru; halaman indeks hanya memuat judul terbaru, jadi berita yang terbit pagi hari bisa tidak terbaca; ${esc((st.outletsFailed||[]).join(', '))} tidak dapat diakses sehingga porsi media internasional lebih kecil dan topik dunia cenderung mendapat skor lebih rendah; Bloomberg dibaca dari beranda tanpa tautan per artikel. Angka di kotak metrik diambil langsung dari artikel sumbernya.</p>
- <div class="scroll"><table class="stack"><thead><tr><th>Media</th><th>Wilayah</th><th>Cara pengambilan</th><th>Artikel terpakai</th></tr></thead><tbody>${Object.entries(O).map(([k,o])=>`<tr><td>${esc(o.name)}${o.popular?' ★':''}</td><td>${o.region==='id'?'Indonesia':'Dunia'}</td><td>${esc(o.via)}</td><td class="r">${o.failed?'–':esc((D.nodes||[]).reduce((s,n)=>s+(n.articles||[]).filter(a=>a.o===k).length,0))}</td></tr>`).join('')}</tbody></table></div>
- <p class="note">★ = media dengan daftar Terpopuler/Trending yang ikut dihitung.</p>`;
+ <details><summary>Daftar media &amp; cara pengambilan (${Object.keys(O).length} media)</summary><div class="scroll"><table class="stack"><thead><tr><th>Media</th><th>Wilayah</th><th>Cara pengambilan</th><th>Artikel terpakai</th></tr></thead><tbody>${Object.entries(O).map(([k,o])=>`<tr><td>${esc(o.name)}${o.popular?' ★':''}</td><td>${o.region==='id'?'Indonesia':'Dunia'}</td><td>${esc(o.via)}</td><td class="r">${o.failed?'–':esc((D.nodes||[]).reduce((s,n)=>s+(n.articles||[]).filter(a=>a.o===k).length,0))}</td></tr>`).join('')}</tbody></table></div>
+ <p class="note">★ = media dengan daftar Terpopuler/Trending yang ikut dihitung.</p></details>`;
  $('#radarList').innerHTML=(D.radar||[]).map(r=>`<li><a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener">${esc(r.t)}</a> <span style="color:var(--mute)">— ${esc(r.o)}</span></li>`).join('')||'<li>Tidak ada.</li>';
  const rows=[];const seen=new Map();for(const n of D.nodes||[])for(const a of n.articles||[]){const key=a.u+'|'+a.t;if(!seen.has(key)){const r={o:(O[a.o]||{}).name||a.o,t:a.t,u:a.u,pop:a.pop,topics:[]};seen.set(key,r);rows.push(r)}seen.get(key).topics.push(n.label)}
  rows.sort((a,b)=>a.o.localeCompare(b.o));
  $('#outf').innerHTML='<option value="all">Semua media</option>'+[...new Set(rows.map(r=>r.o))].map(o=>`<option>${esc(o)}</option>`).join('');
  $('#refstat').textContent=`${rows.length} artikel dari ${new Set(rows.map(r=>r.o)).size} media yang menjadi dasar skor hari ini. Klik judul untuk membuka artikel asli.`;
+ const STEP=20;let limit=STEP;
  const draw=()=>{const f=$('#outf').value,q=$('#refq').value.trim().toLowerCase();const R=rows.filter(r=>(f==='all'||r.o===f)&&(!q||(r.t+' '+r.topics.join(' ')).toLowerCase().includes(q)));
-  $('#refs tbody').innerHTML=R.map((r,i)=>`<tr><td class="r">${i+1}</td><td>${esc(r.o)}</td><td>${r.pop?'<b title="Terpopuler">★</b> ':''}<a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener">${esc(r.t)}</a></td><td>${esc(r.topics.join(', '))}</td></tr>`).join('');$('#refn').textContent=R.length+' artikel ditampilkan'};
- $('#outf').onchange=draw;$('#refq').oninput=draw;draw();}
+  const left=R.length-limit;
+  $('#refmore').innerHTML=left>0?`<button class="btn" data-more>Tampilkan ${Math.min(STEP,left)} lagi</button><button class="btn" data-all>Tampilkan semua (${R.length})</button>`:(R.length>STEP?'<button class="btn" data-less>Ringkas daftar</button>':'');
+  const mb=$('#refmore');mb.querySelector('[data-more]')?.addEventListener('click',()=>{limit+=STEP;draw()});mb.querySelector('[data-all]')?.addEventListener('click',()=>{limit=Infinity;draw()});mb.querySelector('[data-less]')?.addEventListener('click',()=>{limit=STEP;draw();$('#referensi').scrollIntoView({block:'start'})});
+  $('#refs tbody').innerHTML=R.slice(0,limit).map((r,i)=>`<tr><td class="r">${i+1}</td><td>${esc(r.o)}</td><td>${r.pop?'<b title="Terpopuler">★</b> ':''}<a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener">${esc(r.t)}</a></td><td>${esc(r.topics.join(', '))}</td></tr>`).join('');$('#refn').textContent=`${Math.min(limit,R.length)} dari ${R.length} artikel ditampilkan`};
+ $('#outf').onchange=()=>{limit=STEP;draw()};$('#refq').oninput=()=>{limit=STEP;draw()};draw();}
 function bind(){
  const seg=(id,key)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));state[key]=b.dataset.v;
   if(state.sel&&!visible(nodes.find(n=>n.id===state.sel)))state.sel=null;refresh();state.sel?showNode(nodes.find(n=>n.id===state.sel)):showDefault();if(key==='scope')setTimeout(()=>fit(500),50);try{localStorage.setItem('spider-'+key,state[key])}catch(e){}});
  seg('#scope','scope');seg('#focus','focus');
  let t;$('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{state.q=e.target.value.trim().toLowerCase();refresh();if(!state.sel)showDefault()},150)});
+ // explore toggle (touch screens), legend, sheet close, layout changes
+ $('#zlock').onclick=()=>{explore=!explore;$('#zlock').setAttribute('aria-pressed',String(explore));$('#fig').classList.toggle('locked',!explore);
+  hint(explore?'Mode jelajah aktif: geser dan cubit grafik. Ketuk tombol panah lagi untuk kembali menggulir halaman.':'Mode jelajah mati: halaman bisa digulir lagi.',3200)};
+ if(coarse)setTimeout(()=>hint('Sentuh simpul untuk detail. Ketuk tombol panah di kanan atas grafik untuk geser & zoom.',3600),1800);
+ $('#legendbox').open=!mqMobile.matches;
+ $('#scrim').onclick=clearSel;
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&state.sel)clearSel()});
+ mqMobile.addEventListener('change',()=>{$('#legendbox').open=!mqMobile.matches;if(state.sel)showNode(nodes.find(n=>n.id===state.sel));else closeSheet()});
  const svg=d3.select('#svg');$('#zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.3);$('#zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.3);$('#zfit').onclick=()=>fit(500);
  try{for(const k of['scope','focus']){const v=localStorage.getItem('spider-'+k);const b=v&&$(`#${k} button[data-v="${v}"]`);if(b)b.click()}}catch(e){}
 }
