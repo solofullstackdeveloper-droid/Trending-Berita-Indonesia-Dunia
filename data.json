@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T06:15:00+07:00",
- "updatedLabel": "Sabtu, 19 Desember 2026 · 06.15 WIB",
- "window": "Jendela berita: 18 Des 2026 00.00 – 19 Des 2026 05.30 WIB",
+ "updated": "2026-12-20T06:15:00+07:00",
+ "updatedLabel": "Minggu, 20 Desember 2026 · 06.15 WIB",
+ "window": "Jendela berita: 19 Des 2026 00.00 – 20 Des 2026 05.30 WIB",
  "metrics": [
   {
    "label": "Rupiah spot",
@@ -9,8 +9,8 @@
    "unit": "/US$",
    "change": "+0,19%",
    "dir": "up",
-   "note": "Penutupan Jumat 18 Des, menguat dari Rp18.448 seiring melemahnya indeks dolar AS (Kontan; juga CNN Indonesia, Liputan6, Antara)",
-   "src": "https://investasi.kontan.co.id/news/rupiah-spot-menguat-019-ke-rp-18413-per-dolar-as-pada-jumat-1812"
+   "note": "Penutupan Jumat 18 Des (pasar libur akhir pekan); Kontan pada Sabtu masih merujuk Rp18.413 dan memaparkan proyeksi pekan depan",
+   "src": "https://investasi.kontan.co.id/news/rupiah-menguat-menjadi-rp-18413-per-dolar-as-simak-proyeksi-pekan-depan"
   },
   {
    "label": "IHSG",
@@ -18,17 +18,17 @@
    "unit": "",
    "change": "+2,57%",
    "dir": "up",
-   "note": "Penutupan Jumat 18 Des, memutus pelemahan lima hari beruntun; asing masih jual bersih Rp315 miliar (CNBC Indonesia, Kontan, CNN Indonesia)",
+   "note": "Penutupan Jumat 18 Des; tidak ada perdagangan pada akhir pekan (CNBC Indonesia, Kontan, CNN Indonesia)",
    "src": "https://www.cnbcindonesia.com/market/20261218162102-17-795456/ihsg-ditutup-menguat-257-ke-level-5191"
   },
   {
    "label": "Brent",
-   "value": "US$89,54",
+   "value": "±US$89,5",
    "unit": "/barel",
-   "change": "−0,13%",
-   "dir": "down",
-   "note": "Harga perdagangan Jumat 18 Des, turun tipis dari penutupan US$89,66 sehari sebelumnya setelah reli dua hari (Tirto). Angka penutupan resmi Jumat belum terbaca saat pengambilan; Kontan melaporkan harga minyak tergelincir",
-   "src": "https://tirto.id/harga-minyak-dunia-turun-ke-us8954barel-usai-melonjak-2-hari-ieX5"
+   "change": "naik",
+   "dir": "up",
+   "note": "Liputan6 (Sabtu pagi) melaporkan harga minyak ditutup menguat pada Jumat 18 Des karena serangan kapal tanker, tetapi angka penutupannya tidak dapat dibaca karena halaman berita tidak bisa dibuka pada run ini. Angka terakhir yang terbaca: US$89,54 pada perdagangan Jumat (Tirto)",
+   "src": "https://www.liputan6.com/bisnis/read/8356910/harga-minyak-menguat-serangan-kapal-tanker-picu-kekhawatiran"
   },
   {
    "label": "BI-Rate",
@@ -36,8 +36,8 @@
    "unit": "",
    "change": "+25 bps",
    "dir": "up",
-   "note": "Hasil RDG BI 16 Des (naik dari 6,00%); tidak ada RDG baru dalam jendela ini. Kontan masih merujuk BI-Rate 6,25%",
-   "src": "https://investasi.kontan.co.id/news/bi-rate-sentuh-625-begini-risikonya-bagi-pasar-sbn-dan-saham-pada-2027"
+   "note": "Hasil RDG BI 16 Des (naik dari 6,00%); tidak ada RDG dalam jendela ini. Liputan6 menulis tekanan ke rupiah belum selesai setelah kenaikan BI-Rate",
+   "src": "https://www.liputan6.com/bisnis/read/8355457/bi-rate-naik-tekanan-ke-rupiah-belum-akan-selesai"
   }
  ],
  "categories": [
@@ -80,139 +80,143 @@
  ],
  "nodes": [
   {
-   "id": "nataru",
-   "label": "Arus libur Nataru dimulai: posko angkutan dibuka, pergerakan 127,78 juta orang diprediksi",
+   "id": "banjir",
+   "label": "Hujan deras picu banjir dan pohon tumbang di Jabodetabek, transportasi terganggu",
    "scope": "id",
    "cat": "sosial",
    "group": "umum",
    "focus": [],
    "entities": [
-    "Kemenhub",
-    "Nataru"
+    "Jakarta",
+    "Hujan lebat"
    ],
-   "summary": "Menteri Perhubungan membuka posko pusat angkutan Natal dan Tahun Baru sementara pergerakan masyarakat diprediksi mencapai 127,78 juta orang. Polisi, pengelola tol, pelabuhan, dan bandara menyiapkan buffer zone, pengaturan kendaraan, serta posko terpadu.",
-   "nOutlets": 10,
-   "nArticles": 18,
+   "summary": "Hujan deras pada Sabtu sore merendam sejumlah kawasan Jakarta seperti Blok M, GBK, dan kampus Atma Jaya, serta menumbangkan pohon hingga merobohkan gerbang pos di kompleks Istana. Perjalanan KRL Bogor terlambat hampir satu jam, bus Transjakarta sempat terjebak banjir, dan genangan di Bekasi mencapai 3,5 meter.",
+   "nOutlets": 8,
+   "nArticles": 19,
    "nPopular": 0,
    "outletList": [
     "Antara",
     "Bisnis Indonesia",
     "CNBC Indonesia",
-    "Detik",
+    "CNN Indonesia",
     "Kompas",
     "Kumparan",
     "Liputan6",
-    "Republika",
-    "Tempo",
-    "Tirto"
+    "Tempo"
    ],
    "articles": [
     {
-     "o": "republika",
-     "t": "Menhub Buka Posko Pusat Angkutan Nataru, Ini Arahannya",
-     "u": "https://ekonomi.republika.co.id/berita/tq8k5j490/menhub-buka-posko-pusat-angkutan-nataru-ini-arahannya",
+     "o": "liputan6",
+     "t": "Bus Listrik Transjakarta Terjebak Banjir, Penumpang Sempat Diminta Bertahan",
+     "u": "https://www.liputan6.com/news/read/8357185/bus-listrik-transjakarta-terjebak-banjir-penumpang-sempat-diminta-bertahan",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Operasional Blok M Hub Tetap Berjalan meski Sempat Tergenang",
+     "u": "https://www.liputan6.com/news/read/8357178/operasional-blok-m-hub-tetap-berjalan-meski-sempat-tergenang",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Hujan Deras, Pohon Angsana Tumbang di Dekat Istana Negara",
+     "u": "https://www.liputan6.com/news/read/8357108/hujan-deras-pohon-angsana-tumbang-di-dekat-istana-negara",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Blok M Hub hingga Pasaraya Banjir, Air Masuk Area Kuliner",
+     "u": "https://www.liputan6.com/news/read/8357118/blok-m-hub-hingga-pasaraya-banjir-air-masuk-area-kuliner",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Rumah Kebanjiran, Katon Bagaskara Minta Tolong ke Pramono Anung",
+     "u": "https://www.cnnindonesia.com/hiburan/20261219180820-234-1440931/rumah-kebanjiran-katon-bagaskara-minta-tolong-ke-pramono-anung",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Banjir Rendam Kampus Atma Jaya Jakarta",
+     "u": "https://www.cnnindonesia.com/nasional/20261219183857-20-1440937/banjir-rendam-kampus-atma-jaya-jakarta",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Daftar Sebaran Pohon Tumbang di Bekasi Imbas Hujan Deras",
+     "u": "https://cnnindonesia.com/nasional/20261219202338-20-1440954/daftar-sebaran-pohon-tumbang-di-bekasi-imbas-hujan-deras",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Hujan Deras di Jakarta, Blok M hingga GBK Banjir",
+     "u": "https://www.cnnindonesia.com/nasional/20261219183414-24-1440935/hujan-deras-di-jakarta-blok-m-hingga-gbk-banjir",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Pohon di Istana Tumbang, Timpa Pos dan Gerbang Sampai Roboh",
+     "u": "https://www.cnnindonesia.com/nasional/20261219184757-20-1440939/pohon-di-istana-tumbang-timpa-pos-dan-gerbang-sampai-roboh",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Blok M Hub Banjir usai Hujan Deras Guyur Kawasan Jabodetabek",
+     "u": "https://www.cnnindonesia.com/nasional/20261219171131-20-1440916/blok-m-hub-banjir-usai-hujan-deras-guyur-kawasan-jabodetabek",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Foto: Sejumlah Pohon di Jakarta Tumbang Usai Diterjang Hujan Sore Ini",
+     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-sejumlah-pohon-di-jakarta-tumbang-usai-diterjang-hujan-sore-ini-28nOLKqUFQY",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Update Banjir Jakarta: 3 RT dan 3 Ruas Jalan Masih Tergenang hingga 60 Cm",
+     "u": "https://kumparan.com/retyan-sekar-nurani/update-banjir-jakarta-3-rt-dan-3-ruas-jalan-masih-tergenang-hingga-60-cm-28nOTQPvnm1",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Foto: Hujan Reda, Kemacetan Mengular di Gatot Subroto",
+     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-hujan-reda-kemacetan-mengular-di-gatot-subroto-28nO3kgUmhj",
      "pop": false
     },
     {
      "o": "kompas",
-     "t": "Buka Posko Nataru, Menhub Tegaskan Jangan Korbankan Keselamatan",
-     "u": "https://otomotif.kompas.com/read/2026/12/18/163100315/buka-posko-nataru-menhub-tegaskan-jangan-korbankan-keselamatan",
+     "t": "20 Perjalanan KRL Bogor Terlambat Hampir 1 Jam akibat Pohon Tumbang, KAI Commuter Minta Maaf",
+     "u": "https://megapolitan.kompas.com/read/2026/12/19/17530821/20-perjalanan-krl-bogor-terlambat-hampir-1-jam-akibat-pohon-tumbang-kai",
      "pop": false
     },
     {
-     "o": "tirto",
-     "t": "Pergerakan Masyarakat saat Nataru Diprediksi 127,78 Juta Orang",
-     "u": "https://tirto.id/pergerakan-masyarakat-saat-nataru-diprediksi-12778-juta-orang-ieZd",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Jaga Kualitas Layanan Komunikasi saat Nataru, Komdigi Buka Posko",
-     "u": "https://tirto.id/jaga-kualitas-layanan-komunikasi-saat-nataru-komdigi-buka-posko-ieZy",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Posko Nasional Kemkomdigi kawal ketangguhan telekomunikasi selama liburan",
-     "u": "https://megapolitan.antaranews.com/berita/570392/posko-nasional-kemkomdigi-kawal-ketangguhan-telekomunikasi-selama-liburan",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Bandara Internasional Juwata Tarakan mulai buka Posko Terpadu Nataru",
-     "u": "https://www.antaranews.com/berita/5927918/bandara-internasional-juwata-tarakan-mulai-buka-posko-terpadu-nataru",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Wamenpar tinjau kesiapan fasilitas Setu Babakan jelang liburan",
-     "u": "https://www.antaranews.com/berita/5928071/wamenpar-tinjau-kesiapan-fasilitas-setu-babakan-jelang-liburan",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Amankan Nataru 2026, Kapolda Jatim Harap Kecelakaan dan Kriminalitas Turun",
-     "u": "https://news.detik.com/berita/d-8803572/amankan-nataru-2026-kapolda-jatim-harap-kecelakaan-dan-kriminalitas-turun",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "1,5 Juta Kendaraan Diprediksi Lintasi Tol Cipali, Waspadai Puncak Arus Mudik dan Balik",
-     "u": "https://rejabar.republika.co.id/berita/tq8teh282/15-juta-kendaraan-diprediksi-lintasi-tol-cipali-waspadai-puncak-arus-mudik-dan-balik",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Langkah Polisi Antisipasi Parkir Liar dan Getok Parkir di Kawasan Wisata Lembang Saat Nataru",
-     "u": "https://rejabar.republika.co.id/berita/tq8uem282/langkah-polisi-antisipasi-parkir-liar-dan-getok-parkir-di-kawasan-wisata-lembang-saat-nataru",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Geliat Mudik Natal Mulai Terlihat di Pelabuhan Manado",
-     "u": "https://visual.republika.co.id/berita/tq8vpf375/geliat-mudik-natal-mulai-terlihat-di-pelabuhan-manado",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Skema Pengaturan Kendaraan ke Pelabuhan Merak Saat Musim Liburan",
-     "u": "https://www.liputan6.com/regional/read/8356803/skema-pengaturan-kendaraan-ke-pelabuhan-merak-saat-musim-liburan",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Antisipasi Kemacetan, Polisi Siapkan 13 Buffer Zone Menuju Ketapang",
-     "u": "https://www.liputan6.com/news/read/8356303/antisipasi-kemacetan-polisi-siapkan-13-buffer-zone-menuju-ketapang",
+     "o": "kompas",
+     "t": "Banjir Gang Mawar Bekasi Capai 3,5 Meter, Warga Butuh Mesin Penyedot Air",
+     "u": "https://megapolitan.kompas.com/read/2026/12/19/00420741/banjir-gang-mawar-bekasi-capai-35-meter-warga-butuh-mesin-penyedot-air",
      "pop": false
     },
     {
      "o": "bisnis",
-     "t": "Perjalanan Libur Nataru Warga Jabar Diproyeksi Anjlok 44%",
-     "u": "https://bandung.bisnis.com/read/20261218/549/2030079/perjalanan-libur-nataru-warga-jabar-diproyeksi-anjlok-44",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Foto: Tol Yogyakarta-Bawen Seksi 6 Dibuka Gratis Selama Libur Nataru 2026",
-     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-tol-yogyakarta-bawen-seksi-6-dibuka-gratis-selama-libur-nataru-2026-28n0xnB27lj",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Andre Rosiade Pastikan BIM Siap Hadapi Nataru, Puji Hasil Renovasi Terminal Lebih Bagus dari Soetta",
-     "u": "https://kumparan.com/tim-kumparan/andre-rosiade-pastikan-bim-siap-hadapi-nataru-puji-hasil-renovasi-terminal-lebih-bagus-dari-soetta-28mwwSO6F9k",
+     "t": "KAI Commuter: 20 Perjalanan KRL Bogor Terlambat Imbas Pohon Tumbang",
+     "u": "https://ekonomi.bisnis.com/read/20261219/98/2030940/kai-commuter-20-perjalanan-krl-bogor-terlambat-imbas-pohon-tumbang",
      "pop": false
     },
     {
      "o": "cnbc",
-     "t": "BMKG Ingatkan Siaga Cuaca Ekstrem Saat Nataru, Pengusaha Bilang Begini",
-     "u": "https://www.cnbcindonesia.com/news/20261218151358-4-795429/bmkg-ingatkan-siaga-cuaca-ekstrem-saat-nataru-pengusaha-bilang-begini",
+     "t": "Pengumuman! Transjakarta Rute-Rute Ini Sudah Beroperasi Normal",
+     "u": "https://www.cnbcindonesia.com/news/20261219184040-4-795660/pengumuman-transjakarta-rute-rute-ini-sudah-beroperasi-normal",
      "pop": false
     },
     {
      "o": "tempo",
-     "t": "Konsumsi Bensin Natal dan Tahun Baru Bakal Naik 4 Persen",
-     "u": "https://www.tempo.co/ekonomi/konsumsi-bensin-natal-dan-tahun-baru-bakal-naik-4-persen-2310890",
+     "t": "Satu RT dan Dua Ruas Jalan Jakarta Masih Tergenang Banjir",
+     "u": "https://www.tempo.co/politik/satu-rt-dan-dua-ruas-jalan-jakarta-masih-tergenang-banjir-2311000",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "KAI pastikan telah tangani genangan yang muncul di beberapa stasiun",
+     "u": "https://antaranews.com/berita/5929313/kai-pastikan-telah-tangani-genangan-yang-muncul-di-beberapa-stasiun",
      "pop": false
     }
    ],
@@ -225,123 +229,208 @@
    "w": 8.6
   },
   {
-   "id": "ihsg",
-   "label": "IHSG melonjak 2,57% ke 5.191 dan putus tren turun lima hari",
+   "id": "angkutan",
+   "label": "Arus libur Nataru: 9,5 juta penumpang pesawat diprediksi, posko bandara dan pengamanan disiagakan",
    "scope": "id",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi"
-   ],
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
    "entities": [
-    "Bursa Efek Indonesia",
-    "IHSG"
+    "Kemenhub",
+    "Nataru"
    ],
-   "summary": "IHSG berbalik naik 2,57% ke level 5.191 pada Jumat setelah sepekan melemah, didorong lonjakan saham bank besar seperti BBCA dan BBRI, meski asing masih mencatat jual bersih sekitar Rp315 miliar.",
-   "nOutlets": 8,
-   "nArticles": 13,
+   "summary": "Pergerakan libur Natal dan Tahun Baru mulai meningkat: 176 ribu kendaraan meninggalkan Jabotabek pada H-7 dan 9,5 juta penumpang pesawat diprediksi memadati 36 bandara. Kemenhub mengawasi harga tiket, tidak lagi memberlakukan window time truk logistik, sementara bandara dan aparat daerah menyiagakan posko serta personel.",
+   "nOutlets": 7,
+   "nArticles": 12,
    "nPopular": 0,
    "outletList": [
-    "Bisnis Indonesia",
+    "Antara",
     "CNBC Indonesia",
-    "CNN Indonesia",
-    "Detik",
     "Katadata",
-    "Kompas",
     "Kontan",
-    "Liputan6"
+    "Liputan6",
+    "Republika",
+    "Tempo"
    ],
    "articles": [
     {
-     "o": "kontan",
-     "t": "IHSG Melonjak 2,57% ke 5.191, Cek Saham yang Banyak Diborong Asing di Akhir Pekan",
-     "u": "https://investasi.kontan.co.id/news/ihsg-melonak-257-ke-5191-cek-saham-yang-banyak-diborong-asing-di-akhir-pekan",
+     "o": "liputan6",
+     "t": "Bandara Soekarno-Hatta Siapkan 4 Posko Angkutan Nataru, Ini Lokasinya",
+     "u": "https://www.liputan6.com/news/read/8357050/bandara-soekarno-hatta-siapkan-4-posko-angkutan-nataru-ini-lokasinya",
      "pop": false
     },
     {
-     "o": "kontan",
-     "t": "IHSG Menguat 2,57%, Ini Proyeksi dan Rekomendasi Saham Pekan Depan",
-     "u": "https://investasi.kontan.co.id/news/ihsg-menguat-257-ini-proyeksi-dan-rekomendasi-saham-pekan-depan",
+     "o": "tempo",
+     "t": "Bandara Soekarno-Hatta Operasikan Posko Nataru",
+     "u": "https://www.tempo.co/ekonomi/bandara-soekarno-hatta-operasikan-posko-nataru-2310976",
      "pop": false
     },
     {
-     "o": "kontan",
-     "t": "Asing Net Sell Rp 315 M Saat IHSG Hijau, Cek Saham yang Banyak Dijual, Jumat (18/12)",
-     "u": "https://investasi.kontan.co.id/news/asing-net-sell-rp-315-m-saat-ihsg-hijau-cek-saham-yang-banyak-dijual-jumat-1812",
-     "pop": false
-    },
-    {
-     "o": "bisnis",
-     "t": "IHSG Dibuka Menguat, Saham Big Caps BBCA & BMRI Cs Kompak Hijau",
-     "u": "https://market.bisnis.com/read/20261218/7/2030637/ihsg-dibuka-menguat-saham-big-caps-bbca-bmri-cs-kompak-hijau",
-     "pop": false
-    },
-    {
-     "o": "bisnis",
-     "t": "IHSG Rentan Turun di Bawah Level 5.000, Cek Saham ANTM–DEWA",
-     "u": "https://market.bisnis.com/read/20261218/7/2030618/ihsg-rentan-turun-di-bawah-level-5000-cek-saham-antm-dewa",
-     "pop": false
-    },
-    {
-     "o": "bisnis",
-     "t": "IHSG Ditutup Menguat ke 5.114, Saham BBCA dan BBRI Melonjak Lebih dari 6%",
-     "u": "https://market.bisnis.com/read/20261218/7/2030740/ihsg-ditutup-menguat-ke-5114-saham-bbca-dan-bbri-melonjak-lebih-dari-6",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Usai Sepekan Melemah, IHSG Naik 2,57% (Jumat, 18 Desember 2026)",
-     "u": "https://databoks.katadata.co.id/pasar/statistik/6b24fe02168d3/usai-sepekan-melemah-ihsg-naik-257-jumat-18-desember-2026",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "IHSG Meroket 2,57 Persen ke Level 5.191 Akhir Pekan Ini",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218163424-92-1440570/ihsg-meroket-257-persen-ke-level-5191-akhir-pekan-ini",
+     "o": "tempo",
+     "t": "176 Ribu Kendaraan Tinggalkan Jabotabek pada H-7 Natal",
+     "u": "https://www.tempo.co/ekonomi/176-ribu-kendaraan-tinggalkan-jabotabek-pada-h-7-natal-2310998",
      "pop": false
     },
     {
      "o": "cnbc",
-     "t": "IHSG Ditutup Menguat 2,57% ke Level 5.191",
-     "u": "https://www.cnbcindonesia.com/market/20261218162102-17-795456/ihsg-ditutup-menguat-257-ke-level-5191",
+     "t": "9,5 Juta Penumpang Bakal Padati Pesawat di 36 Bandara RI Akhir 2026",
+     "u": "https://www.cnbcindonesia.com/news/20261219124838-4-795618/95-juta-penumpang-bakal-padati-pesawat-di-36-bandara-ri-akhir-2026",
      "pop": false
     },
     {
-     "o": "detik",
-     "t": "IHSG Lompat 2% Siang Ini",
-     "u": "https://finance.detik.com/bursa-dan-valas/d-8803552/ihsg-lompat-2-siang-ini",
+     "o": "katadata",
+     "t": "Menhub Tak Berlakukan Lagi Window Time Truk Logistik Saat Nataru, Ini Alasannya",
+     "u": "https://katadata.co.id/berita/industri/6b260089a97f0/menhub-tak-berlakukan-lagi-window-time-truk-logistik-saat-nataru-ini-alasannya",
      "pop": false
     },
     {
-     "o": "liputan6",
-     "t": "IHSG Hari Ini Melompat 1% ke 5.112, Saham FILM Melonjak 18,18%",
-     "u": "https://www.liputan6.com/bisnis/read/8356349/ihsg-hari-ini-melompat-1-ke-5112-saham-film-melonjak-1818",
+     "o": "katadata",
+     "t": "Kemenhub Awasi Harga Tiket Pesawat di Maskapai dan Aplikasi Travel Saat Nataru",
+     "u": "https://katadata.co.id/berita/nasional/6b265ce21a623/kemenhub-awasi-harga-tiket-pesawat-di-maskapai-dan-aplikasi-travel-saat-nataru",
      "pop": false
     },
     {
-     "o": "liputan6",
-     "t": "IHSG Sesi Pertama Melonjak 2% ke 5.167, Analis Ungkap Pemicunya",
-     "u": "https://www.liputan6.com/bisnis/read/8356481/ihsg-sesi-pertama-melonjak-2-ke-5167-analis-ungkap-pemicunya",
+     "o": "kontan",
+     "t": "Pengusaha Minta Evaluasi Pembatasan Truk Barang",
+     "u": "https://insight.kontan.co.id/news/pengusaha-minta-evaluasi-pembatasan-truk-barang",
      "pop": false
     },
     {
-     "o": "kompas",
-     "t": "Transaksi Saham Seret, Dana Asing Kabur Rp 132,9 Triliun, Bagaimana Nasib IHSG 2027?",
-     "u": "https://money.kompas.com/read/2026/12/18/094558726/transaksi-saham-seret-dana-asing-kabur-rp-1329-triliun-bagaimana-nasib-ihsg",
+     "o": "antara",
+     "t": "Wamenhub Suntana meninjau operasional lintasan Jangkar-Celukan Bawang",
+     "u": "https://www.antaranews.com/berita/5928821/wamenhub-suntana-meninjau-operasional-lintasan-jangkar-celukan-bawang",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Menteri PU imbau pemudik manfaatkan posko Nataru untuk beristirahat",
+     "u": "https://jatim.antaranews.com/berita/1132478/menteri-pu-imbau-pemudik-manfaatkan-posko-nataru-untuk-beristirahat",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "1.077 Personel Gabungan Dikerahkan Amankan Nataru 2026 di Samarinda",
+     "u": "https://news.republika.co.id/berita/tq9htf7630000/1077-personel-gabungan-dikerahkan-amankan-nataru-2026-di-samarinda",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Libur Nataru 2027, Taman Margasatwa Ragunan Targetkan 100 Ribu Pengunjung",
+     "u": "https://news.republika.co.id/berita/tqaphu366/libur-nataru-2027-taman-margasatwa-ragunan-targetkan-100-ribu-pengunjung",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Setop Mengaspal Saat Libur Nataru, 293 Pemilik dan Sopir Angkot Dapat Kompensasi Rp200 Ribu",
+     "u": "https://rejabar.republika.co.id/berita/tq9q3t483/setop-mengaspal-saat-libur-nataru-293-pemilik-dan-sopir-angkot-dapat-kompensasi-rp200-ribu",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.8,
-    "volume": 0.722,
+    "sebaran": 0.875,
+    "volume": 0.632,
     "populer": 0.0,
-    "total": 0.661
+    "total": 0.683
+   },
+   "w": 7.1
+  },
+  {
+   "id": "enji",
+   "label": "Enji, putra eks Kapolri, jadi tersangka kepemilikan senpi ilegal dalam kasus tewasnya bos showroom",
+   "scope": "id",
+   "cat": "hukum",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Enji Baskoro",
+    "Polda Metro Jaya"
+   ],
+   "summary": "Polda Metro Jaya menetapkan Henry Baskoro Hendarso alias Enji sebagai tersangka kepemilikan senjata api ilegal, sementara penyebab tewasnya pemilik showroom berinisial SS di rumahnya masih diselidiki. Polisi menerima dua laporan terkait kematian itu dan Kompolnas menilai wajar bila publik curiga.",
+   "nOutlets": 7,
+   "nArticles": 10,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "CNN Indonesia",
+    "Detik",
+    "Katadata",
+    "Liputan6",
+    "Tempo",
+    "Tirto"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Polda Metro tetapkan Enji tersangka kepemilikan senpi dalam kasus tewasnya SS",
+     "u": "https://www.antaranews.com/berita/5929220/polda-metro-tetapkan-enji-tersangka-kepemilikan-senpi-dalam-kasus-tewasnya-ss",
+     "pop": false
+    },
+    {
+     "o": "detik",
+     "t": "Enji Tersangka Senpi Ilegal, Kasus Kematian Bos Showroom Masih Misterius",
+     "u": "https://news.detik.com/berita/d-8805444/enji-tersangka-senpi-ilegal-kasus-kematian-bos-showroom-masih-misterius",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Polisi Tetapkan Enji Jadi Tersangka Kepemilikan Senjata Api Ilegal",
+     "u": "https://www.liputan6.com/news/read/8357187/polisi-tetapkan-enji-jadi-tersangka-kepemilikan-senjata-api-ilegal",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Polda Metro Terima 2 Laporan Terkait Kematian Bos Showroom di Depok",
+     "u": "https://www.cnnindonesia.com/nasional/20261219204543-12-1440959/polda-metro-terima-2-laporan-terkait-kematian-bos-showroom-di-depok",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Enji Sempat Berbincang dengan Bos Showroom Sebelum Tewas",
+     "u": "https://cnnindonesia.com/nasional/20261219220330-12-1440969/enji-sempat-berbincang-dengan-bos-showroom-sebelum-tewas",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Kompolnas soal Kasus Penembakan Bos Showroom: Wajar Orang Curiga",
+     "u": "https://www.cnnindonesia.com/nasional/20261219223123-12-1440975/kompolnas-soal-kasus-penembakan-bos-showroom-wajar-orang-curiga",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Enji Anak Mantan Kapolri jadi Tersangka Kepemilikan Senjata Api Ilegal",
+     "u": "https://katadata.co.id/berita/nasional/6b26ad7e10f22/enji-anak-mantan-kapolri-jadi-tersangka-kepemilikan-senjata-api-ilegal",
+     "pop": false
+    },
+    {
+     "o": "tirto",
+     "t": "Fakta-Fakta Kasus Kematian SS di Rumah Enji Baskoro",
+     "u": "https://tirto.id/fakta-fakta-kasus-kematian-ss-di-rumah-enji-baskoro-ie1m",
+     "pop": false
+    },
+    {
+     "o": "tirto",
+     "t": "Polda Metro Tetapkan Enji Tersangka Kepemilikan Senpi Ilegal",
+     "u": "https://tirto.id/polda-metro-jaya-tetapkan-enji-tersangka-kepemilikan-senpi-ilegal-ie1W",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Polisi Tetapkan Enji Tersangka Kepemilikan Senjata Api",
+     "u": "https://www.tempo.co/hukum/polisi-tetapkan-enji-tersangka-kepemilikan-senjata-api-2311011",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.875,
+    "volume": 0.526,
+    "populer": 0.0,
+    "total": 0.657
    },
    "w": 6.9
   },
   {
    "id": "emas",
-   "label": "Harga emas Antam naik Rp15.000 menjadi Rp2,473 juta per gram",
+   "label": "Harga emas Antam turun Rp15.000 menjadi Rp2,458 juta per gram",
    "scope": "id",
    "cat": "ekonomi",
    "group": "ekonomi",
@@ -351,180 +440,162 @@
    "entities": [
     "Antam"
    ],
-   "summary": "Harga emas batangan Antam naik Rp15.000 menjadi Rp2.473.000 per gram setelah sehari sebelumnya anjlok, sementara harga emas dunia bergerak di bawah bayang-bayang ekspektasi kenaikan bunga The Fed.",
-   "nOutlets": 7,
-   "nArticles": 11,
+   "summary": "Harga emas batangan Antam pada Sabtu turun Rp15.000 menjadi Rp2.458.000 per gram, berbalik dari kenaikan sehari sebelumnya; harga jual kembali ikut turun dan harga perak Antam juga sedikit lebih murah.",
+   "nOutlets": 6,
+   "nArticles": 9,
    "nPopular": 0,
    "outletList": [
     "CNBC Indonesia",
     "CNN Indonesia",
     "Katadata",
-    "Kompas",
     "Kontan",
     "Liputan6",
-    "Tirto"
+    "Republika"
    ],
    "articles": [
     {
-     "o": "kompas",
-     "t": "Harga Emas Antam Hari Ini 18 Desember 2026 Naik Rp 15.000, Ini Rinciannya",
-     "u": "https://money.kompas.com/read/2026/12/18/130354226/harga-emas-antam-hari-ini-18-desember-2026-naik-rp-15000-ini-rinciannya",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Update Harga Emas Hari Ini di Pegadaian, Galeri 24 dan UBS Naik",
-     "u": "https://money.kompas.com/read/2026/12/18/152321526/update-harga-emas-hari-ini-di-pegadaian-galeri-24-dan-ubs-naik",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Kemarin Anjlok, Harga Emas Antam Hari Ini Naik Jadi Rp2.473.000",
-     "u": "https://tirto.id/kemarin-anjlok-harga-emas-antam-hari-ini-naik-jadi-rp2473000-ieXU",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Harga Emas Antam Naik Rp15 Ribu Jadi Rp2,473 Juta per Gram Hari Ini",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218093139-92-1440326/harga-emas-antam-naik-rp15-ribu-jadi-rp2473-juta-per-gram-hari-ini",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Harga Emas Antam Hari Ini 18 Desember 2026 Naik Rp 15.000 Jadi Rp 2.473.000",
-     "u": "https://katadata.co.id/finansial/keuangan/6b24f14c12d95/harga-emas-antam-hari-ini-18-desember-2026-naik-rp-15000-jadi-rp-2473000",
+     "o": "republika",
+     "t": "Harga Emas Antam Merosot, Kini Hanya Rp2.458.000 per Gram",
+     "u": "https://ekonomi.republika.co.id/berita/tq9ooe490/harga-emas-antam-merosot-kini-hanya-rp2458000-per-gram",
      "pop": false
     },
     {
      "o": "cnbc",
-     "t": "Harga Emas Dunia Bangkit, Tapi Pesta Bisa Bubar Gara-Gara The Fed",
-     "u": "https://www.cnbcindonesia.com/research/20261218062530-128-795232/harga-emas-dunia-bangkit-tapi-pesta-bisa-bubar-gara-gara-the-fed",
+     "t": "Harga Jual Kembali Emas Antam Logam Mulia Hari Ini Turun Rp 18.000",
+     "u": "https://www.cnbcindonesia.com/research/20261219075330-128-795591/harga-jual-kembali-emas-antam-logam-mulia-hari-ini-turun-rp-18000",
      "pop": false
     },
     {
      "o": "cnbc",
-     "t": "Harga Jual Emas Antam Logam Mulia Hari Ini Melonjak, Jadi Berapa?",
-     "u": "https://www.cnbcindonesia.com/research/20261218084844-128-795266/harga-jual-emas-antam-logam-mulia-hari-ini-melonjak-jadi-berapa",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini Turun Semua",
-     "u": "https://www.cnbcindonesia.com/research/20261218070927-128-795238/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-turun-semua",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Harga Emas Antam 18 Desember 2026 Melambung Rp 15.000, Cek Rincian di Sini",
-     "u": "https://www.liputan6.com/bisnis/read/8356319/harga-emas-antam-18-desember-2026-melambung-rp-15000-cek-rincian-di-sini",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Intip Harga Emas 24 Karat Hari Ini di Antam, Pegadaian hingga Hartadinata",
-     "u": "https://www.liputan6.com/bisnis/read/8356580/intip-harga-emas-24-karat-hari-ini-di-antam-pegadaian-hingga-hartadinata",
+     "t": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini Melonjak Semua",
+     "u": "https://www.cnbcindonesia.com/research/20261219073016-128-795589/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-melonjak-semua",
      "pop": false
     },
     {
      "o": "kontan",
-     "t": "Harga Emas Spot Makin Memudar Setelah Ekspektasi Kenaikan Lagi Bunga The Fed Menguat",
-     "u": "https://internasional.kontan.co.id/news/harga-emas-spot-makin-memudar-setelah-ekspektasi-kenaikan-lagi-bunga-the-fed-menguat",
+     "t": "Harga Emas Antam Turun Rp 15.000 pada 19 Desember 2026, Cek Daftarnya!",
+     "u": "https://investasi.kontan.co.id/news/harga-emas-antam-turun-rp-15000-pada-19-desember-2026-cek-daftarnya",
      "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.7,
-    "volume": 0.611,
-    "populer": 0.0,
-    "total": 0.573
-   },
-   "w": 6.2
-  },
-  {
-   "id": "enji",
-   "label": "Pemilik showroom tewas tertembak di rumah Enji, putra eks Kapolri",
-   "scope": "id",
-   "cat": "hukum",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Enji Baskoro",
-    "Polda Metro Jaya"
-   ],
-   "summary": "Seorang pemilik showroom mobil ditemukan tewas tertembak di rumah Henry Baskoro Hendarso alias Enji, putra mantan Kapolri, di Depok. Polisi memeriksa enam saksi dan Puslabfor menemukan proyektil sekitar 20 meter dari TKP, sementara ayah korban meragukan dugaan bunuh diri.",
-   "nOutlets": 7,
-   "nArticles": 8,
-   "nPopular": 0,
-   "outletList": [
-    "CNN Indonesia",
-    "Katadata",
-    "Kompas",
-    "Kumparan",
-    "Liputan6",
-    "Tempo",
-    "Tirto"
-   ],
-   "articles": [
+    },
     {
-     "o": "kompas",
-     "t": "Kronologi Bos Showroom Tewas di Rumah Enji Anak Eks Kapolri Bambang Hendarso",
-     "u": "https://megapolitan.kompas.com/read/2026/12/18/17131291/kronologi-bos-showroom-tewas-di-rumah-enji-anak-eks-kapolri-bambang",
+     "o": "cnn",
+     "t": "Harga Emas Antam Turun Rp15 Ribu Jadi Rp2,458 Juta Hari Ini",
+     "u": "https://www.cnnindonesia.com/ekonomi/20261219075647-92-1440732/harga-emas-antam-turun-rp15-ribu-jadi-rp2458-juta-hari-ini",
      "pop": false
     },
     {
      "o": "liputan6",
-     "t": "Pemilik Showroom Tewas di Rumah Enji, Ayah Tak Yakin Anaknya Tembak Diri Sendiri",
-     "u": "https://liputan6.com/news/read/8356818/pemilik-showroom-tewas-di-rumah-enji-ayah-tak-yakin-anaknya-tembak-diri-sendiri",
+     "t": "Cek Harga Emas 24 Karat 19 Desember 2026 di Antam, Pegadaian hingga Hartadinata",
+     "u": "https://www.liputan6.com/bisnis/read/8357037/cek-harga-emas-24-karat-19-desember-2026-di-antam-pegadaian-hingga-hartadinata",
      "pop": false
     },
     {
-     "o": "kumparan",
-     "t": "Foto: Olah TKP Kasus Penembakan Pengusaha Showroom di Rumah Enji, Depok",
-     "u": "https://kumparan.com/magang-foto/foto-olah-tkp-kasus-penembakan-pengusaha-showroom-di-rumah-enji-depok-28mwlQ2gbrz",
+     "o": "liputan6",
+     "t": "Harga Emas Perhiasan 19 Desember 2026: Termahal Sentuh Rp 2,18 Juta",
+     "u": "https://www.liputan6.com/bisnis/read/8356926/harga-emas-perhiasan-19-desember-2026-termahal-sentuh-rp-218-juta",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Harga Perak Antam 19 Desember 2026 Lebih Murah Rp 300",
+     "u": "https://www.liputan6.com/bisnis/read/8356939/harga-perak-antam-19-desember-2026-lebih-murah-rp-300",
      "pop": false
     },
     {
      "o": "katadata",
-     "t": "Pria Tewas di Rumah Putra Eks Kapolri, Polisi Periksa Enam Saksi",
-     "u": "https://katadata.co.id/berita/nasional/6b252d520c684/pria-tewas-di-rumah-putra-eks-kapolri-polisi-periksa-enam-saksi",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Puslabfor Temukan Proyektil 20 Meter dari Lokasi TKP di Rumah Enji",
-     "u": "https://www.cnnindonesia.com/nasional/20261218195951-12-1440671/puslabfor-temukan-proyektil-20-meter-dari-lokasi-tkp-di-rumah-enji",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Polisi Ungkap Kronologi Kematian Bos Showroom di Rumah Enji Baskoro",
-     "u": "https://www.cnnindonesia.com/nasional/20261218155113-12-1440544/polisi-ungkap-kronologi-kematian-bos-showroom-di-rumah-enji-baskoro",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Pemilik Showroom Mobil Tewas di Rumah Anak Eks Pejabat Polri",
-     "u": "https://www.tempo.co/hukum/pemilik-showroom-mobil-tewas-di-rumah-anak-eks-pejabat-polri-2310862",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Profil Henry Baskoro Hendarso Alias Enji & Rekam Jejaknya",
-     "u": "https://tirto.id/profil-henry-baskoro-hendarso-alias-enji-rekam-jejaknya-ieZu",
+     "t": "Harga Emas Hari Ini Antam di Pegadaian Rp2.337.000 per Gram (19 Desember 2026)",
+     "u": "https://databoks.katadata.co.id/pertambangan/statistik/a3e816fe77ecb50/harga-emas-hari-ini-antam-di-pegadaian-rp2337000-per-gram-19-desember-2026",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.7,
-    "volume": 0.444,
+    "sebaran": 0.75,
+    "volume": 0.474,
     "populer": 0.0,
-    "total": 0.531
+    "total": 0.568
    },
-   "w": 5.8
+   "w": 6.1
   },
   {
-   "id": "rupiah",
-   "label": "Rupiah menguat ke Rp18.413 per dolar AS di akhir pekan",
+   "id": "hambalang",
+   "label": "Prabowo kumpulkan pejabat di Hambalang, cek kesiapan Natal dan Tahun Baru",
+   "scope": "id",
+   "cat": "politik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Prabowo Subianto",
+    "Nataru"
+   ],
+   "summary": "Presiden Prabowo memanggil sejumlah pejabat, termasuk Panglima TNI dan Kapolri, ke Hambalang untuk rapat kesiapan Natal dan Tahun Baru. Seskab Teddy menyebut Presiden memberi perhatian khusus pada keselamatan masyarakat selama libur.",
+   "nOutlets": 6,
+   "nArticles": 7,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Bisnis Indonesia",
+    "Detik",
+    "Kompas",
+    "Kumparan",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Prabowo gelar rapat di Hambalang bahas persiapan Natal dan Tahun Baru",
+     "u": "https://www.antaranews.com/berita/5929229/prabowo-gelar-rapat-di-hambalang-bahas-persiapan-natal-dan-tahun-baru",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Presiden gelar rapat di Hambalang bahas persiapan libur Natal dan Tahun Baru",
+     "u": "https://megapolitan.antaranews.com/berita/570593/presiden-gelar-rapat-di-hambalang-bahas-persiapan-libur-natal-dan-tahun-baru",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Prabowo Kumpulkan Sejumlah Pejabat di Hambalang, Cek Kesiapan Natal dan Tahun Baru",
+     "u": "https://nasional.kompas.com/read/2026/12/19/22390201/prabowo-kumpulkan-sejumlah-pejabat-di-hambalang-cek-kesiapan-natal-dan-tahun",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Prabowo Panggil Sejumlah Tokoh ke Hambalang, Rapat Persiapan Nataru",
+     "u": "https://kabar24.bisnis.com/read/20261219/15/2030944/prabowo-panggil-sejumlah-tokoh-ke-hambalang-rapat-persiapan-nataru",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Prabowo Panggil Panglima TNI dan Kapolri ke Hambalang, Bahas Nataru",
+     "u": "https://www.liputan6.com/news/read/8357219/prabowo-panggil-panglima-tni-dan-kapolri-ke-hambalang-bahas-nataru",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Seskab Teddy: Prabowo Panggil Sejumlah Tokoh ke Hambalang, Bahas Kesiapan Nataru",
+     "u": "https://kumparan.com/zamachsyari-chawarazmi/seskab-teddy-prabowo-panggil-sejumlah-tokoh-ke-hambalang-bahas-kesiapan-nataru-28nShJcNigQ",
+     "pop": false
+    },
+    {
+     "o": "detik",
+     "t": "Seskab: Presiden Prabowo Atensi Khusus Keselamatan Masyarakat Jelang Nataru",
+     "u": "https://news.detik.com/berita/d-8805644/seskab-presiden-prabowo-atensi-khusus-keselamatan-masyarakat-jelang-nataru",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.75,
+    "volume": 0.368,
+    "populer": 0.0,
+    "total": 0.542
+   },
+   "w": 5.9
+  },
+  {
+   "id": "pangan",
+   "label": "Wapres Amran minta harga pangan dijaga jelang Nataru, Bulog siapkan operasi pasar",
    "scope": "id",
    "cat": "ekonomi",
    "group": "ekonomi",
@@ -532,148 +603,485 @@
     "ekonomi"
    ],
    "entities": [
-    "Bank Indonesia",
-    "rupiah"
+    "Amran Sulaiman",
+    "Bulog",
+    "Kementan",
+    "Nataru"
    ],
-   "summary": "Rupiah spot menguat 0,19% ke Rp18.413 per dolar AS pada Jumat seiring melemahnya indeks dolar. Pemerintah, lewat Wamenko Dradjad Wibowo, meminta masyarakat tidak mempercayai ramalan rupiah akan menembus Rp25.000.",
-   "nOutlets": 5,
-   "nArticles": 7,
-   "nPopular": 0,
-   "outletList": [
-    "CNBC Indonesia",
-    "CNN Indonesia",
-    "Kontan",
-    "Liputan6",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "kontan",
-     "t": "Rupiah Spot Menguat 0,19% ke Rp 18.413 per Dolar AS pada Jumat (18/12)",
-     "u": "https://investasi.kontan.co.id/news/rupiah-spot-menguat-019-ke-rp-18413-per-dolar-as-pada-jumat-1812",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Rupiah Gagah ke Rp18.413 per Dolar AS Akhir Pekan Ini",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218154428-78-1440539/rupiah-gagah-ke-rp18413-per-dolar-as-akhir-pekan-ini",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Wamenko Dradjad Minta Warga Tak Telan Ramalan Rupiah Bakal Rp25 Ribu",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218170641-532-1440591/wamenko-dradjad-minta-warga-tak-telan-ramalan-rupiah-bakal-rp25-ribu",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Rupiah Dibuka ke Level Rp18.435 per Dolar AS",
-     "u": "https://www.cnbcindonesia.com/market/20261218090550-17-795285/rupiah-dibuka-ke-level-rp18435-per-dolar-as",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Rupiah Sore Ini Menguat 0,14% ke Rp18.395 per Dolar AS",
-     "u": "https://www.cnbcindonesia.com/market/20261218150508-17-795425/rupiah-sore-ini-menguat-014-ke-rp18395-per-dolar-as",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Indeks Dolar AS Tertekan, Rupiah Menguat ke 18.413",
-     "u": "https://www.liputan6.com/bisnis/read/8356783/indeks-dolar-as-tertekan-rupiah-menguat-ke-18413",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Kurs Rupiah Hari Ini Dibuka Menguat Rp18.239 per Dolar AS",
-     "u": "https://tirto.id/kurs-rupiah-hari-ini-18-desember-2026-dibuka-menguat-rp18239-per-dolar-as-ieXX",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.5,
-    "volume": 0.389,
-    "populer": 0.0,
-    "total": 0.397
-   },
-   "w": 4.6
-  },
-  {
-   "id": "bbm",
-   "label": "Bahlil jamin harga BBM subsidi tak naik hingga 31 Desember, 2027 \"dipikir lagi\"",
-   "scope": "id",
-   "cat": "energi",
-   "group": "energi",
-   "focus": [
-    "energi",
-    "ekonomi",
-    "politik"
-   ],
-   "entities": [
-    "Bahlil Lahadalia",
-    "Kementerian ESDM",
-    "Pertamina"
-   ],
-   "summary": "Menteri ESDM Bahlil Lahadalia memastikan harga BBM subsidi tidak naik sampai 31 Desember 2026, namun menyebut kebijakan untuk 2027 akan dipertimbangkan lagi karena beban subsidi energi naik hingga 100 persen.",
+   "summary": "Wakil Presiden Amran Sulaiman memantau harga beras, daging, dan cabai serta memerintahkan Kementan dan Bulog menjaga harga menjelang Natal dan Tahun Baru, ketika sejumlah harga pangan mulai naik. Bulog menyiapkan operasi pasar murah pekan depan.",
    "nOutlets": 5,
    "nArticles": 6,
    "nPopular": 0,
    "outletList": [
+    "Antara",
     "CNN Indonesia",
-    "Kompas",
     "Kumparan",
-    "Republika",
+    "Liputan6",
     "Tempo"
    ],
    "articles": [
     {
-     "o": "kompas",
-     "t": "Bahlil Buka Suara soal Isu Kenaikan Harga BBM Subsidi Tahun Depan",
-     "u": "https://money.kompas.com/read/2026/12/18/160205126/bahlil-buka-suara-soal-isu-kenaikan-harga-bbm-subsidi-tahun-depan",
+     "o": "antara",
+     "t": "Wapres ingatkan harga-harga dijaga jelang libur Natal dan Tahun Baru",
+     "u": "https://www.antaranews.com/berita/5929058/wapres-ingatkan-harga-harga-dijaga-jelang-libur-natal-dan-tahun-baru",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Pemprov Sulbar pantau harga pangan jelang Nataru",
+     "u": "https://makassar.antaranews.com/berita/647300/pemprov-sulbar-pantau-harga-pangan-jelang-nataru",
      "pop": false
     },
     {
      "o": "kumparan",
-     "t": "Bahlil Jamin Harga BBM Tak Naik sampai 31 Desember 2026: 1 Januari 2027 Kita Pikir Lagi",
-     "u": "https://kumparan.com/moh-fajri/bahlil-jamin-harga-bbm-tak-naik-sampai-31-desember-2026-1-januari-2027-kita-pikir-lagi-28mwyE03cN9",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Populer: Bahlil Jamin BBM Tak Naik sampai 31 Desember; Target 19 Juta Wisman",
-     "u": "https://kumparan.com/tim-kumparan/populer-bahlil-jamin-bbm-tak-naik-sampai-31-desember-target-19-juta-wisman-28mzIsnGi48",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Bahlil Ungkap Beban Subsidi Energi Naik 100 Persen, Harga BBM Bakal Naik?",
-     "u": "https://ekonomi.republika.co.id/berita/tq8g7r490/bahlil-ungkap-beban-subsidi-energi-naik-100-persen-harga-bbm-bakal-naik",
+     "t": "Wapres Amran Perintahkan Kementan-Bulog Jaga Harga Pangan Jelang Nataru",
+     "u": "https://kumparan.com/kumparanbisnis/wapres-amran-perintahkan-kementan-bulog-jaga-harga-pangan-jelang-nataru-28nPJxcuCFB",
      "pop": false
     },
     {
      "o": "cnn",
-     "t": "Bahlil Pastikan Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218205331-85-1440696/bahlil-pastikan-harga-bbm-subsidi-tak-naik-sampai-31-desember-2026",
+     "t": "Wapres Amran Pantau Harga Beras, Daging dan Cabai Jelang Nataru",
+     "u": "https://www.cnnindonesia.com/ekonomi/20261219190154-92-1440941/wapres-amran-pantau-harga-beras-daging-dan-cabai-jelang-nataru",
      "pop": false
     },
     {
      "o": "tempo",
-     "t": "Kata Bahlil soal Harga BBM Bersubsidi pada 2027",
-     "u": "https://www.tempo.co/ekonomi/kata-bahlil-soal-harga-bbm-bersubsidi-pada-2027-2310858",
+     "t": "Harga Pangan Naik Menjelang Natal dan Tahun Baru",
+     "u": "https://www.tempo.co/ekonomi/harga-pangan-naik-menjelang-natal-dan-tahun-baru-2310997",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Bulog Siap Operasi Pasar Murah Pekan Depan",
+     "u": "https://www.liputan6.com/bisnis/read/8357047/bulog-siap-operasi-pasar-murah-pekan-depan",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.625,
+    "volume": 0.316,
+    "populer": 0.0,
+    "total": 0.454
+   },
+   "w": 5.1
+  },
+  {
+   "id": "ligainggris",
+   "label": "Liga Inggris pekan ke-16: Haaland bawa Man City menang, Arsenal vs MU dinanti",
+   "scope": "world",
+   "cat": "olahraga",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Liga Inggris"
+   ],
+   "summary": "Pekan ke-16 Liga Inggris berlangsung akhir pekan ini; dua gol Erling Haaland memenangkan Manchester City atas Hull City, sementara laga besar Arsenal melawan Manchester United menjadi sorotan.",
+   "nOutlets": 4,
+   "nArticles": 6,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "Detik",
+    "Kompas",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "detik",
+     "t": "Jadwal Liga Inggris Malam Ini: Man City dan Liverpool Main",
+     "u": "https://www.detik.com/jabar/sepakbola/d-8804903/jadwal-liga-inggris-malam-ini-man-city-dan-liverpool-main",
+     "pop": false
+    },
+    {
+     "o": "detik",
+     "t": "Man City Vs Hull City: Dua Gol Haaland Menangkan The Citizens",
+     "u": "https://sport.detik.com/sepakbola/liga-inggris/d-8805608/man-city-vs-hull-city-dua-gol-haaland-menangkan-the-citizens",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Arsenal Vs Man United: Arteta Kenal Pochettino, Ogah Tertipu oleh MU",
+     "u": "https://bola.kompas.com/read/2026/12/19/15505558/arsenal-vs-man-united-arteta-kenal-pochettino-ogah-tertipu-oleh-mu",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Jadwal Liga Inggris Pekan ke-16: Liverpool Vs Tottenham, Arsenal Vs Man United",
+     "u": "https://bola.kompas.com/read/2026/12/19/04070468/jadwal-liga-inggris-pekan-ke-16-liverpool-vs-tottenham-arsenal-vs-man-united",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Prediksi Man City vs Hull City, Head to Head dan Susunan Pemain",
+     "u": "https://bola.bisnis.com/read/20261219/393/2030925/prediksi-man-city-vs-hull-city-head-to-head-dan-susunan-pemain",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Jadwal Bola Liga Inggris, Italia, dan Spanyol Malam Ini: Liverpool, Juventus, dan Barcelona Beraksi",
+     "u": "https://news.republika.co.id/berita/tq9nyu348/jadwal-bola-liga-inggris-italia-dan-spanyol-malam-ini-liverpool-juventus-dan-barcelona-beraksi",
      "pop": false
     }
    ],
    "score": {
     "sebaran": 0.5,
-    "volume": 0.333,
+    "volume": 0.316,
     "populer": 0.0,
-    "total": 0.383
+    "total": 0.379
    },
    "w": 4.4
   },
   {
-   "id": "mbg",
-   "label": "BGN klaim keracunan MBG turun, singgung dapur di ruko dan dugaan sabotase",
+   "id": "esports",
+   "label": "Timnas esports juara MLBB Women dan PUBG Mobile raih perunggu di IESF WEC 2026",
+   "scope": "id",
+   "cat": "olahraga",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "IESF WEC 2026"
+   ],
+   "summary": "Timnas esports Indonesia menjuarai nomor MLBB Women di IESF World Esports Championship 2026 setelah mengalahkan Mesir 3-2, sementara tim PUBG Mobile meraih medali perunggu.",
+   "nOutlets": 4,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Bisnis Indonesia",
+    "Katadata",
+    "Kontan"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "PUBG Mobile Indonesia sabet perunggu IESF WEC 2026",
+     "u": "https://antaranews.com/berita/5929310/pubg-mobile-indonesia-sabet-perunggu-iesf-wec-2026",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Timnas Esports Indonesia Juara MLBB Women IESF WEC 2026, Kalahkan Mesir 3-2",
+     "u": "https://foto.bisnis.com/view/20261219/2030896/timnas-esports-indonesia-juara-mlbb-women-iesf-wec-2026-kalahkan-mesir-3-2",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "Hasil dan Jadwal IESF WEC26 Day 3: MLBB Women Juara, Cek Jadwal Kontingen Lain",
+     "u": "https://lifestyle.kontan.co.id/news/hasil-dan-jadwal-iesf-wec26-day-3-mlbb-women-juara-cek-jadwal-kontingen-lain-1",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Jadwal IESF WEC 2026 MLBB Hari Ini: Final Putri dan Link Live Streaming",
+     "u": "https://katadata.co.id/lifestyle/varia/6b24e5f34441e/jadwal-iesf-wec-2026-mlbb-hari-ini-final-putri-dan-link-live-streaming",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.211,
+    "populer": 0.0,
+    "total": 0.353
+   },
+   "w": 4.2
+  },
+  {
+   "id": "serie",
+   "label": "Serie A: Lazio kukuh di puncak usai menang 6-2, Inter bangkit di Lecce",
+   "scope": "world",
+   "cat": "olahraga",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Liga Italia"
+   ],
+   "summary": "Lazio menjaga posisi puncak klasemen Serie A setelah menang 6-2 atas Frosinone, sementara Inter Milan mengakhiri rentetan tanpa kemenangan dengan pesta gol ke gawang Lecce.",
+   "nOutlets": 4,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
+    "CNN Indonesia",
+    "Detik",
+    "Kompas",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "detik",
+     "t": "Hasil, Jadwal, Klasemen Liga Italia: Lazio Kukuh di Puncak, Dibayangi Inter",
+     "u": "https://sport.detik.com/sepakbola/liga-italia/d-8804772/hasil-jadwal-klasemen-liga-italia-lazio-kukuh-di-puncak-dibayangi-inter",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Klasemen Liga Italia: Lazio Kuat di Puncak Usai Kalahkan Frosinone 6-2",
+     "u": "https://bola.kompas.com/read/2026/12/19/06351938/klasemen-liga-italia-lazio-kuat-di-puncak-usai-kalahkan-frosinone-6-2",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "FOTO: 6 Gol Lazio Bikin Elang Terbang Tinggi",
+     "u": "https://www.cnnindonesia.com/olahraga/20261219103533-144-1440773/foto-6-gol-lazio-bikin-elang-terbang-tinggi",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Inter Pesta Gol ke Gawang Lecce, Akhiri Rentetan Laga tanpa Kemenangan",
+     "u": "https://news.republika.co.id/berita/tq9ive348/inter-pesta-gol-ke-gawang-lecce-akhiri-rentetan-laga-tanpa-kemenangan",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.211,
+    "populer": 0.0,
+    "total": 0.353
+   },
+   "w": 4.2
+  },
+  {
+   "id": "dagang",
+   "label": "IEU-CEPA berlaku 1 Januari 2027 dan amendemen dagang RI-AS diteken",
+   "scope": "id",
+   "cat": "ekonomi",
+   "group": "ekonomi",
+   "focus": [
+    "ekonomi",
+    "politik"
+   ],
+   "entities": [
+    "Uni Eropa",
+    "Amerika Serikat",
+    "Airlangga Hartarto"
+   ],
+   "summary": "Perjanjian IEU-CEPA mulai berlaku 1 Januari 2027 sehingga tarif untuk sekitar 90 persen produk Indonesia ke Uni Eropa menjadi nol. Dalam pekan yang sama Indonesia dan AS meneken amendemen perjanjian dagang yang menurut Airlangga mengikat batas atas tarif 18 persen.",
+   "nOutlets": 3,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "Katadata",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "bisnis",
+     "t": "IEU-CEPA Berlaku 1 Januari 2027: Ekspor CPO hingga Tekstil RI ke Eropa Bebas Tarif",
+     "u": "https://ekonomi.bisnis.com/read/20261219/9/2030846/ieu-cepa-berlaku-1-januari-2027-ekspor-cpo-hingga-tekstil-ri-ke-eropa-bebas-tarif",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "RI-AS Teken Amendemen ART, Airlangga Sebut Batas Atas Tarif Dagang 18% Sudah Mengikat",
+     "u": "https://ekonomi.bisnis.com/read/20261219/9/2030851/ri-as-teken-amendemen-art-airlangga-sebut-batas-atas-tarif-dagang-18-sudah-mengikat",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Indonesia Amankan Kesepakatan Dagang dengan AS dan Uni Eropa dalam Sepekan",
+     "u": "https://www.liputan6.com/bisnis/read/8357064/indonesia-amankan-kesepakatan-dagang-dengan-as-dan-uni-eropa-dalam-sepekan",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Tarif untuk 90,4% Produk Indonesia ke Uni Eropa Jadi Nol Mulai 1 Januari 2027",
+     "u": "https://katadata.co.id/berita/nasional/6b26041880627/tarif-untuk-90-4-produk-indonesia-ke-uni-eropa-jadi-nol-mulai-1-januari-2027",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.375,
+    "volume": 0.211,
+    "populer": 0.0,
+    "total": 0.278
+   },
+   "w": 3.5
+  },
+  {
+   "id": "g20",
+   "label": "Prabowo bawa pulang hasil KTT G20 Miami, termasuk peluang investasi Rp62 triliun",
+   "scope": "id",
+   "cat": "politik",
+   "group": "politik",
+   "focus": [
+    "politik",
+    "ekonomi"
+   ],
+   "entities": [
+    "Prabowo Subianto",
+    "G20"
+   ],
+   "summary": "Presiden Prabowo memaparkan hasil pertemuannya dengan sekitar 40 pemimpin dunia di KTT G20 Miami, termasuk peluang investasi senilai Rp62 triliun; Menkomdigi menyebut kunjungan itu membuka peluang industri keamanan siber.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "Katadata",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "bisnis",
+     "t": "Prabowo Ungkap Hasil Pertemuan dengan 40 Pemimpin Dunia di KTT G20 Miami",
+     "u": "https://kabar24.bisnis.com/read/20261219/15/2030845/prabowo-ungkap-hasil-pertemuan-dengan-40-pemimpin-dunia-di-ktt-g20-miami",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Prabowo Bawa Peluang Investasi Rp 62 Triliun dari Forum G20 di AS",
+     "u": "https://www.liputan6.com/news/read/8357105/prabowo-bawa-peluang-investasi-rp-62-triliun-dari-forum-g20-di-as",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Menkomdigi: Diplomasi Presiden di Miami Buka Peluang Industri Keamanan Siber",
+     "u": "https://katadata.co.id/berita/nasional/6b265ba7b5535/menkomdigi-diplomasi-presiden-di-miami-buka-peluang-industri-keamanan-siber",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.375,
+    "volume": 0.158,
+    "populer": 0.0,
+    "total": 0.264
+   },
+   "w": 3.4
+  },
+  {
+   "id": "cuaca",
+   "label": "BMKG: 16 provinsi siaga cuaca ekstrem jelang Nataru, hujan lebat hingga Januari",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "BMKG",
+    "Hujan lebat",
+    "Nataru"
+   ],
+   "summary": "BMKG mengingatkan 16 provinsi berstatus siaga cuaca ekstrem menjelang libur Nataru dan memperkirakan hujan lebat di Pulau Jawa berlanjut hingga Januari 2027; Jawa Timur memetakan puluhan titik rawan banjir dan longsor.",
+   "nOutlets": 2,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "CNBC Indonesia",
+    "CNN Indonesia"
+   ],
+   "articles": [
+    {
+     "o": "cnbc",
+     "t": "Waspada! 16 Provinsi Siaga Cuaca Ekstrem Jelang Libur Nataru 2026/2027",
+     "u": "https://www.cnbcindonesia.com/lifestyle/20261219074448-33-795590/waspada-16-provinsi-siaga-cuaca-ekstrem-jelang-libur-nataru-2026-2027",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Pulau Jawa Hati-Hati! BMKG Ingatkan Hujan Lebat Sampai Januari 2027",
+     "u": "https://www.cnbcindonesia.com/news/20261219193534-4-795665/pulau-jawa-hati-hati-bmkg-ingatkan-hujan-lebat-sampai-januari-2027",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Nataru di Jatim, Waspadai 96 Titik Banjir dan 51 Titik Longsor",
+     "u": "https://www.cnnindonesia.com/nasional/20261219101423-20-1440770/nataru-di-jatim-waspadai-96-titik-banjir-dan-51-titik-longsor",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.158,
+    "populer": 0.0,
+    "total": 0.189
+   },
+   "w": 2.7
+  },
+  {
+   "id": "bankdunia",
+   "label": "ECB dan BOJ naikkan suku bunga di akhir tahun, sinyal kenaikan lanjutan 2027",
+   "scope": "world",
+   "cat": "ekonomi",
+   "group": "ekonomi",
+   "focus": [
+    "ekonomi"
+   ],
+   "entities": [
+    "Bank of Japan",
+    "The Fed"
+   ],
+   "summary": "Bank Sentral Eropa dan Bank of Japan menaikkan suku bunga menjelang akhir tahun, sementara The Fed dan BOJ memberi sinyal kenaikan lanjutan pada 2027.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Bloomberg",
+    "Kontan"
+   ],
+   "articles": [
+    {
+     "o": "bloomberg",
+     "t": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "The Fed dan BOJ Sinyalkan Kenaikan Suku Bunga Lagi pada 2027, Eropa Lebih Hati-Hati",
+     "u": "https://internasional.kontan.co.id/news/the-fed-dan-boj-sinyalkan-kenaikan-suku-bunga-lagi-pada-2027-eropa-lebih-hati-hati",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.105,
+    "populer": 0.0,
+    "total": 0.176
+   },
+   "w": 2.6
+  },
+  {
+   "id": "barca",
+   "label": "Barcelona bidik kemenangan ke-12 beruntun saat jamu Real Sociedad",
+   "scope": "world",
+   "cat": "olahraga",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Liga Spanyol"
+   ],
+   "summary": "Barcelona yang unggul jauh di puncak La Liga menjamu Real Sociedad dengan target kemenangan ke-12 secara beruntun.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "Kompas"
+   ],
+   "articles": [
+    {
+     "o": "kompas",
+     "t": "Prediksi Line Up dan Skor Barcelona Vs Real Sociedad di Liga Spanyol",
+     "u": "https://bola.kompas.com/read/2026/12/19/20062928/prediksi-line-up-dan-skor-barcelona-vs-real-sociedad-di-liga-spanyol",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Preview Barcelona vs Real Sociedad: Bidik Kemenangan Ke-12 Beruntun, Head to Head dan Prediksi Line Up",
+     "u": "https://bola.bisnis.com/read/20261219/394/2030927/preview-barcelona-vs-real-sociedad-bidik-kemenangan-ke-12-beruntun-head-to-head-dan-prediksi-line-up",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.105,
+    "populer": 0.0,
+    "total": 0.176
+   },
+   "w": 2.6
+  },
+  {
+   "id": "bgn",
+   "label": "BGN pangkas lagi anggaran MBG Rp20,3 triliun, targetkan 20 ribu CCTV dapur SPPG",
    "scope": "id",
    "cat": "politik",
    "group": "politik",
@@ -685,60 +1093,39 @@
     "Badan Gizi Nasional",
     "MBG"
    ],
-   "summary": "Kepala Badan Gizi Nasional menyatakan kasus keracunan Makan Bergizi Gratis menurun berkat pengawasan, sambil mengungkap temuan dapur MBG di ruko bersebelahan kandang hewan dan dugaan sabotase yang diserahkan ke polisi. Penyaluran MBG baru dilanjutkan 6 Januari 2027 setelah libur sekolah.",
-   "nOutlets": 5,
-   "nArticles": 5,
+   "summary": "Badan Gizi Nasional kembali memangkas anggaran program Makan Bergizi Gratis sebesar Rp20,3 triliun, sembari menargetkan lebih dari 20 ribu CCTV dapur SPPG terhubung ke pusat pada akhir 2026.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "CNBC Indonesia",
-    "Detik",
     "Katadata",
-    "Kompas",
     "Republika"
    ],
    "articles": [
     {
-     "o": "kompas",
-     "t": "Kepala BGN Ungkap Ada Temuan Dapur MBG di Ruko: Di Sebelahnya Ada Kandang Hewan",
-     "u": "https://nasional.kompas.com/read/2026/12/18/16052381/kepala-bgn-ungkap-ada-temuan-dapur-mbg-di-ruko-di-sebelahnya-ada-kandang",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Bos BGN Sudaryono Pamer Kasus Keracunan MBG Turun, Ini Datanya",
-     "u": "https://www.cnbcindonesia.com/news/20261218160209-4-795446/bos-bgn-sudaryono-pamer-kasus-keracunan-mbg-turun-ini-datanya",
-     "pop": false
-    },
-    {
      "o": "katadata",
-     "t": "Kepala BGN Singgung Dugaan Sabotase Dapur MBG, Serahkan ke Kepolisian",
-     "u": "https://katadata.co.id/berita/nasional/6b2505195efc0/kepala-bgn-singgung-dugaan-sabotase-dapur-mbg-serahkan-ke-kepolisian",
+     "t": "BGN Pangkas Lagi Anggaran MBG Rp 20,3 Triliun",
+     "u": "https://katadata.co.id/berita/nasional/6b25f8a378443/bgn-pangkas-lagi-anggaran-mbg-rp-20-3-triliun",
      "pop": false
     },
     {
      "o": "republika",
-     "t": "BGN: Keracunan MBG Minim Karena Pengawasan dan Kedisiplinan Meningkat",
-     "u": "https://news.republika.co.id/berita/tq8yhi393/bgn-keracunan-mbg-minim-karena-pengawasan-dan-kedisiplinan-meningkat",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Libur Sekolah, MBG Baru Disalurkan Lagi 6 Januari 2027",
-     "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8803820/libur-sekolah-mbg-baru-disalurkan-lagi-6-januari-2027",
+     "t": "BGN Targetkan Lebih dari 20 Ribu CCTV Dapur SPPG Terkoneksi ke Pusat pada Akhir 2026",
+     "u": "https://news.republika.co.id/berita/tq9qup483/bgn-targetkan-lebih-dari-20-ribu-cctv-dapur-sppg-terkoneksi-ke-pusat-pada-akhir-2026",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.5,
-    "volume": 0.278,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.369
+    "total": 0.176
    },
-   "w": 4.3
+   "w": 2.6
   },
   {
-   "id": "bulog",
-   "label": "Bulog pastikan stok beras aman hingga 2027 dan harga pangan stabil jelang Nataru",
+   "id": "bpr",
+   "label": "OJK cabut izin BPR Wira Ardana Sejahtera, jumlah bank tutup 2026 jadi 20",
    "scope": "id",
    "cat": "ekonomi",
    "group": "ekonomi",
@@ -746,180 +1133,164 @@
     "ekonomi"
    ],
    "entities": [
-    "Perum Bulog"
+    "OJK"
    ],
-   "summary": "Direktur Utama Bulog meninjau Gudang Sangiang dan pasar, memastikan cadangan beras pemerintah aman hingga pertengahan 2027 dan harga pangan stabil jelang Nataru; Bulog juga siap menyerap 4,4 juta ton beras petani pada 2027.",
-   "nOutlets": 4,
-   "nArticles": 5,
+   "summary": "OJK mencabut izin usaha BPR Wira Ardana Sejahtera di Solo, menambah daftar bank perekonomian rakyat yang ditutup sepanjang 2026 menjadi 20.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "Detik",
-    "Katadata",
-    "Tempo",
-    "Tirto"
+    "Bisnis Indonesia",
+    "Kontan"
    ],
    "articles": [
     {
-     "o": "tirto",
-     "t": "Dirut BULOG Cek Gudang Sangiang, Stok Beras Aman hingga 2027",
-     "u": "https://tirto.id/dirut-bulog-cek-gudang-sangiang-stok-beras-aman-hingga-2027-ieYz",
+     "o": "kontan",
+     "t": "OJK Cabut Izin Usaha BPR Wira Ardana Sejahtera",
+     "u": "https://keuangan.kontan.co.id/news/ojk-cabut-izin-usaha-bpr-wira-ardana-sejahtera",
      "pop": false
     },
     {
-     "o": "detik",
-     "t": "Dirut BULOG Tinjau Gudang Sangiang, Stok CBP Aman hingga Pertengahan 2027",
-     "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8803589/dirut-bulog-tinjau-gudang-sangiang-stok-cbp-aman-hingga-pertengahan-2027",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Dirut BULOG Tinjau Gudang Sangiang, Stok CBP Aman hingga Pertengahan 2027",
-     "u": "https://katadata.co.id/berita/nasional/6b24c9f9d4eec/dirut-bulog-tinjau-gudang-sangiang-stok-cbp-aman-hingga-pertengahan-2027",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Dirut BULOG Sidak Pasar Anyar, Harga Pangan Terpantau Stabil Jelang Nataru",
-     "u": "https://katadata.co.id/berita/nasional/6b24d57857f6e/dirut-bulog-sidak-pasar-anyar-harga-pangan-terpantau-stabil-jelang-nataru",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Bulog Siap Serap 4,4 Juta Ton Beras dari Petani pada 2027",
-     "u": "https://www.tempo.co/ekonomi/bulog-siap-serap-4-4-juta-ton-beras-dari-petani-pada-2027-2310847",
+     "o": "bisnis",
+     "t": "Daftar Terbaru 20 Bank Bangkrut Ditutup OJK di 2026, Teranyar dari Solo",
+     "u": "https://finansial.bisnis.com/read/20261219/90/2030859/daftar-terbaru-20-bank-bangkrut-ditutup-ojk-di-2026-teranyar-dari-solo",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.4,
-    "volume": 0.278,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.309
+    "total": 0.176
    },
-   "w": 3.8
+   "w": 2.6
   },
   {
-   "id": "papua",
-   "label": "Wapres Amran pimpin rapat lanjutan penanganan Papua dan laporkan ke Presiden",
-   "scope": "id",
-   "cat": "politik",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
+   "id": "dune",
+   "label": "China batalkan pemutaran perdana Dune: Part Three terkait kontroversi Dalai Lama",
+   "scope": "world",
+   "cat": "hiburan",
+   "group": "umum",
+   "focus": [],
    "entities": [
-    "Amran Sulaiman",
-    "Papua"
+    "China",
+    "Dune: Part Three"
    ],
-   "summary": "Wakil Presiden Amran Sulaiman kembali menggelar rapat pagi soal Papua, menyoroti pengangguran dan potensi kopi hingga sagu, lalu melaporkan perkembangannya kepada Presiden. Kementerian PU melibatkan warga lokal dalam pemulihan infrastruktur Wamena.",
-   "nOutlets": 4,
-   "nArticles": 5,
+   "summary": "China mendadak menarik jadwal pemutaran perdana film Dune: Part Three dari bioskop di tengah kontroversi terkait Dalai Lama.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "Antara",
     "CNN Indonesia",
-    "Kompas",
-    "Liputan6"
+    "Kontan"
    ],
    "articles": [
     {
-     "o": "kompas",
-     "t": "Wapres Amran Kembali Rapat Pagi soal Papua, Datang Sejak Subuh",
-     "u": "https://nasional.kompas.com/read/2026/12/18/07580711/wapres-amran-kembali-rapat-pagi-soal-papua-datang-sejak-subuh",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Soroti Pengangguran Papua, Wapres Amran Minta Potensi Kopi hingga Sagu Dikembangkan",
-     "u": "https://nasional.kompas.com/read/2026/12/18/19511921/soroti-pengangguran-papua-wapres-amran-minta-potensi-kopi-hingga-sagu",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Wapres laporkan perkembangan penanganan Papua kepada Presiden Prabowo",
-     "u": "https://www.antaranews.com/berita/5928023/wapres-laporkan-perkembangan-penanganan-papua-kepada-presiden-prabowo",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Wapres Amran Gelar Rapat Lanjutan soal Papua, Ini Fokusnya",
-     "u": "https://www.liputan6.com/news/read/8356323/wapres-amran-gelar-rapat-lanjutan-soal-papua-ini-fokusnya",
+     "o": "kontan",
+     "t": "Kontroversi Dalai Lama, Pemutaran Perdana Film Dune: Part Three di China Dibatalkan",
+     "u": "https://internasional.kontan.co.id/news/kontroversi-dalai-lama-pemutaran-perdana-film-dune-part-three-di-china-dibatalkan",
      "pop": false
     },
     {
      "o": "cnn",
-     "t": "Menteri PU Libatkan Warga Lokal dalam Pemulihan Infrastruktur Wamena",
-     "u": "https://www.cnnindonesia.com/nasional/20261218174017-25-1440612/menteri-pu-libatkan-warga-lokal-dalam-pemulihan-infrastruktur-wamena",
+     "t": "China Mendadak Tarik Jadwal Preview Dune: Part Three dari Bioskop",
+     "u": "https://www.cnnindonesia.com/hiburan/20261219123143-220-1440823/china-mendadak-tarik-jadwal-preview-dune-part-three-dari-bioskop",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.4,
-    "volume": 0.278,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.309
+    "total": 0.176
    },
-   "w": 3.8
+   "w": 2.6
   },
   {
-   "id": "bursaasia",
-   "label": "Saham AI kembali diburu: Nvidia melonjak, bursa Asia menguat",
+   "id": "hokkaido",
+   "label": "Gempa M7,2 guncang Hokkaido, Jepang peringatkan risiko gempa besar",
    "scope": "world",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi"
-   ],
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
    "entities": [
-    "Nvidia"
+    "Jepang",
+    "Hokkaido"
    ],
-   "summary": "Investor kembali memburu saham kecerdasan buatan sehingga Nvidia melonjak hampir 12 persen, mengangkat saham teknologi dan sebagian bursa Asia, termasuk Nikkei.",
-   "nOutlets": 4,
-   "nArticles": 4,
+   "summary": "Gempa bermagnitudo 7,2 mengguncang Hokkaido dan sempat memicu ancaman tsunami; badan meteorologi Jepang kemudian memperingatkan meningkatnya risiko gempa besar di lepas pantai Hokkaido.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
     "CNBC Indonesia",
-    "Kompas",
-    "Liputan6",
     "Nikkei Asia"
    ],
    "articles": [
     {
-     "o": "kompas",
-     "t": "Investor Kembali Berburu Saham AI, Nvidia Melonjak Hampir 12 Persen",
-     "u": "https://money.kompas.com/read/2026/12/18/101116926/investor-kembali-berburu-saham-ai-nvidia-melonjak-hampir-12-persen",
+     "o": "cnbc",
+     "t": "Gempa Kekuatan M7,2 Guncang Hokkaido, Tsunami Sempat Ancam Jepang Lagi",
+     "u": "https://www.cnbcindonesia.com/news/20261219051143-4-795572/gempa-kekuatan-m72-guncang-hokkaido-tsunami-sempat-ancam-jepang-lagi",
      "pop": false
     },
     {
      "o": "nikkei",
-     "t": "Asian shares gain after Nvidia powers rise in US tech stocks",
-     "u": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Saham-Saham Teknologi Jadi Sorotan, Bursa Asia Bergerak Bervariatif",
-     "u": "https://www.cnbcindonesia.com/market/20261218083122-17-795259/saham-saham-teknologi-jadi-sorotan-bursa-asia-bergerak-bervariatif",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Bursa Saham Asia Bervariasi, Nikkei Melonjak 0,87%",
-     "u": "https://www.liputan6.com/bisnis/read/8356340/bursa-saham-asia-bervariasi-nikkei-melonjak-087",
+     "t": "Japan agency warns of increased risk of major quake off Hokkaido",
+     "u": "https://asia.nikkei.com/economy/natural-disasters/japan-agency-warns-of-increased-risk-of-major-quake-off-hokkaido",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.4,
-    "volume": 0.222,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.296
+    "total": 0.176
    },
-   "w": 3.7
+   "w": 2.6
   },
   {
-   "id": "ratas",
-   "label": "Pulang dari KTT G20, Prabowo langsung gelar rapat terbatas di Lanud Halim",
+   "id": "kongo",
+   "label": "DK PBB perpanjang misi perdamaian di RD Kongo hingga 2027",
+   "scope": "world",
+   "cat": "geopolitik",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "PBB",
+    "RD Kongo"
+   ],
+   "summary": "Dewan Keamanan PBB memperpanjang mandat misi penjaga perdamaian di Republik Demokratik Kongo selama satu tahun hingga 2027.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Al Jazeera",
+    "Antara"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Misi perdamaian PBB di RD Kongo diperpanjang hingga 2027",
+     "u": "https://www.antaranews.com/berita/5929145/misi-perdamaian-pbb-di-rd-kongo-diperpanjang-hingga-2027",
+     "pop": false
+    },
+    {
+     "o": "aljazeera",
+     "t": "UN extends peacekeeping mission in DR Congo for a year",
+     "u": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.105,
+    "populer": 0.0,
+    "total": 0.176
+   },
+   "w": 2.6
+  },
+  {
+   "id": "mentan",
+   "label": "Istana: Prabowo segera putuskan Menteri Pertanian baru, Sudaryono masuk bursa",
    "scope": "id",
    "cat": "politik",
    "group": "politik",
@@ -928,781 +1299,172 @@
    ],
    "entities": [
     "Prabowo Subianto",
-    "Amran Sulaiman",
-    "G20"
+    "Kementan"
    ],
-   "summary": "Presiden Prabowo Subianto tiba di Tanah Air sepulang dari KTT G20 Miami dan langsung memimpin rapat terbatas bersama Wapres Amran di Lanud Halim Perdanakusuma.",
-   "nOutlets": 4,
-   "nArticles": 4,
+   "summary": "Istana menyatakan Presiden Prabowo akan segera memutuskan calon Menteri Pertanian baru, dan menilai wajar munculnya nama Wakil Menteri Sudaryono dalam bursa.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "Antara",
-    "CNN Indonesia",
-    "Liputan6",
-    "Republika"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Prabowo langsung pimpin rapat terbatas di Halim sepulang dari KTT G20",
-     "u": "https://sumbar.antaranews.com/berita/796274/prabowo-langsung-pimpin-rapat-terbatas-di-halim-sepulang-dari-ktt-g20",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Baru Mendarat, Prabowo Langsung Ratas Bersama Amran di Lanud Halim",
-     "u": "https://news.republika.co.id/berita/tq8mzn484/baru-mendarat-prabowo-langsung-ratas-bersama-amran-di-lanud-halim",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Prabowo Tiba di Indonesia Usai Hadiri KTT G20 Miami",
-     "u": "https://www.cnnindonesia.com/nasional/20261218181727-20-1440633/prabowo-tiba-di-indonesia-usai-hadiri-ktt-g20-miami",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Pulang dari KTT G20, Prabowo Langsung Gelar Rapat Terbatas di Halim",
-     "u": "https://berita.liputan6.com/politik/read/8356759/pulang-dari-ktt-g20-prabowo-langsung-gelar-rapat-terbatas-di-halim",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.4,
-    "volume": 0.222,
-    "populer": 0.0,
-    "total": 0.296
-   },
-   "w": 3.7
-  },
-  {
-   "id": "cpns",
-   "label": "Pelamar CPNS 2026 tembus 2,19 juta jelang penutupan, polemik prodi serumpun",
-   "scope": "id",
-   "cat": "politik",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "CPNS 2026",
-    "BKN"
-   ],
-   "summary": "Jumlah pelamar CPNS 2026 menembus 2,19 juta orang tiga hari sebelum pendaftaran ditutup, sementara polemik perbedaan nama program studi serumpun dalam seleksi ikut disorot.",
-   "nOutlets": 3,
-   "nArticles": 5,
-   "nPopular": 0,
-   "outletList": [
-    "CNBC Indonesia",
-    "Detik",
+    "Katadata",
     "Tempo"
    ],
    "articles": [
     {
-     "o": "detik",
-     "t": "Pelamar CPNS 2026 Tembus 2 Juta Orang, Ini 5 Instansi Paling Sepi Peminat",
-     "u": "https://www.detik.com/edu/detikpedia/d-8803537/pelamar-cpns-2026-tembus-2-juta-orang-ini-5-instansi-paling-sepi-peminat",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Pelamar CPNS 2026-2027 Tembus 2,19 Juta, Ini Rincian 23 Instansi",
-     "u": "https://www.detik.com/sumut/berita/d-8803803/update-pelamar-cpns-2026-2027-tembus-2-19-juta-ini-rincian-23-instansi",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "3 Hari Lagi Penutupan Makin Ramai, Pelamar CPNS 2026 Tembus 2,19 Juta!",
-     "u": "https://www.cnbcindonesia.com/news/20261218111630-4-795331/3-hari-lagi-penutupan-makin-ramai-pelamar-cpns-2026-tembus-219-juta",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Solusi Perbedaan Nama Program Studi dalam Seleksi CPNS 2026",
-     "u": "https://www.tempo.co/politik/solusi-kampus-perbedaan-nama-program-studi-serumpun-dalam-seleksi-cpns-2026-2310773",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Polemik Program Studi Serumpun dalam Penerimaan CPNS",
-     "u": "https://www.tempo.co/politik/polemik-program-studi-serumpun-penerimaan-cpns-2026-2310772",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.3,
-    "volume": 0.278,
-    "populer": 0.0,
-    "total": 0.249
-   },
-   "w": 3.2
-  },
-  {
-   "id": "angkutanbarang",
-   "label": "Pembatasan angkutan barang Nataru berlaku, sopir truk dan 72 asosiasi protes",
-   "scope": "id",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi",
-    "politik"
-   ],
-   "entities": [
-    "Kemenhub",
-    "Apindo"
-   ],
-   "summary": "Pembatasan operasional angkutan barang selama Nataru mulai berlaku dan memicu protes sopir truk; Apindo bersama 72 asosiasi mendesak evaluasi, sementara Kemenhub menanggapi permintaan relaksasi.",
-   "nOutlets": 3,
-   "nArticles": 3,
-   "nPopular": 0,
-   "outletList": [
-    "CNN Indonesia",
-    "Detik",
-    "Katadata"
-   ],
-   "articles": [
-    {
-     "o": "detik",
-     "t": "Operasi Angkutan Barang Mulai Dibatasi Hari Ini, Sopir Truk Protes",
-     "u": "https://finance.detik.com/infrastruktur/d-8803605/operasi-angkutan-barang-mulai-dibatasi-hari-ini-sopir-truk-protes",
-     "pop": false
-    },
-    {
      "o": "katadata",
-     "t": "APINDO dan 72 Asosiasi Desak Evaluasi Pembatasan Angkutan Barang Selama Nataru",
-     "u": "https://katadata.co.id/berita/industri/6b252fefd81bb/apindo-dan-72-asosiasi-desak-evaluasi-pembatasan-angkutan-barang-selama-nataru",
+     "t": "Istana Sebut Prabowo Akan Putuskan Calon Mentan Baru Dalam Waktu Dekat",
+     "u": "https://katadata.co.id/berita/nasional/6b263d0ecfc2b/istana-sebut-prabowo-akan-putuskan-calon-mentan-baru-dalam-waktu-dekat",
      "pop": false
     },
     {
-     "o": "cnn",
-     "t": "Kemenhub Respons Pengusaha soal Relaksasi Angkutan Barang saat Nataru",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218180354-532-1440634/kemenhub-respons-pengusaha-soal-relaksasi-angkutan-barang-saat-nataru",
+     "o": "tempo",
+     "t": "Sudaryono Masuk Bursa Calon Menteri Pertanian, Istana: Wajar",
+     "u": "https://www.tempo.co/politik/sudaryono-masuk-bursa-calon-menteri-pertanian-istana-wajar-2310974",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.3,
-    "volume": 0.167,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.222
+    "total": 0.176
    },
-   "w": 3.0
+   "w": 2.6
   },
   {
-   "id": "banjirsumbar",
-   "label": "Banjir meluas di Sumatra Barat: ratusan dievakuasi, satu warga meninggal",
+   "id": "merapi",
+   "label": "Gunung Merapi luncurkan awan panas guguran hingga 1 km",
    "scope": "id",
    "cat": "sosial",
    "group": "umum",
    "focus": [],
    "entities": [
-    "BPBD Sumbar",
-    "Sumatra Barat"
+    "Gunung Merapi"
    ],
-   "summary": "Banjir melanda sejumlah daerah di Sumatra Barat; 579 warga dievakuasi, satu orang meninggal, dan ribuan lainnya mengungsi. Mendagri menyebut 21 sabo dam dibangun di Tanah Datar untuk melindungi warga dari banjir bandang.",
-   "nOutlets": 3,
-   "nArticles": 3,
+   "summary": "Gunung Merapi beberapa kali mengeluarkan awan panas guguran pada Sabtu dengan jarak luncur sekitar 1 kilometer.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "CNN Indonesia",
-    "Detik",
+    "CNBC Indonesia",
     "Kumparan"
    ],
    "articles": [
     {
-     "o": "cnn",
-     "t": "Banjir Menerjang Sumbar: 579 Dievakuasi, 1 Orang Meninggal",
-     "u": "https://www.cnnindonesia.com/nasional/20261218083220-20-1440291/banjir-menerjang-sumbar-579-dievakuasi-1-orang-meninggal",
+     "o": "cnbc",
+     "t": "Waspada! Gunung Merapi Muntahkan Awan Panas Guguran, Jarak Luncur 1 Km",
+     "u": "https://www.cnbcindonesia.com/news/20261219205037-4-795671/waspada-gunung-merapi-muntahkan-awan-panas-guguran-jarak-luncur-1-km",
      "pop": false
     },
     {
      "o": "kumparan",
-     "t": "Foto: Banjir Meluas di Sumbar, Ribuan Warga Terpaksa Mengungsi",
-     "u": "https://kumparan.com/magang-foto/foto-banjir-meluas-di-sumbar-ribuan-warga-terpaksa-mengungsi-28myIxTjOmJ",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Mendagri: 21 Sabo Dam Dibangun di Tanah Datar, Lindungi Warga dari Banjir Bandang",
-     "u": "https://news.detik.com/berita/d-8804598/mendagri-21-sabo-dam-dibangun-di-tanah-datar-lindungi-warga-dari-banjir-bandang",
+     "t": "Gunung Merapi Keluarkan 4 Kali Awan Panas Pagi Ini",
+     "u": "https://kumparan.com/arfiansyah-panji-purnandaru/gunung-merapi-keluarkan-4-kali-awan-panas-pagi-ini-28nG3fvmLsa",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.3,
-    "volume": 0.167,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.222
+    "total": 0.176
    },
-   "w": 3.0
+   "w": 2.6
   },
   {
-   "id": "gempantt",
-   "label": "Gempa M6,8 guncang perairan Sabu Raijua NTT, terasa hingga Bali",
+   "id": "migran",
+   "label": "Hari Migran Sedunia: Migrant Expo digelar, negara diminta hadir lindungi pekerja migran",
    "scope": "id",
    "cat": "sosial",
    "group": "umum",
    "focus": [],
    "entities": [
-    "BMKG",
-    "NTT"
+    "Pekerja migran"
    ],
-   "summary": "Gempa bermagnitudo 6,8 mengguncang perairan Nusa Tenggara Timur dengan pusat sekitar 102 km dari Sabu Raijua dan getarannya terasa hingga Bali.",
-   "nOutlets": 3,
-   "nArticles": 3,
+   "summary": "Kementerian P2MI menggelar Migrant Expo 2026 untuk membuka peluang kerja ke luar negeri, bertepatan dengan peringatan Hari Migran Sedunia yang diwarnai desakan agar negara tidak absen melindungi pekerja migran.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "CNBC Indonesia",
-    "Detik",
-    "Kompas"
+    "Kumparan",
+    "Republika"
    ],
    "articles": [
     {
-     "o": "cnbc",
-     "t": "Breaking! Gempa Besar M6,8 Hantam NTT",
-     "u": "https://www.cnbcindonesia.com/news/20261218145843-4-795420/breaking-gempa-besar-m68-hantam-ntt",
+     "o": "kumparan",
+     "t": "Kementerian P2MI Gelar Migrant Expo 2026, Buka Peluang Kerja ke Luar Negeri",
+     "u": "https://kumparan.com/tim-kumparan/kementerian-p2mi-gelar-migrant-expo-2026-buka-peluang-kerja-ke-luar-negeri-28nKpNJU0Y9",
      "pop": false
     },
     {
-     "o": "detik",
-     "t": "Gempa M 6,8 Guncang Sabu Raijua NTT, Terasa Sampai Bali",
-     "u": "https://www.detik.com/bali/nusra/d-8803775/gempa-m-6-8-guncang-sabu-raijua-ntt-terasa-sampai-bali",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Gempa M 6,8 Guncang Perairan NTT, Berpusat 102 Km dari Saburaijua",
-     "u": "https://regional.kompas.com/read/2026/12/18/141713378/gempa-m-68-guncang-perairan-ntt-berpusat-102-km-dari-saburaijua",
+     "o": "republika",
+     "t": "Peringatan Hari Migran Sedunia 2026: Negara tidak Boleh Absen Lindungi Pekerja Migran",
+     "u": "https://news.republika.co.id/berita/tqae8m484/peringatan-hari-migran-sedunia-2026-negara-tidak-boleh-absen-lindungi-pekerja-migran",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.3,
-    "volume": 0.167,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.222
+    "total": 0.176
    },
-   "w": 3.0
+   "w": 2.6
   },
   {
-   "id": "realmadrid",
-   "label": "Real Madrid kalahkan Real Avila 3-1, melaju ke 16 besar Copa del Rey",
-   "scope": "world",
-   "cat": "olahraga",
+   "id": "tanahdatar",
+   "label": "Mendagri tinjau pemulihan pascabencana Tanah Datar, 21 sabo dam disiapkan",
+   "scope": "id",
+   "cat": "sosial",
    "group": "umum",
    "focus": [],
    "entities": [
-    "Real Madrid"
+    "Tito Karnavian",
+    "Tanah Datar"
    ],
-   "summary": "Real Madrid menang 3-1 atas Real Avila dengan salah satu gol dicetak Vinicius Jr. dan melaju ke babak 16 besar Copa del Rey.",
-   "nOutlets": 3,
-   "nArticles": 3,
+   "summary": "Mendagri Tito Karnavian meninjau percepatan pemulihan pascabencana di Tanah Datar, Sumatera Barat, dan menyebut pembangunan 21 sabo dam akan mengurangi risiko bencana.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
     "Bisnis Indonesia",
-    "CNN Indonesia",
-    "Detik"
+    "CNN Indonesia"
    ],
    "articles": [
     {
      "o": "bisnis",
-     "t": "Real Madrid Libas Real Avila 3-1, Los Blancos Melaju ke 16 Besar Copa del Rey",
-     "u": "https://bola.bisnis.com/read/20261218/396/2030644/real-madrid-libas-real-avila-3-1-los-blancos-melaju-ke-16-besar-copa-del-rey",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Real Avila Vs Madrid: Los Blancos Menang 3-1",
-     "u": "https://sport.detik.com/sepakbola/liga-spanyol/d-8803110/real-avila-vs-madrid-los-blancos-menang-3-1",
+     "t": "Mendagri Tito Tinjau Percepatan Pemulihan Pascabencana di Tanah Datar",
+     "u": "https://sumatra.bisnis.com/read/20261219/533/2030906/mendagri-tito-tinjau-percepatan-pemulihan-pascabencana-di-tanah-datar",
      "pop": false
     },
     {
      "o": "cnn",
-     "t": "Hasil Copa del Rey: Vinicius Jr. Cetak Gol, Real Madrid Menang",
-     "u": "https://www.cnnindonesia.com/olahraga/20261218045427-142-1440255/hasil-copa-del-rey-vinicius-jr-cetak-gol-real-madrid-menang",
+     "t": "Mendagri Sebut 21 Sabo Dam Akan Kurangi Risiko Bencana Tanah Datar",
+     "u": "https://www.cnnindonesia.com/nasional/20261219122624-25-1440818/mendagri-sebut-21-sabo-dam-akan-kurangi-risiko-bencana-tanah-datar",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.3,
-    "volume": 0.167,
-    "populer": 0.0,
-    "total": 0.222
-   },
-   "w": 3.0
-  },
-  {
-   "id": "sampah",
-   "label": "Pemerintah bentuk satgas percepatan pengolahan sampah di 100 daerah",
-   "scope": "id",
-   "cat": "politik",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Zulkifli Hasan",
-    "Kemenko Pangan"
-   ],
-   "summary": "Pemerintah membentuk satgas percepatan pengolahan sampah dengan 100 daerah percontohan dan mendorong pengelolaan sampah produk serta kemasan secara kolektif; sejumlah menteri dan Kepala BRIN membahasnya di kantor Menko Zulkifli Hasan.",
-   "nOutlets": 3,
-   "nArticles": 3,
-   "nPopular": 0,
-   "outletList": [
-    "CNBC Indonesia",
-    "Katadata",
-    "Liputan6"
-   ],
-   "articles": [
-    {
-     "o": "liputan6",
-     "t": "Satgas Percepatan Pengolahan Sampah Dibentuk, 100 Daerah Jadi Proyek Percontohan",
-     "u": "https://www.liputan6.com/bisnis/read/8356865/satgas-percepatan-pengolahan-sampah-dibentuk-100-daerah-jadi-proyek-percontohan",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Menteri Trenggono-Kepala BRIN Merapat di Kantor Zulhas, Bahas Sampah",
-     "u": "https://www.cnbcindonesia.com/news/20261218143954-4-795413/menteri-trenggono-kepala-brin-merapat-di-kantor-zulhas-bahas-sampah",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Pemerintah Dorong Pengelolaan Sampah Produk & Kemasan Dilakukan Secara Kolektif",
-     "u": "https://katadata.co.id/berita/nasional/6b25114a860f2/pemerintah-dorong-pengelolaan-sampah-produk-kemasan-dilakukan-secara-kolektif",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.3,
-    "volume": 0.167,
-    "populer": 0.0,
-    "total": 0.222
-   },
-   "w": 3.0
-  },
-  {
-   "id": "ieucepa",
-   "label": "Parlemen Eropa restui IEU-CEPA, berlaku mulai 1 Januari 2027",
-   "scope": "id",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi",
-    "politik"
-   ],
-   "entities": [
-    "IEU-CEPA",
-    "Uni Eropa"
-   ],
-   "summary": "Parlemen Eropa menyetujui ratifikasi perjanjian dagang Indonesia–Uni Eropa (IEU-CEPA) yang berlaku 1 Januari 2027; prosesnya disebut rekor enam pekan, meski eksportir masih menghadapi hambatan non-tarif.",
-   "nOutlets": 2,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "Kontan",
-    "Liputan6"
-   ],
-   "articles": [
-    {
-     "o": "kontan",
-     "t": "Parlemen Eropa Restui Ratifikasi IEU-CEPA, Perjanjian Berlaku Mulai 1 Januari 2027",
-     "u": "https://nasional.kontan.co.id/news/parlemen-eropa-restui-ratifikasi-ieu-cepa-perjanjian-berlaku-mulai-1-januari-2027",
-     "pop": false
-    },
-    {
-     "o": "kontan",
-     "t": "IEU-CEPA Bakal Berlaku, Eksportir RI Masih Harus Hadapi Hambatan Non-Tarif di Eropa",
-     "u": "https://industri.kontan.co.id/news/ieu-cepa-bakal-berlaku-eksportir-ri-masih-harus-hadapi-hambatan-non-tarif-di-eropa",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Hanya Enam Pekan, Ratifikasi Perjanjian Dagang Indonesia-Eropa Pecahkan Rekor",
-     "u": "https://www.liputan6.com/bisnis/read/8356842/hanya-enam-pekan-ratifikasi-perjanjian-dagang-indonesia-eropa-pecahkan-rekor",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Barang Modal dari Eropa Makin Murah Mulai 2027",
-     "u": "https://liputan6.com/bisnis/read/8356872/barang-modal-dari-eropa-makin-murah-mulai-2027",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.222,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
     "total": 0.176
    },
    "w": 2.6
   },
   {
-   "id": "prajurit",
-   "label": "Viral puluhan prajurit TNI AD tolak penugasan ke Papua",
-   "scope": "id",
-   "cat": "politik",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "TNI AD",
-    "Papua",
-    "Amran Sulaiman"
-   ],
-   "summary": "Video puluhan prajurit TNI AD yang menolak ditugaskan ke Papua viral; Pangdam dan TNI AD menyebutnya aksi spontanitas, sementara Wapres Amran menyatakan memantau isu tersebut.",
-   "nOutlets": 2,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "Republika",
-    "Tempo"
-   ],
-   "articles": [
-    {
-     "o": "tempo",
-     "t": "Viral Prajurit Tolak Tugas ke Papua, TNI AD: Spontanitas",
-     "u": "https://www.tempo.co/politik/viral-prajurit-tolak-tugas-ke-papua-tni-ad-spontanitas-2310821",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Kata Amran soal Prajurit TNI Protes Penugasan di Papua",
-     "u": "https://www.tempo.co/politik/kata-amran-soal-prajurit-tni-protes-penugasan-di-papua-2310840",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Puluhan Prajurit TNI AD Tolak Ditugaskan ke Papua, Pangdam: Aksi Spontanitas",
-     "u": "https://news.republika.co.id/berita/tq8ntz484/puluhan-prajurit-tni-ad-tolak-ditugaskan-ke-papua-pangdam-aksi-spontanitas",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Amran Pantau Isu Viral Sejumlah Prajurit TNI AD Tolak Penugasan ke Papua",
-     "u": "https://news.republika.co.id/berita/tq88yd409/amran-pantau-isu-viral-sejumlah-prajurit-tni-ad-tolak-penugasan-ke-papua",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.222,
-    "populer": 0.0,
-    "total": 0.176
-   },
-   "w": 2.6
-  },
-  {
-   "id": "makar",
-   "label": "Kombes FH jadi tersangka ke-10 kasus makar, Polri sita lima senjata api",
-   "scope": "id",
-   "cat": "hukum",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Polri",
-    "kasus makar"
-   ],
-   "summary": "Polri menetapkan perwira berinisial Kombes FH sebagai tersangka kesepuluh kasus makar dan menyita lima senjata api darinya; grup \"Garda Melati\" dalam kasus ini disebut hanya beranggotakan enam orang.",
-   "nOutlets": 2,
-   "nArticles": 3,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "Republika"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Polri sita lima senjata api dari Kombes FH dalam kasus makar",
-     "u": "https://www.antaranews.com/berita/5928245/polri-sita-lima-senjata-api-dari-kombes-fh-dalam-kasus-makar",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Polri: Grup \"Garda Melati\" di kasus makar hanya berisi enam orang",
-     "u": "https://www.antaranews.com/berita/5928164/polri-grup-garda-melati-di-kasus-makar-hanya-berisi-enam-orang",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Perwira Polisi FH Jadi Tersangka ke-10 Kasus Makar",
-     "u": "https://news.republika.co.id/berita/tq8y75393/perwira-polisi-fh-jadi-tersangka-ke10-kasus-makar",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.167,
-    "populer": 0.0,
-    "total": 0.162
-   },
-   "w": 2.5
-  },
-  {
-   "id": "hormuz",
-   "label": "Delapan kapal tanker diserang di Selat Hormuz, harga minyak bergejolak",
+   "id": "wallstreet",
+   "label": "Wall Street menguat tiga hari beruntun, Nasdaq melonjak 1,92%",
    "scope": "world",
-   "cat": "energi",
-   "group": "energi",
-   "focus": [
-    "energi",
-    "ekonomi"
-   ],
-   "entities": [
-    "Iran",
-    "Selat Hormuz"
-   ],
-   "summary": "Al Jazeera melaporkan delapan kapal tanker terkena serangan di Selat Hormuz dalam sehari, termasuk ledakan tanker yang diklaim IRGC. Harga minyak dunia sempat turun tipis ke US$89,54 per barel setelah melonjak dua hari.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Al Jazeera",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "aljazeera",
-     "t": "Iran war live: IRGC says tanker explodes in Hormuz, Houthis attack Jazan",
-     "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Harga Minyak Dunia Turun ke US$89,54/Barel usai Melonjak 2 Hari",
-     "u": "https://tirto.id/harga-minyak-dunia-turun-ke-us8954barel-usai-melonjak-2-hari-ieX5",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "krimea",
-   "label": "Ukraina serang jembatan Krimea jelang gencatan senjata",
-   "scope": "world",
-   "cat": "geopolitik",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Ukraina",
-    "Rusia"
-   ],
-   "summary": "Ukraina menyerang jembatan utama yang menghubungkan Rusia dengan Krimea; Rusia kemudian menyatakan kereta api kembali melintas.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Al Jazeera",
-    "Bloomberg"
-   ],
-   "articles": [
-    {
-     "o": "aljazeera",
-     "t": "Ukraine strikes key bridge that connects Russia with Crimea",
-     "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
-     "pop": false
-    },
-    {
-     "o": "bloomberg",
-     "t": "Russia Says Trains on Crimean Bridge Resume After Attack",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "odol",
-   "label": "Kemenhub kaji tarif batas bawah logistik, Zero ODOL berlaku 2027",
-   "scope": "id",
    "cat": "ekonomi",
    "group": "ekonomi",
    "focus": [
     "ekonomi"
    ],
    "entities": [
-    "Kemenhub",
-    "ODOL"
+    "Wall Street"
    ],
-   "summary": "Kementerian Perhubungan mengkaji tarif batas angkutan logistik untuk mencegah truk kelebihan muatan menjelang penerapan Zero ODOL pada 2027.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "CNN Indonesia",
-    "Kumparan"
-   ],
-   "articles": [
-    {
-     "o": "cnn",
-     "t": "Cegah Truk Obesitas, Kemenhub Kaji Tarif Batas Angkutan Logistik",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261218172045-92-1440605/cegah-truk-obesitas-kemenhub-kaji-tarif-batas-angkutan-logistik",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Menhub Kaji Tarif Batas Bawah Logistik, Zero ODOL Berlaku 2027",
-     "u": "https://kumparan.com/ave-gunanto/menhub-kaji-tarif-batas-bawah-logistik-zero-odol-berlaku-2027-28mxYDf5cg8",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "pajak",
-   "label": "Kejar setoran: DJP perlu tambahan Rp209 triliun di pengujung 2026",
-   "scope": "id",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi"
-   ],
-   "entities": [
-    "Ditjen Pajak"
-   ],
-   "summary": "Ditjen Pajak optimistis mengejar kekurangan setoran Rp209 triliun menjelang tutup tahun, yang berarti penerimaan harus melonjak sekitar 26 persen pada Desember.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "CNBC Indonesia",
-    "Republika"
-   ],
-   "articles": [
-    {
-     "o": "cnbc",
-     "t": "Jelang Tutup Tahun, DJP Pede Kejar Kekurangan Setoran Pajak Rp209 T",
-     "u": "https://www.cnbcindonesia.com/news/20261218180339-4-795503/jelang-tutup-tahun-djp-pede-kejar-kekurangan-setoran-pajak-rp209-t",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Target Pajak 2026 Butuh Lonjakan 26 Persen di Pengujung Desember",
-     "u": "https://ekonomi.republika.co.id/berita/tq81md475/target-pajak-2026-butuh-lonjakan-26-persen-di-pengujung-desember",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "persik",
-   "label": "Persik Kediri tundukkan Java United 2-1",
-   "scope": "id",
-   "cat": "olahraga",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Persik Kediri"
-   ],
-   "summary": "Persik Kediri mengalahkan Java United 2-1.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "Detik"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Persik Kediri tundukkan Java United 2-1",
-     "u": "https://www.antaranews.com/berita/5928056/persik-kediri-tundukkan-java-united-2-1",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Link Live Streaming Persik Kediri Vs Java United, Klik di Sini!",
-     "u": "https://www.detik.com/jatim/sepakbola/d-8803746/link-live-streaming-persik-kediri-vs-java-united-klik-di-sini",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "semeru",
-   "label": "Banjir lahar Gunung Semeru terjang lereng, getaran terekam lebih dari 3 jam",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Gunung Semeru"
-   ],
-   "summary": "Banjir lahar Gunung Semeru menerjang daerah aliran sungai di lereng, dengan getaran yang terekam lebih dari tiga jam.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "CNBC Indonesia"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Getaran banjir lahar Gunung Semeru terekam 3 jam lebih",
-     "u": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Detik-Detik Banjir Lahar Gunung Semeru, Bak Air Bah Sapu DAS di Lereng",
-     "u": "https://www.cnbcindonesia.com/news/20261218171941-7-795481/detik-detik-banjir-lahar-gunung-semeru-bak-air-bah-sapu-das-di-lereng",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "supra",
-   "label": "OJK sanksi dan BEI hentikan perdagangan Supra Sekuritas terkait saham DSSA",
-   "scope": "id",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi"
-   ],
-   "entities": [
-    "OJK",
-    "Bursa Efek Indonesia",
-    "Supra Sekuritas"
-   ],
-   "summary": "OJK menjatuhkan sanksi administratif kepada Supra Sekuritas atas transaksi saham DSSA, dan BEI menghentikan sementara aktivitas perdagangan perusahaan efek itu mulai 18 Desember.",
+   "summary": "Bursa saham AS ditutup menguat untuk hari ketiga berturut-turut dengan Nasdaq melonjak 1,92 persen.",
    "nOutlets": 2,
    "nArticles": 2,
    "nPopular": 0,
@@ -1713,178 +1475,116 @@
    "articles": [
     {
      "o": "kontan",
-     "t": "OJK Jatuhkan Sanksi Administratif ke Supra Sekuritas atas Transaksi Saham DSSA",
-     "u": "https://keuangan.kontan.co.id/news/ojk-jatuhkan-sanksi-administratif-ke-supra-sekuritas-atas-transaksi-saham-dssa",
+     "t": "Wall Street Menguat Tiga Hari Beruntun, Nasdaq Melonjak 1,92%",
+     "u": "https://investasi.kontan.co.id/news/wall-street-menguat-tiga-hari-beruntun-nasdaq-melonjak-192",
      "pop": false
     },
     {
      "o": "liputan6",
-     "t": "BEI Setop Perdagangan Supra Sekuritas Indonesia Mulai 18 Desember 2026",
-     "u": "https://www.liputan6.com/bisnis/read/8356824/bei-setop-perdagangan-supra-sekuritas-indonesia-mulai-18-desember-2026",
+     "t": "Wall Street Perkasa, Nasdaq Melambung 1,92%",
+     "u": "https://www.liputan6.com/bisnis/read/8356908/wall-street-perkasa-nasdaq-melambung-192",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
+    "sebaran": 0.25,
+    "volume": 0.105,
     "populer": 0.0,
-    "total": 0.148
+    "total": 0.176
    },
-   "w": 2.3
-  },
-  {
-   "id": "unsoed",
-   "label": "KPK limpahkan tersangka korupsi penerimaan mahasiswa Unsoed, raup Rp21 miliar",
-   "scope": "id",
-   "cat": "hukum",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "KPK",
-    "Unsoed"
-   ],
-   "summary": "KPK melimpahkan enam tersangka korupsi penerimaan mahasiswa baru Universitas Jenderal Soedirman ke jaksa; mantan rektor dan kawan-kawan diduga meraup Rp21 miliar.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Kompas",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "kompas",
-     "t": "KPK: Eks Rekor Unsoed Dkk Raup Rp 21 Miliar dari Korupsi Penerimaan Mahasiswa Baru",
-     "u": "https://nasional.kompas.com/read/2026/12/18/20061011/kpk-eks-rekor-unsoed-dkk-raup-rp-21-miliar-dari-korupsi-penerimaan-mahasiswa",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Penyidik KPK Limpahkan 6 Tersangka Korupsi PMB Unsoed ke Jaksa",
-     "u": "https://tirto.id/penyidik-kpk-limpahkan-6-tersangka-korupsi-pmb-unsoed-ke-jaksa-ieZK",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
-  },
-  {
-   "id": "wisman",
-   "label": "Kemenpar bidik 19,1 juta wisman dan devisa US$28,6 miliar pada 2027",
-   "scope": "id",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi"
-   ],
-   "entities": [
-    "Kemenpar"
-   ],
-   "summary": "Kementerian Pariwisata menargetkan 19,1 juta kunjungan wisatawan mancanegara dengan devisa US$28,6 miliar pada 2027.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "Kumparan"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Kemenpar bidik devisa USD28,6 miliar dari 19,1 juta wisman pada 2027",
-     "u": "https://www.antaranews.com/video/5927351/kemenpar-bidik-devisa-usd286-miliar-dari-191-juta-wisman-pada-2027",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Populer: Bahlil Jamin BBM Tak Naik sampai 31 Desember; Target 19 Juta Wisman",
-     "u": "https://kumparan.com/tim-kumparan/populer-bahlil-jamin-bbm-tak-naik-sampai-31-desember-target-19-juta-wisman-28mzIsnGi48",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.2,
-    "volume": 0.111,
-    "populer": 0.0,
-    "total": 0.148
-   },
-   "w": 2.3
+   "w": 2.6
   }
  ],
  "links": [
   [
-   "bbm",
-   "wisman",
-   2,
-   "1 artikel membahas keduanya",
-   "co"
-  ],
-  [
-   "nataru",
-   "angkutanbarang",
+   "banjir",
+   "cuaca",
    1,
-   "Aktor/entitas sama: Kemenhub",
+   "Aktor/entitas sama: Hujan lebat",
    "entity"
   ],
   [
-   "nataru",
-   "odol",
+   "angkutan",
+   "hambalang",
    1,
-   "Aktor/entitas sama: Kemenhub",
+   "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "ihsg",
-   "supra",
+   "angkutan",
+   "pangan",
    1,
-   "Aktor/entitas sama: Bursa Efek Indonesia",
+   "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "papua",
-   "ratas",
+   "angkutan",
+   "cuaca",
    1,
-   "Aktor/entitas sama: Amran Sulaiman",
+   "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "papua",
-   "prajurit",
+   "hambalang",
+   "pangan",
    1,
-   "Aktor/entitas sama: Amran Sulaiman, Papua",
+   "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "ratas",
-   "prajurit",
+   "hambalang",
+   "g20",
    1,
-   "Aktor/entitas sama: Amran Sulaiman",
+   "Aktor/entitas sama: Prabowo Subianto",
    "entity"
   ],
   [
-   "angkutanbarang",
-   "odol",
+   "hambalang",
+   "cuaca",
    1,
-   "Aktor/entitas sama: Kemenhub",
+   "Aktor/entitas sama: Nataru",
+   "entity"
+  ],
+  [
+   "hambalang",
+   "mentan",
+   1,
+   "Aktor/entitas sama: Prabowo Subianto",
+   "entity"
+  ],
+  [
+   "pangan",
+   "cuaca",
+   1,
+   "Aktor/entitas sama: Nataru",
+   "entity"
+  ],
+  [
+   "pangan",
+   "mentan",
+   1,
+   "Aktor/entitas sama: Kementan",
+   "entity"
+  ],
+  [
+   "g20",
+   "mentan",
+   1,
+   "Aktor/entitas sama: Prabowo Subianto",
    "entity"
   ]
  ],
- "headline": "Arus libur Nataru dan lonjakan IHSG 2,57% memimpin pemberitaan; kematian pemilik showroom di rumah Enji, harga emas, rupiah yang menguat, dan janji BBM subsidi tak naik hingga akhir tahun menyusul",
+ "headline": "Banjir dan pohon tumbang di Jabodetabek memimpin pemberitaan; arus libur Nataru, penetapan Enji sebagai tersangka senpi ilegal, turunnya harga emas Antam, dan rapat Prabowo di Hambalang menyusul",
  "dek": "Topik trending dihitung dari judul berita 16 media yang dikumpulkan dengan cara yang sama untuk semua media, bukan dari topik yang dipilih lebih dulu. Hari ini halaman indeks tidak dapat dibuka, sehingga judul diambil dari pencarian khusus situs per tanggal. Ukuran simpul menunjukkan skor trending; garis menunjukkan topik yang dibahas bersama dalam satu artikel atau melibatkan aktor yang sama.",
  "cutoff": {
-  "start": "2026-12-18T00:00:00+07:00",
-  "end": "2026-12-19T05:30:00+07:00",
-  "researched": "19 Desember 2026, 05.25–06.15 WIB"
+  "start": "2026-12-19T00:00:00+07:00",
+  "end": "2026-12-20T05:30:00+07:00",
+  "researched": "20 Desember 2026, 05.25–06.15 WIB"
  },
  "method": "Skor trending = 60% sebaran (jumlah media berbeda yang memberitakan topik, dibagi nilai tertinggi hari ini) + 25% volume (jumlah artikel, dibagi nilai tertinggi) + 15% popularitas (jumlah daftar Terpopuler/Trending yang memuat topik). Hari ini tidak ada daftar Terpopuler yang berhasil dibaca, sehingga komponen popularitas bernilai 0 untuk semua topik dan skor maksimum 0,85. Bobot = 1 + 9 × skor (skala 1–10). Topik hanya ditampilkan bila diberitakan minimal 2 media. Judul dikumpulkan lewat pencarian khusus situs per tanggal tanpa kata kunci topik.",
  "stats": {
-  "headlinesRead": 260,
-  "articles": 134,
+  "headlinesRead": 300,
+  "articles": 111,
   "outletsUsed": 16,
   "outletsPlanned": 19,
   "outletsFailed": [
@@ -1892,8 +1592,8 @@
    "AP",
    "BBC"
   ],
-  "topics": 29,
-  "links": 8,
+  "topics": 24,
+  "links": 11,
   "dropped": []
  },
  "version": 2,
@@ -1901,97 +1601,97 @@
   "antara": {
    "name": "Antara",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "detik": {
    "name": "Detik",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "kompas": {
    "name": "Kompas",
    "region": "id",
-   "via": "Dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "cnbc": {
    "name": "CNBC Indonesia",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "kontan": {
    "name": "Kontan",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik; pencarian data pasar terpisah hanya dipakai untuk metrik",
+   "via": "Dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik; pencarian data pasar terpisah hanya dipakai untuk metrik",
    "popular": false
   },
   "bisnis": {
    "name": "Bisnis Indonesia",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik; URL bertanggal 20261218",
+   "via": "Dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik; URL bertanggal 20261219",
    "popular": false
   },
   "tempo": {
    "name": "Tempo",
    "region": "id",
-   "via": "Dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik; tanggal artikel tidak tercantum di URL",
+   "via": "Dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik; tanggal artikel tidak tercantum di URL",
    "popular": false
   },
   "liputan6": {
    "name": "Liputan6",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "cnn": {
    "name": "CNN Indonesia",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "kumparan": {
    "name": "Kumparan",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "katadata": {
    "name": "Katadata",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "tirto": {
    "name": "Tirto",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (pencarian kedua hanya menghasilkan halaman jadwal salat)",
+   "via": "Pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (pencarian kedua hanya menghasilkan halaman jadwal salat)",
    "popular": false
   },
   "republika": {
    "name": "Republika",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 18 Des tanpa kata kunci topik (\"berita 18 Desember 2026\" dan \"Jumat (18/12/2026)\")",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak tersedia); diganti dua pencarian khusus situs per tanggal 19 Des tanpa kata kunci topik (\"berita 19 Desember 2026\" dan \"Sabtu (19/12/2026)\")",
    "popular": false
   },
   "aljazeera": {
    "name": "Al Jazeera",
    "region": "world",
-   "via": "Halaman News tidak dapat dibuka; diganti pencarian khusus situs per tanggal 18 Des (URL bertanggal 2026/12/18)",
+   "via": "Halaman News tidak dapat dibuka; diganti dua pencarian khusus situs per tanggal 19 dan 20 Des (URL bertanggal 2026/12/19)",
    "popular": false
   },
   "bloomberg": {
    "name": "Bloomberg",
    "region": "world",
-   "via": "Halaman Asia tidak dapat dibuka; diganti pencarian khusus situs per tanggal 18 Des (URL bertanggal 2026-12-18)",
+   "via": "Halaman Asia tidak dapat dibuka; diganti pencarian khusus situs per tanggal 19 Des (URL bertanggal 2026-12-19)",
    "popular": false
   },
   "nikkei": {
    "name": "Nikkei Asia",
    "region": "world",
-   "via": "Pencarian khusus situs per tanggal 18 Des; judul tanpa tanggal di URL",
+   "via": "Pencarian khusus situs per tanggal 19 Des; judul tanpa tanggal di URL",
    "popular": false
   },
   "reuters": {
@@ -2019,14 +1719,24 @@
  "popularLists": [],
  "radar": [
   {
-   "o": "Bisnis Indonesia",
-   "t": "52 Kapal Pertamina Akan Dialihkan ke Holding Pelayaran Arnantara",
-   "u": "https://ekonomi.bisnis.com/read/20261218/98/2030690/52-kapal-pertamina-akan-dialihkan-ke-holding-pelayaran-arnantara"
+   "o": "Republika",
+   "t": "Jelang Libur Nataru, Pemerintah Jamin Pasokan BBM hingga LPG dan Stabilitas Harga",
+   "u": "https://ekonomi.republika.co.id/berita/tq9phg483/jelang-libur-nataru-pemerintah-jamin-pasokan-bbm-hingga-lpg-dan-stabilitas-harga"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "u": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+  },
+  {
+   "o": "Al Jazeera",
+   "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
   },
   {
    "o": "Tempo",
-   "t": "Pertamina Jawa Bagian Tengah Siagakan 1.062 Agen Elpiji",
-   "u": "https://www.tempo.co/ekonomi/pertamina-jawa-bagian-tengah-siagakan-1-062-agen-elpiji-2310906"
+   "t": "Berpacu Membuat Listrik Hidrogen",
+   "u": "https://www.tempo.co/sains/perusahaan-jerman-produksi-listrik-hidrogen-2310732"
   }
  ]
 }
