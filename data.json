@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T06:05:00+07:00",
- "updatedLabel": "Jumat, 25 Desember 2026 · 06.05 WIB",
- "window": "Jendela berita: 24 Des 2026 00.00 – 25 Des 2026 05.30 WIB",
+ "updated": "2026-12-26T06:20:00+07:00",
+ "updatedLabel": "Sabtu, 26 Desember 2026 · 06.20 WIB",
+ "window": "Jendela berita: 25 Des 2026 00.00 – 26 Des 2026 05.30 WIB",
  "metrics": [
   {
    "label": "Rupiah spot",
@@ -9,7 +9,7 @@
    "unit": "/US$",
    "change": "menguat",
    "dir": "up",
-   "note": "Penutupan Kamis 24 Des menurut judul berita Kontan (\"Rupiah Ditutup Menguat ke Rp 18.430 per Dolar AS\"); Kontan juga mencatat rupiah menguat dua hari beruntun di Rp18.427 pada siang hari. Persentase perubahan tidak tercantum di judul dan isi halaman tidak dapat dibuka pada run ini",
+   "note": "Penutupan Kamis 24 Des menurut judul berita Kontan (\"Rupiah Ditutup Menguat ke Rp 18.430 per Dolar AS\"); pasar valas domestik libur pada hari Natal 25 Des sehingga belum ada penutupan baru. Persentase perubahan tidak tercantum di judul dan isi halaman tidak dapat dibuka pada run ini",
    "src": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-ke-rp-18430-per-dolar-as-kamis-2412-ini-gerak-valas-asia"
   },
   {
@@ -18,17 +18,17 @@
    "unit": "",
    "change": "+0,05%",
    "dir": "up",
-   "note": "Penutupan Rabu 23 Des (CNBC Indonesia), hari bursa terakhir sebelum libur Natal; BEI libur 24–25 Des. Bisnis (24 Des) mencatat IHSG sepekan melemah 0,04% dengan net sell asing Rp697,8 miliar",
+   "note": "Penutupan Rabu 23 Des (CNBC Indonesia), hari bursa terakhir sebelum libur Natal; BEI libur 24–25 Des sesuai jadwal libur bursa yang diberitakan Bisnis dan Kontan",
    "src": "https://www.cnbcindonesia.com/market/20261223154810-17-796852/mau-libur-natal-ihsg-ditutup-menguat-005-ke-level-51892"
   },
   {
    "label": "Brent",
    "value": "US$90,34",
    "unit": "/barel",
-   "change": "-0,3%",
-   "dir": "down",
-   "note": "Harga terbaru Kamis 24 Des menurut judul berita Kontan (\"Brent ke US$ 90,34 per Barel\"), turun dari penutupan US$90,65 yang dilaporkan Kontan setelah Brent anjlok lebih dari 3%. Persentase dihitung dari kedua angka itu; isi halaman tidak dapat dibuka sehingga jam pencatatan persis belum terverifikasi",
-   "src": "https://internasional.kontan.co.id/news/harga-minyak-dunia-kembali-turun-kamis-2412-brent-ke-us-9034-per-barel"
+   "change": "≈ stagnan",
+   "dir": "flat",
+   "note": "Angka terakhir yang tercantum di judul berita Kontan (Kamis 24 Des, \"Brent ke US$ 90,34 per Barel\"). Judul Kontan berikutnya menyebut harga minyak \"bertahan di US$ 90\" di tengah serangan tanker di Selat Hormuz, dan CNBC Indonesia (25 Des) menulis harga minyak \"masih panas\"; angka penutupan persis tidak tercantum di judul dan isi halaman tidak dapat dibuka",
+   "src": "https://internasional.kontan.co.id/news/harga-minyak-bertahan-di-us-90-serangan-kapal-tanker-di-selat-hormuz-berlanjut"
   },
   {
    "label": "BI-Rate",
@@ -36,7 +36,7 @@
    "unit": "",
    "change": "+25 bps",
    "dir": "up",
-   "note": "Hasil RDG BI 16 Des (naik dari 6,00%), dilaporkan CNBC Indonesia; tidak ada RDG dalam jendela ini dan RDG berikutnya pada Januari 2027. Kontan (24 Des) menulis kenaikan BI-Rate belum cukup mendongkrak rupiah",
+   "note": "Hasil RDG BI 16 Des (naik dari 6,00%), dilaporkan CNBC Indonesia; tidak ada RDG dalam jendela ini (25 Des libur Natal) dan tidak ditemukan berita perubahan BI-Rate sesudahnya",
    "src": "https://www.cnbcindonesia.com/market/20261216154145-17-794819/simak-keputusan-lengkap-bi-kerek-suku-bunga-acuan-jadi-625"
   }
  ],
@@ -80,169 +80,154 @@
  ],
  "nodes": [
   {
-   "id": "mudiknatal",
-   "label": "Puncak arus mudik Natal: Tol MBZ dan Japek macet, one way ke Puncak, penumpang Soetta tembus 1 juta, penyeberangan Ketapang–Gilimanuk padat",
+   "id": "lalulintas",
+   "label": "Libur Natal: one way ke Puncak dan Anyer–Cinangka, contraflow Japek dihentikan, Jasa Marga siapkan dua puncak arus balik",
    "scope": "id",
    "cat": "sosial",
    "group": "umum",
    "focus": [],
    "entities": [
-    "Nataru",
+    "Polri",
     "Jasa Marga",
-    "ASDP",
-    "Kapolri"
+    "Puncak",
+    "Anyer",
+    "Nataru"
    ],
-   "summary": "Kamis (24/12) menjadi puncak arus mudik Natal: Tol Layang MBZ macet hingga belasan kilometer, contraflow diberlakukan di Tol Japek, volume kendaraan ke Puncak naik 27% dan penumpang Bandara Soekarno-Hatta selama periode Nataru melewati 1 juta orang. Penyeberangan Ketapang–Gilimanuk dan Merak–Bakauheni juga padat, sehingga Kapolri, Panglima TNI dan Menko PMK meninjau pelabuhan.",
-   "nOutlets": 8,
-   "nArticles": 23,
+   "summary": "Hari Natal diwarnai lonjakan kendaraan ke kawasan wisata: polisi memberlakukan one way ke Puncak Bogor dan Anyer–Cinangka, sementara contraflow di Tol Jakarta–Cikampek ditiadakan karena lalu lintas lancar. Polri memantau arus dari udara, Jakarta meniadakan ganjil genap, dan Jasa Marga memprediksi dua puncak arus balik Nataru.",
+   "nOutlets": 10,
+   "nArticles": 20,
    "nPopular": 0,
    "outletList": [
     "Antara",
     "Bisnis Indonesia",
+    "CNBC Indonesia",
     "CNN Indonesia",
-    "Detik",
     "Kompas",
+    "Kontan",
     "Kumparan",
     "Liputan6",
-    "Republika"
+    "Republika",
+    "Tirto"
    ],
    "articles": [
     {
-     "o": "cnn",
-     "t": "H-1 Natal, Volume Kendaraan Arah Puncak Bogor Meningkat 27 Persen",
-     "u": "https://www.cnnindonesia.com/nasional/20261224114602-20-1442603/h-1-natal-volume-kendaraan-arah-puncak-bogor-meningkat-27-persen",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Periode Mudik Nataru, Penumpang Bandara Soetta Tembus 1 Juta Orang",
-     "u": "https://www.cnnindonesia.com/nasional/20261224194909-20-1442754/periode-mudik-nataru-penumpang-bandara-soetta-tembus-1-juta-orang",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Jasa Marga Ungkap Penyebab Macet Parah Tol MBZ Kamis Pagi",
-     "u": "https://www.cnnindonesia.com/nasional/20261224124041-20-1442621/jasa-marga-ungkap-penyebab-macet-parah-tol-mbz-kamis-pagi",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Puncak Arus Mudik Nataru di Bandara Hasanuddin Capai 32.846 Penumpang",
-     "u": "https://www.cnnindonesia.com/ekonomi/20261224211243-92-1442770/puncak-arus-mudik-nataru-di-bandara-hasanuddin-capai-32846-penumpang",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Mudik Nataru, Kapolri Tinjau Ketapang-Kabasarnas di Gilimanuk",
-     "u": "https://www.cnnindonesia.com/nasional/20261224205047-20-1442765/mudik-nataru-kapolri-tinjau-ketapang-kabasarnas-di-gilimanuk",
+     "o": "kompas",
+     "t": "Libur Natal 2026, Polri Berlakukan One Way ke Puncak Bogor",
+     "u": "https://nasional.kompas.com/read/2026/12/25/13214841/libur-natal-2026-polri-berlakukan-one-way-ke-puncak-bogor",
      "pop": false
     },
     {
      "o": "kompas",
-     "t": "Puncak Arus Natal 24 Desember, Cek Jam One Way Puncak Bogor",
-     "u": "https://travel.kompas.com/read/2026/12/24/120100727/puncak-arus-natal-24-desember-cek-jam-one-way-puncak-bogor",
+     "t": "One Way Menuju Jakarta Berakhir, Jalur Wisata Puncak Bogor Kembali Dibuka Dua Arah",
+     "u": "https://regional.kompas.com/read/2026/12/25/180006878/one-way-menuju-jakarta-berakhir-jalur-wisata-puncak-bogor-kembali-dibuka",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "Libur Natal, Polisi Berlakukan One Way ke Puncak, Arus Balik Mulai Diantisipasi",
+     "u": "https://nasional.kontan.co.id/news/libur-natal-polisi-berlakukan-one-way-ke-puncak-arus-balik-mulai-diantisipasi",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Volume Kendaraan Meningkat, Polisi Terapkan One Way Arah Puncak",
+     "u": "https://www.cnnindonesia.com/nasional/20261225113026-20-1442866/volume-kendaraan-meningkat-polisi-terapkan-one-way-arah-puncak",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Polres Terapkan One Way Menuju Anyer-Cinangka Selama Libur Nataru",
+     "u": "https://www.cnnindonesia.com/nasional/20261225165410-20-1442946/polres-terapkan-one-way-menuju-anyer-cinangka-selama-libur-nataru",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Jalur Wisata Anyer Mulai Ramai Libur Pertama Natal 2026",
+     "u": "https://www.cnnindonesia.com/nasional/20261225175452-20-1442969/jalur-wisata-anyer-mulai-ramai-libur-pertama-natal-2026",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Lalu Lintas Lancar, Contraflow Ditiadakan di Tol Jakarta-Cikampek",
+     "u": "https://www.cnnindonesia.com/nasional/20261225100443-20-1442831/lalu-lintas-lancar-contraflow-ditiadakan-di-tol-jakarta-cikampek",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Pantauan Udara Arus Mudik Nataru di Hari Natal",
+     "u": "https://www.cnnindonesia.com/nasional/20261225135048-24-1442895/pantauan-udara-arus-mudik-nataru-di-hari-natal",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "VIDEO: Lalu Lintas Jakarta Aman dan Lancar Saat Natal",
+     "u": "https://www.cnnindonesia.com/tv/20261225175832-400-1442967/video-lalu-lintas-jakarta-aman-dan-lancar-saat-natal",
      "pop": false
     },
     {
      "o": "kumparan",
-     "t": "Foto: Puncak Arus Mudik Natal, Tol Layang MBZ Macet",
-     "u": "https://kumparan.com/magang-foto/foto-puncak-arus-mudik-natal-tol-layang-mbz-macet-28pHbPQ4niT",
+     "t": "Foto: Libur Natal, Antrean Kendaraan Mengular di Jalur Puncak Bogor",
+     "u": "https://kumparan.com/magang-foto/foto-libur-natal-antrean-kendaraan-mengular-di-jalur-puncak-bogor-28phEz5jW9b",
      "pop": false
     },
     {
      "o": "kumparan",
-     "t": "Ada Kecelakaan, Tol Layang MBZ Arah Bandung Macet 15 Km Pagi Ini",
-     "u": "https://kumparan.com/zahit-arofat/ada-kecelakaan-tol-layang-mbz-arah-bandung-macet-15-km-pagi-ini-28pCrcq0BoB",
+     "t": "Polri Pantau Arus Lalu Lintas melalui Udara pada Hari Natal 2026",
+     "u": "https://kumparan.com/tim-kumparan/polri-pantau-arus-lalu-lintas-melalui-udara-pada-hari-natal-2026-28pfh4ek9C0",
      "pop": false
     },
     {
      "o": "kumparan",
-     "t": "Tol Japek Mulai Padat H-1 Nataru, Contraflow Diberlakukan di KM 55-65",
-     "u": "https://kumparan.com/mirsan-simamora/tol-japek-mulai-padat-h-1-nataru-contraflow-diberlakukan-di-km-55-65-28pEilGgsrh",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "18 Ribu Kendaraan Melintas di Tol Cipali Arah Cirebon pada H-1 Natal",
-     "u": "https://kumparan.com/mirsan-simamora/18-ribu-kendaraan-melintas-di-tol-cipali-arah-cirebon-pada-h-1-natal-28pJOLQYQ4j",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Pergerakan Pemudik Nataru di Sumut: 82 Ribu Penumpang Kereta, 199 Penerbangan",
-     "u": "https://kumparan.com/zahit-arofat/pergerakan-pemudik-nataru-di-sumut-82-ribu-penumpang-kereta-199-penerbangan-28pKUYEL4iN",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Kemenhub Berangkatkan Angkutan Motor Gratis Nataru 2026, Perdana Angkut 404 Unit",
-     "u": "https://kumparan.com/ema-fitriyani1510392503160/kemenhub-berangkatkan-angkutan-motor-gratis-nataru-2026-perdana-angkut-404-unit-28pHxpO6LIR",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Kapolri-Panglima TNI Tinjau Pelabuhan Ketapang, Cek Pengamanan Libur Nataru",
-     "u": "https://kumparan.com/muhammad-lutfan-darmawan/kapolri-panglima-tni-tinjau-pelabuhan-ketapang-cek-pengamanan-libur-nataru-28pMJcFWErw",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Foto: Arus Penyeberangan Merak-Sumatera Mulai Ramai Jelang Libur Nataru",
-     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-arus-penyeberangan-merak-sumatera-mulai-ramai-jelang-libur-nataru-28pDJ13yw9c",
+     "t": "Exit Tol Pasteur Ramai di Hari Natal, Didominasi Pelat Luar Bandung",
+     "u": "https://kumparan.com/tri-vosa/exit-tol-pasteur-ramai-di-hari-natal-didominasi-pelat-luar-bandung-28pfJregJ1y",
      "pop": false
     },
     {
      "o": "liputan6",
-     "t": "Tol MBZ Macet Sejak Pagi, Arus Kendaraan Belum Terurai",
-     "u": "https://www.liputan6.com/news/read/8359612/tol-mbz-macet-sejak-pagi-arus-kendaraan-belum-terurai",
+     "t": "Rekayasa One Way Anyer-Cinangka Diterapkan Saat Libur Natal",
+     "u": "https://www.liputan6.com/news/read/8360173/rekayasa-one-way-anyer-cinangka-diterapkan-saat-libur-natal",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Cek Kondisi Lalu Lintas Wisata Anyer Saat Libur Natal 2026",
+     "u": "https://www.liputan6.com/regional/read/8360132/cek-kondisi-lalu-lintas-wisata-anyer-saat-libur-natal-2026",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Kecelakaan Beruntun di Tol MBZ, 4 Mobil Ringsek",
+     "u": "https://www.liputan6.com/news/read/8360180/kecelakaan-beruntun-di-tol-mbz-4-mobil-ringsek",
      "pop": false
     },
     {
      "o": "republika",
-     "t": "H-1 Natal, Arus Kendaraan di Tol Cipali Melonjak",
-     "u": "https://news.republika.co.id/berita/tqjhwb416/h1-natal-arus-kendaraan-di-tol-cipali-melonjak",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Puncak Arus Mudik Natal, Kendaraan Padati Tol Jakarta-Cikampek",
-     "u": "https://visual.republika.co.id/berita/tqjd95375/puncak-arus-mudik-natal-kendaraan-padati-tol-jakartacikampek",
+     "t": "19 Ribu Kendaraan Padati Jalur Puncak saat Libur Natal",
+     "u": "https://visual.republika.co.id/berita/tqluus375/19-ribu-kendaraan-padati-jalur-puncak-saat-libur-natal",
      "pop": false
     },
     {
      "o": "antara",
-     "t": "KAI Cirebon layani 91.422 pelanggan jelang perayaan Natal",
-     "u": "https://www.antaranews.com/berita/5936057/kai-cirebon-layani-91422-pelanggan-jelang-perayaan-natal",
+     "t": "Jasamarga catat 126.725 kendaraan lintasi Tol MKTT pada libur perayaan Natal 2026",
+     "u": "https://megapolitan.antaranews.com/berita/571466/jasamarga-catat-126725-kendaraan-lintasi-tol-mktt-pada-libur-perayaan-natal-2026",
      "pop": false
     },
     {
-     "o": "antara",
-     "t": "Menko PMK: Penguatan koordinasi urai kepadatan Ketapang-Gilimanuk",
-     "u": "https://www.antaranews.com/berita/5936456/menko-pmk-penguatan-koordinasi-urai-kepadatan-ketapang-gilimanuk",
+     "o": "tirto",
+     "t": "Jasa Marga Prediksi Dua Puncak Arus Balik Nataru 2026/2027",
+     "u": "https://tirto.id/jasa-marga-prediksi-dua-puncak-arus-balik-nataru-20262027-ie8M",
      "pop": false
     },
     {
-     "o": "antara",
-     "t": "ASDP sebut ada tren kenaikan penumpang di penyeberangan Jawa-Bali",
-     "u": "https://www.antaranews.com/berita/5936018/asdp-sebut-ada-tren-kenaikan-penumpang-di-penyeberangan-jawa-bali",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Dirut ASDP: Penumpang Nataru rute Jawa–Sumatera naik 22,1 persen",
-     "u": "https://www.antaranews.com/berita/5936708/dirut-asdp-penumpang-nataru-rute-jawa-sumatera-naik-221-persen",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Libur Natal Dimulai, Cek Rekayasa Lalu Lintas di Jatim Hari Ini",
-     "u": "https://www.detik.com/jatim/berita/d-8811792/libur-natal-dimulai-cek-rekayasa-lalu-lintas-di-jatim-hari-ini",
+     "o": "cnbc",
+     "t": "Jakarta Bebas Ganjil Genap Saat Natal & Tahun Baru, Catat Tanggalnya",
+     "u": "https://www.cnbcindonesia.com/news/20261225044921-4-797123/jakarta-bebas-ganjil-genap-saat-natal-tahun-baru-catat-tanggalnya",
      "pop": false
     },
     {
      "o": "bisnis",
-     "t": "Antisipasi Kepadatan Tol Tangerang-Merak Saat Nataru, BPJT Siapkan Zona Penyangga",
-     "u": "https://ekonomi.bisnis.com/read/20261224/98/2031974/antisipasi-kepadatan-tol-tangerang-merak-saat-nataru-bpjt-siapkan-zona-penyangga",
+     "t": "Kota Bandung Mulai Dipadati Wisatawan, Pemkot Antisipasi Penumpukan Kendaraan",
+     "u": "https://bandung.bisnis.com/read/20261225/549/2032112/kota-bandung-mulai-dipadati-wisatawan-pemkot-antisipasi-penumpukan-kendaraan",
      "pop": false
     }
    ],
@@ -256,117 +241,307 @@
   },
   {
    "id": "misanatal",
-   "label": "Misa Malam Natal di Katedral Jakarta dan pengamanan gereja: Menko Polkam, Kapolri dan Panglima TNI meninjau, Istiqlal siapkan parkir",
+   "label": "Ibadah Natal: Katedral Jakarta gelar tiga kali misa berdampingan dengan salat Jumat di Istiqlal, gereja di daerah dijaga aparat",
    "scope": "id",
    "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Katedral Jakarta",
+    "Masjid Istiqlal",
+    "Polri"
+   ],
+   "summary": "Ribuan umat mengikuti tiga kali Misa Natal di Gereja Katedral Jakarta yang menyiapkan 5.000 kursi, sementara terowongan Katedral–Istiqlal dibuka karena Natal bertepatan dengan salat Jumat. Ibadah Natal juga digelar di GPIB Immanuel dan katedral di daerah dengan pengamanan polisi.",
+   "nOutlets": 7,
+   "nArticles": 16,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "CNN Indonesia",
+    "Kompas",
+    "Kontan",
+    "Kumparan",
+    "Liputan6",
+    "Tirto"
+   ],
+   "articles": [
+    {
+     "o": "liputan6",
+     "t": "Suasana Misa Pagi Natal di Katedral Jakarta",
+     "u": "https://www.liputan6.com/news/read/8359939/suasana-misa-pagi-natal-di-katedral-jakarta",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Gereja Katedral Jakarta Gelar Tiga Kali Misa Natal, Catat Jadwalnya",
+     "u": "https://www.liputan6.com/news/read/8359968/gereja-katedral-jakarta-gelar-tiga-kali-misa-natal-catat-jadwalnya",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Sukacita Natal di Katedral Jakarta dan Boneka untuk Anak Panti",
+     "u": "https://www.liputan6.com/news/read/8360052/sukacita-natal-di-katedral-jakarta-dan-boneka-untuk-anak-panti",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Harapan Umat Katedral di Natal 2026: Indonesia Damai Sejahtera, Rakyatnya Bahagia",
+     "u": "https://kumparan.com/tri-vosa/harapan-umat-katedral-di-natal-2026-indonesia-damai-sejahtera-rakyatnya-bahagia-28plhyff50G",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Hangatnya Natal di Katedral Jakarta: Ribuan Jemaat 3 Kali Misa hingga Boneka untuk Anak Panti Asuhan",
+     "u": "https://kumparan.com/kumparannews/hangatnya-natal-di-katedral-jakarta-ribuan-jemaat-3-kali-misa-hingga-boneka-untuk-anak-panti-asuhan-28pce5kgmIC",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Misa Natal Ketiga di Katedral Jakarta Selesai, Tutup Rangkaian Ibadah Natal 2026",
+     "u": "https://kumparan.com/muhammad-lutfan-darmawan/misa-natal-ketiga-di-katedral-jakarta-selesai-tutup-rangkaian-ibadah-natal-2026-28pmTaf9R0S",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Pimpin Misa Natal di Katedral, Kardinal Suharyo Soroti Maraknya Berita Bohong hingga Korupsi",
+     "u": "https://kumparan.com/tri-vosa/pimpin-misa-natal-di-katedral-kardinal-suharyo-soroti-maraknya-berita-bohong-hingga-korupsi-28pdx0dtN4k",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "Misa Natal di Katedral dan Shalat Jumat di Masjid Istiqlal Akan Digelar Berdampingan",
+     "u": "https://regional.kontan.co.id/news/misa-natal-di-katedral-dan-shalat-jumat-di-masjid-istiqlal-akan-digelar-berdampingan",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "Natal Bertepatan dengan Hari Jumat, Terowongan Katedral-Istiqlal Dibuka hingga 10.30",
+     "u": "https://regional.kontan.co.id/news/natal-bertepatan-dengan-hari-jumat-terowongan-katedral-istiqlal-dibuka-hingga-1030",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Misa Natal di Katedral Jakarta dan Shalat Jumat di Masjid Istiqlal Akan Digelar Berdampingan",
+     "u": "https://megapolitan.kompas.com/read/2026/12/25/11311681/misa-natal-di-katedral-jakarta-dan-shalat-jumat-di-masjid-istiqlal-akan",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Tinjau Natal di Katedral Bandung, Kapolrestabes: Kami Komitmen Beri Rasa Aman",
+     "u": "https://bandung.kompas.com/read/2026/12/25/134022778/tinjau-natal-di-katedral-bandung-kapolrestabes-kami-komitmen-beri-rasa-aman",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Pesan Natal dari Katedral Palembang, Romo Yohanes Ajak Umat Tebarkan Cahaya Kebaikan",
+     "u": "https://regional.kompas.com/read/2026/12/25/140809078/pesan-natal-dari-katedral-palembang-romo-yohanes-ajak-umat-tebarkan-cahaya",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Gereja Katedral Jakarta Gelar Tiga Kali Misa Natal 2026, Siapkan 5.000 Kursi",
+     "u": "https://foto.bisnis.com/view/20261225/2032086/gereja-katedral-jakarta-gelar-tiga-kali-misa-natal-2026-siapkan-5000-kursi",
+     "pop": false
+    },
+    {
+     "o": "tirto",
+     "t": "Suasana Natal di GPIB Immanuel, 3 Sesi Ibadah Digelar Hari Ini",
+     "u": "https://tirto.id/suasana-natal-di-gpib-immanuel-3-sesi-ibadah-digelar-hari-ini-ie8u",
+     "pop": false
+    },
+    {
+     "o": "tirto",
+     "t": "Natal 2026, GPIB Immanuel Ajak Jemaat Jadi Terang bagi Bangsa",
+     "u": "https://tirto.id/natal-2026-gpib-immanuel-ajak-jemaat-jadi-terang-bagi-bangsa-ie8H",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "VIDEO: Perayaan Natal di Lapangan Pancasila",
+     "u": "https://www.cnnindonesia.com/tv/20261225085648-400-1442801/video-perayaan-natal-di-lapangan-pancasila",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.7,
+    "volume": 0.8,
+    "populer": 0.0,
+    "total": 0.62
+   },
+   "w": 6.6
+  },
+  {
+   "id": "pesannatal",
+   "label": "Pesan Natal pejabat dan tokoh: Prabowo, Megawati, Dedi Mulyadi dan Menag serukan persatuan dan toleransi; Menhan hadiri Natal di Papua",
+   "scope": "id",
+   "cat": "politik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Prabowo Subianto",
+    "Megawati Soekarnoputri",
+    "Dedi Mulyadi",
+    "Kementerian Agama",
+    "Menhan",
+    "Papua"
+   ],
+   "summary": "Presiden Prabowo mengajak masyarakat menjaga persatuan dan toleransi lewat ucapan Natal, Megawati menyebut Natal momentum memperjuangkan keadilan bagi kaum miskin, dan Gubernur Jabar Dedi Mulyadi menekankan toleransi. Menteri Agama dan jajaran Kemenag mengunjungi gereja, sementara Menhan salat Jumat lalu menghadiri perayaan Natal di Papua.",
+   "nOutlets": 6,
+   "nArticles": 8,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Bisnis Indonesia",
+    "CNN Indonesia",
+    "Katadata",
+    "Kompas",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "katadata",
+     "t": "Prabowo Sampaikan Ucapan Natal, Ajak Masyarakat Jaga Persatuan dan Toleransi",
+     "u": "https://katadata.co.id/berita/nasional/6b2dbb5248e57/prabowo-sampaikan-ucapan-natal-ajak-masyarakat-jaga-persatuan-dan-toleransi",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Megawati: Natal Momentum Perjuangkan Keadilan bagi Kaum Miskin dan Tertindas",
+     "u": "https://nasional.kompas.com/read/2026/12/25/07495201/megawati-natal-momentum-perjuangkan-keadilan-bagi-kaum-miskin-dan-tertindas",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "KDM Berikan Pesan Perayaan Natal, Tekankan Jaga Toleransi di Jabar",
+     "u": "https://bandung.bisnis.com/read/20261225/549/2032060/kdm-berikan-pesan-perayaan-natal-tekankan-jaga-toleransi-di-jabar",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Kepala Bakom ajak masyarakat rawat perdamaian dan persaudaraan",
+     "u": "https://www.antaranews.com/berita/5937074/kepala-bakom-ajak-masyarakat-rawat-perdamaian-dan-persaudaraan",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Menag kunjungi Keuskupan Agung Semarang saat perayaan Natal",
+     "u": "https://www.antaranews.com/berita/5937275/menag-kunjungi-keuskupan-agung-semarang-saat-perayaan-natal",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Kemenag Kalsel kunjungi tiga gereja sampaikan salam persaudaraan Natal",
+     "u": "https://www.antaranews.com/berita/5936840/kemenag-kalsel-kunjungi-tiga-gereja-sampaikan-salam-persaudaraan-natal",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Menhan Salat Jumat dan Hadiri Natal di Papua, Singgung Toleransi",
+     "u": "https://www.cnnindonesia.com/nasional/20261225205150-12-1443007/menhan-salat-jumat-dan-hadiri-natal-di-papua-singgung-toleransi",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Bagaimana Listyo Sigit Prabowo Merayakan Natal Tahun Ini",
+     "u": "https://www.tempo.co/hukum/bagaimana-listyo-sigit-prabowo-merayakan-natal-tahun-ini-2311920",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.6,
+    "volume": 0.4,
+    "populer": 0.0,
+    "total": 0.46
+   },
+   "w": 5.1
+  },
+  {
+   "id": "remisi",
+   "label": "16.236 narapidana dan anak binaan terima remisi Natal, 167 langsung bebas",
+   "scope": "id",
+   "cat": "hukum",
    "group": "umum",
    "focus": [
     "politik"
    ],
    "entities": [
-    "Katedral Jakarta",
-    "Masjid Istiqlal",
-    "Polri",
-    "Kapolri",
-    "Natal"
+    "Ditjenpas",
+    "Remisi"
    ],
-   "summary": "Umat memadati Gereja Katedral Jakarta yang menyiapkan 5.000 kursi untuk Misa Malam Natal, sementara Masjid Istiqlal menyediakan kantong parkir dan berkoordinasi karena Natal bertepatan dengan salat Jumat. Menko Polkam, Kapolri dan Panglima TNI meninjau misa, dan polisi di berbagai daerah mensterilkan gereja.",
-   "nOutlets": 6,
-   "nArticles": 12,
+   "summary": "Sebanyak 16.236 narapidana dan anak binaan menerima remisi dan pengurangan masa pidana khusus Natal 2026, dan 167 di antaranya langsung bebas. Pemberian remisi juga dilaporkan dari lapas di Jawa Barat, Sulawesi Tengah, Bengkulu dan Cikarang.",
+   "nOutlets": 5,
+   "nArticles": 8,
    "nPopular": 0,
    "outletList": [
     "Antara",
     "Bisnis Indonesia",
-    "Detik",
-    "Kompas",
     "Kumparan",
-    "Liputan6"
+    "Liputan6",
+    "Tirto"
    ],
    "articles": [
     {
-     "o": "kumparan",
-     "t": "Menko Polkam, Kapolri hingga Panglima TNI Tinjau Misa Malam Natal di Gereja Immanuel dan Katedral",
-     "u": "https://kumparan.com/muhammad-lutfan-darmawan/menko-polkam-kapolri-hingga-panglima-tni-tinjau-misa-malam-natal-di-gereja-immanuel-dan-katedral-28pRHpTfQTN",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Foto: Penuh Khidmat Misa Malam Natal di Gereja Katedral",
-     "u": "https://kumparan.com/syawal-darisman/foto-penuh-khidmat-misa-malam-natal-di-gereja-katedral-28pNy0zgjoh",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Tinjau Pengamanan Natal di Bandung, Wamendagri Bima Arya Minta Kepala Daerah Siaga Jaga Keamanan",
-     "u": "https://kumparan.com/tim-kumparan/tinjau-pengamanan-natal-di-bandung-wamendagri-bima-arya-minta-kepala-daerah-siaga-jaga-keamanan-28pPNT8PSZe",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Natal dan Salat Jumat Bersamaan, Katedral-Istiqlal Koordinasi soal Pembukaan Terowongan Silaturahmi",
-     "u": "https://kumparan.com/muhammad-lutfan-darmawan/natal-dan-salat-jumat-bersamaan-katedral-istiqlal-koordinasi-soal-pembukaan-terowongan-silaturahmi-28pMpy5fO0d",
+     "o": "antara",
+     "t": "16.236 narapidana dan anak binaan terima remisi Natal",
+     "u": "https://www.antaranews.com/berita/5936939/16236-narapidana-dan-anak-binaan-terima-remisi-natal",
      "pop": false
     },
     {
      "o": "antara",
-     "t": "Katedral Jakarta siapkan 5.000 kursi untuk Misa Natal 2026",
-     "u": "https://www.antaranews.com/berita/5936171/katedral-jakarta-siapkan-5000-kursi-untuk-misa-natal-2026",
+     "t": "261 warga binaan dan anak binaan di Sulteng terima remisi Natal",
+     "u": "https://www.antaranews.com/video/5937035/261-warga-binaan-dan-anak-binaan-di-sulteng-terima-remisi-natal",
      "pop": false
     },
     {
      "o": "antara",
-     "t": "Brimob sisir 10 gereja di Gorontalo jelang Natal",
-     "u": "https://www.antaranews.com/berita/5936141/brimob-sisir-10-gereja-di-gorontalo-jelang-natal",
+     "t": "Lapas Curup Bengkulu berikan remisi Natal kepada dua warga binaan",
+     "u": "https://bengkulu.antaranews.com/berita/491132/lapas-curup-bengkulu-berikan-remisi-natal-kepada-dua-warga-binaan",
      "pop": false
     },
     {
      "o": "antara",
-     "t": "Polri jamin keamanan umat Kristiani jalankan ibadah Natal",
-     "u": "https://www.antaranews.com/berita/5936153/polri-jamin-keamanan-umat-kristiani-jalankan-ibadah-natal",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Kapasitas Tembus 5.000 Kursi, Ini Persiapan Misa Natal Katedral Jakarta",
-     "u": "https://www.liputan6.com/news/read/8359727/kapasitas-tembus-5000-kursi-ini-persiapan-misa-natal-katedral-jakarta",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Pesan Pramono Saat Kunjungi Gereja Jelang Malam Natal",
-     "u": "https://www.liputan6.com/news/read/8359801/pesan-pramono-saat-kunjungi-gereja-jelang-malam-natal",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Umat Mulai Padati Katedral Jakarta Jelang Misa Malam Natal",
-     "u": "https://megapolitan.kompas.com/read/2026/12/24/16070061/umat-mulai-padati-katedral-jakarta-jelang-misa-malam-natal",
-     "pop": false
-    },
-    {
-     "o": "detik",
-     "t": "Masjid Istiqlal Siapkan Kantong Parkir untuk Jemaat Katedral Saat Natal",
-     "u": "https://news.detik.com/berita/d-8811651/masjid-istiqlal-siapkan-kantong-parkir-untuk-jemaat-katedral-saat-natal",
+     "t": "Puluhan narapidana Lapas Cikarang terima remisi khusus Natal",
+     "u": "https://megapolitan.antaranews.com/berita/571451/puluhan-narapidana-lapas-cikarang-terima-remisi-khusus-natal",
      "pop": false
     },
     {
      "o": "bisnis",
-     "t": "Tema & Jadwal Ibadah Misa Natal 2026 di Gereja Katedral Jakarta",
-     "u": "https://kabar24.bisnis.com/read/20261224/15/2031976/tema-jadwal-ibadah-misa-natal-2026-di-gereja-katedral-jakarta",
+     "t": "16.236 Warga Binaan Terima Remisi Natal 2026, 167 Narapidana Langsung Bebas",
+     "u": "https://kabar24.bisnis.com/read/20261225/16/2032077/16236-warga-binaan-terima-remisi-natal-2026-167-narapidana-langsung-bebas",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "16.236 Warga Binaan Dapat Remisi Natal",
+     "u": "https://www.liputan6.com/news/read/8360037/16236-warga-binaan-dapat-remisi-natal",
+     "pop": false
+    },
+    {
+     "o": "tirto",
+     "t": "Natal 2026, 16.236 Napi dan Anak Binaan Terima Remisi-PMP Khusus",
+     "u": "https://tirto.id/natal-2026-16236-napi-dan-anak-binaan-terima-remisi-pmp-khusus-ie8C",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "497 Napi di Jabar Terima Remisi Natal 2026, 5 Orang Langsung Bebas",
+     "u": "https://kumparan.com/tri-vosa/497-napi-di-jabar-terima-remisi-natal-2026-5-orang-langsung-bebas-28pdlSLwj79",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.75,
-    "volume": 0.522,
+    "sebaran": 0.5,
+    "volume": 0.4,
     "populer": 0.0,
-    "total": 0.58
+    "total": 0.4
    },
-   "w": 6.2
+   "w": 4.6
   },
   {
    "id": "emas",
-   "label": "Harga emas jelang Natal: Antam dan produk Pegadaian bergerak beragam, emas dunia menguat tipis setelah tiga pekan turun",
+   "label": "Harga emas saat Natal: Antam dan produk Pegadaian naik, emas perhiasan turun",
    "scope": "id",
    "cat": "ekonomi",
    "group": "ekonomi",
@@ -378,91 +553,508 @@
     "Pegadaian",
     "Emas"
    ],
-   "summary": "Harga emas Antam dan produk Galeri24/UBS di Pegadaian kembali bergerak menjelang Natal, dengan sebagian media mencatat penurunan dan lainnya penguatan tipis. Emas dunia menguat setelah rilis data inflasi AS, tetapi masih dibayangi penurunan tiga pekan beruntun.",
-   "nOutlets": 6,
-   "nArticles": 10,
+   "summary": "Harga emas Antam, Galeri24 dan UBS kompak naik pada hari Natal, sementara harga emas perhiasan dilaporkan turun.",
+   "nOutlets": 5,
+   "nArticles": 6,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "CNBC Indonesia",
+    "Detik",
+    "Kompas",
+    "Kumparan"
+   ],
+   "articles": [
+    {
+     "o": "detik",
+     "t": "Harga Emas Antam 25 Desember 2026, Naik Saat Natal!",
+     "u": "https://www.detik.com/jatim/berita/d-8813300/harga-emas-antam-25-desember-2026-naik-saat-natal",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Senyum Natal! Harga Emas Antam Logam Mulia & Buyback Hari ini Naik",
+     "u": "https://www.cnbcindonesia.com/research/20261225084607-128-797144/senyum-natal-harga-emas-antam-logam-mulia-buyback-hari-ini-naik",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Kado Natal! Harga Emas Galeri 24, UBS, Antam-Antam Retro Terbang Semua",
+     "u": "https://www.cnbcindonesia.com/research/20261225071029-128-797137/kado-natal-harga-emas-galeri-24-ubs-antam-antam-retro-terbang-semua",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Harga Emas Antam Hari Ini 25 Desember 2026 Naik Tipis, Cek Daftarnya",
+     "u": "https://money.kompas.com/read/2026/12/25/094925426/harga-emas-antam-hari-ini-25-desember-2026-naik-tipis-cek-daftarnya",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Harga Emas Perhiasan Hari Ini Jum’at 25 Desember Turun",
+     "u": "https://market.bisnis.com/read/20261225/235/2032053/harga-emas-perhiasan-hari-ini-jumat-25-desember-turun",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Populer: Bank Asia Waspada Serangan Siber; Harga Emas saat Natal",
+     "u": "https://kumparan.com/tim-kumparan/populer-bank-asia-waspada-serangan-siber-harga-emas-saat-natal-28pl2n1pTkp",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.3,
+    "populer": 0.0,
+    "total": 0.375
+   },
+   "w": 4.4
+  },
+  {
+   "id": "wisatanatal",
+   "label": "Libur Natal di Jakarta: warga padati Kota Tua, TMII dan Ancol, transportasi umum bertarif Rp1",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "MRT Jakarta",
+    "Pemprov DKI",
+    "Jakarta"
+   ],
+   "summary": "Warga Jakarta memanfaatkan libur Natal dengan mengunjungi Kota Tua, TMII dan Ancol meski diguyur hujan. Pemprov DKI menggratiskan sejumlah tempat wisata dan menerapkan tarif Rp1 untuk transportasi umum, sehingga MRT ramai penumpang.",
+   "nOutlets": 5,
+   "nArticles": 5,
    "nPopular": 0,
    "outletList": [
     "Antara",
-    "Bisnis Indonesia",
+    "CNN Indonesia",
+    "Detik",
+    "Kumparan",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "detik",
+     "t": "Cek di Sini! Daftar Tempat Wisata Gratis dan Transum Rp 1 Hari Ini",
+     "u": "https://news.detik.com/berita/d-8813002/cek-di-sini-daftar-tempat-wisata-gratis-dan-transum-rp-1-hari-ini",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Libur Natal, Warga Ramai-ramai Naik MRT Berbekal Tarif Rp1",
+     "u": "https://www.cnnindonesia.com/nasional/20261225134258-20-1442894/libur-natal-warga-ramai-ramai-naik-mrt-berbekal-tarif-rp1",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Meski Diguyur Hujan, Wisatawan Tetap Padati Kota Tua saat Libur Natal",
+     "u": "https://kumparan.com/muhammad-lutfan-darmawan/meski-diguyur-hujan-wisatawan-tetap-padati-kota-tua-saat-libur-natal-28pjgSiVA4I",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Pertunjukan Tari Kecak hibur pengunjung TMII pada hari raya Natal",
+     "u": "https://www.antaranews.com/berita/5937512/pertunjukan-tari-kecak-hibur-pengunjung-tmii-pada-hari-raya-natal",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Atraksi Santa Feeding Show Meriahkan Libur Natal di Sea World Ancol",
+     "u": "https://visual.republika.co.id/berita/tqlv4y375/atraksi-santa-feeding-show-meriahkan-libur-natal-di-sea-world-ancol",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.25,
+    "populer": 0.0,
+    "total": 0.362
+   },
+   "w": 4.3
+  },
+  {
+   "id": "suharyo",
+   "label": "Pesan Natal Kardinal Suharyo: kritik indikator kemiskinan, nasib pekerja di era AI, pendekatan militer di Papua, hoaks dan korupsi",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [
+    "politik",
+    "ekonomi"
+   ],
+   "entities": [
+    "Kardinal Suharyo",
+    "Katedral Jakarta",
+    "Papua"
+   ],
+   "summary": "Dalam Misa Natal di Katedral Jakarta, Kardinal Ignatius Suharyo meminta pemerintah mengevaluasi indikator kemiskinan dan pengangguran yang dinilainya tak sesuai realitas, mengingatkan agar efisiensi AI tidak mengabaikan pekerja, serta menyoroti hoaks dan korupsi. Ia juga menyebut pendekatan militer tidak sesuai untuk Papua.",
+   "nOutlets": 4,
+   "nArticles": 6,
+   "nPopular": 0,
+   "outletList": [
+    "Katadata",
+    "Kumparan",
+    "Liputan6",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "liputan6",
+     "t": "Kardinal Suharyo Soroti Angka Statistik Kemiskinan Tak Sesuai Realitas",
+     "u": "https://www.liputan6.com/news/read/8360050/kardinal-suharyo-soroti-angka-statistik-kemiskinan-tak-sesuai-realitas",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Kardinal Suharyo: Efisiensi AI Jangan Abaikan Nasib Pekerja",
+     "u": "https://www.liputan6.com/news/read/8360154/kardinal-suharyo-efisiensi-ai-jangan-abaikan-nasib-pekerja",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Kardinal Suharyo Ajak Umat Hadirkan Terang dari Hal Kecil",
+     "u": "https://www.liputan6.com/news/read/8360075/kardinal-suharyo-ajak-umat-hadirkan-terang-dari-hal-kecil",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Pimpin Misa Natal di Katedral, Kardinal Suharyo Soroti Maraknya Berita Bohong hingga Korupsi",
+     "u": "https://kumparan.com/tri-vosa/pimpin-misa-natal-di-katedral-kardinal-suharyo-soroti-maraknya-berita-bohong-hingga-korupsi-28pdx0dtN4k",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Kardinal Suharyo Minta Pemerintah Evaluasi Indikator Kemiskinan dan Pengangguran",
+     "u": "https://katadata.co.id/berita/nasional/6b2e377cf3f0c/kardinal-suharyo-minta-pemerintah-evaluasi-indikator-kemiskinan-dan-pengangguran",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Kardinal Suharyo: Pendekatan Militer Tak Sesuai di Papua",
+     "u": "https://www.tempo.co/politik/kardinal-suharyo-pendekatan-militer-tak-sesuai-di-papua-2311966",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.4,
+    "volume": 0.3,
+    "populer": 0.0,
+    "total": 0.315
+   },
+   "w": 3.8
+  },
+  {
+   "id": "angkutan",
+   "label": "Penumpang angkutan umum naik selama libur Natal: tiket kereta Nataru terjual 93%, LRT Sumsel tambah perjalanan",
+   "scope": "id",
+   "cat": "ekonomi",
+   "group": "umum",
+   "focus": [
+    "ekonomi"
+   ],
+   "entities": [
+    "KAI",
+    "Kemenhub",
+    "Nataru"
+   ],
+   "summary": "Jumlah penumpang angkutan umum meningkat selama libur Natal; tiket kereta api periode Nataru hampir habis dengan keterisian 93,26%. LRT Sumsel menambah delapan perjalanan, dan program mudik motor gratis Kemenhub tetap diminati.",
+   "nOutlets": 3,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Tempo",
+    "Tirto"
+   ],
+   "articles": [
+    {
+     "o": "tirto",
+     "t": "Tiket Kereta Api Nataru 2026 Hampir Ludes, Terjual 93,26 Persen",
+     "u": "https://tirto.id/tiket-kereta-api-nataru-2026-hampir-ludes-terjual-9326-persen-ie8R",
+     "pop": false
+    },
+    {
+     "o": "tirto",
+     "t": "Bukan Sekadar Gratis, Mengapa Pemudik Betah Ikut Motis Nataru?",
+     "u": "https://tirto.id/bukan-sekadar-gratis-mengapa-pemudik-betah-ikut-motis-nataru-ie8S",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Penumpang Angkutan Umum Meningkat selama Libur Natal 2026",
+     "u": "https://www.tempo.co/ekonomi/penumpang-angkutan-umum-meningkat-selama-libur-natal-2026-2311976",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "LRT Sumsel tambah delapan perjalanan selama libur Natal 2026",
+     "u": "https://www.antaranews.com/berita/5937452/lrt-sumsel-tambah-delapan-perjalanan-selama-libur-natal-2026",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.3,
+    "volume": 0.2,
+    "populer": 0.0,
+    "total": 0.23
+   },
+   "w": 3.1
+  },
+  {
+   "id": "cuaca",
+   "label": "Cuaca buruk saat libur Natal: BMKG peringatkan gelombang 6 meter, kapal nelayan Muara Angke menumpuk, banjir dan abrasi di luar Jawa",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "BMKG",
+    "BNPB",
+    "Nataru"
+   ],
+   "summary": "BMKG memperingatkan gelombang tinggi hingga 6 meter sehingga ratusan kapal nelayan di Muara Angke tertahan, sementara banjir dan abrasi melanda sejumlah wilayah di luar Jawa. BNPB meminta pemerintah daerah memetakan risiko banjir dan longsor di kawasan wisata selama libur Nataru.",
+   "nOutlets": 3,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
     "CNBC Indonesia",
-    "Kompas",
     "Kontan",
     "Liputan6"
    ],
    "articles": [
     {
-     "o": "antara",
-     "t": "Harga tiga produk emas di Pegadaian turun pada Kamis (24/12/2026) hari ini",
-     "u": "https://megapolitan.antaranews.com/berita/571310/harga-tiga-produk-emas-di-pegadaian-turun-pada-kamis-24-12-2026-hari-ini",
+     "o": "cnbc",
+     "t": "Peringatan BMKG: Waspada Gelombang Tinggi 6 Meter",
+     "u": "https://www.cnbcindonesia.com/news/20261225113411-4-797174/peringatan-bmkg-waspada-gelombang-tinggi-6-meter",
      "pop": false
     },
     {
      "o": "cnbc",
-     "t": "Jelang Natal, Harga Emas Antam Bikin Kejutan",
-     "u": "https://www.cnbcindonesia.com/research/20261224071223-128-796970/jelang-natal-harga-emas-antam-bikin-kejutan",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Harga Emas di Pegadaian Kompak Turun, Kesempatan atau Sinyal Bahaya?",
-     "u": "https://www.cnbcindonesia.com/research/20261224072249-128-796971/harga-emas-di-pegadaian-kompak-turun-kesempatan-atau-sinyal-bahaya",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Emas Cuma Naik \"Seujung Kuku\", Sepanjang Tahun Masih Babak Belur",
-     "u": "https://www.cnbcindonesia.com/research/20261224065513-128-796968/emas-cuma-naik-seujung-kuku-sepanjang-tahun-masih-babak-belur",
-     "pop": false
-    },
-    {
-     "o": "bisnis",
-     "t": "Harga Emas Antam di Pegadaian Hari Ini Kamis, 24 Desember 2026",
-     "u": "https://market.bisnis.com/read/20261224/235/2031915/harga-emas-antam-di-pegadaian-hari-ini-kamis-24-desember-2026",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Harga Emas Hari Ini di Pegadaian 24 Desember 2026: Galeri 24-UBS Turun",
-     "u": "https://money.kompas.com/read/2026/12/24/083201226/harga-emas-hari-ini-di-pegadaian-24-desember-2026-galeri-24-ubs-turun",
+     "t": "Cuaca Buruk, Ratusan Kapal Nelayan Muara Angke Menumpuk",
+     "u": "https://www.cnbcindonesia.com/news/20261225091244-7-797160/cuaca-buruk-ratusan-kapal-nelayan-muara-angke-menumpuk",
      "pop": false
     },
     {
      "o": "liputan6",
-     "t": "Harga Emas Pegadaian Jelang Natal 2026: Galeri24 hingga Antam Kompak Menguat",
-     "u": "https://www.liputan6.com/bisnis/read/8359660/harga-emas-pegadaian-jelang-natal-2026-galeri24-hingga-antam-kompak-menguat",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Daftar Harga Emas 24 Karat Jelang Natal 2026 di Antam, Pegadaian hingga Hartadinata",
-     "u": "https://www.liputan6.com/bisnis/read/8359732/daftar-harga-emas-24-karat-jelang-natal-2026-di-antam-pegadaian-hingga-hartadinata",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Harga Emas Hari Ini Menguat Terdampak Data Inflasi AS",
-     "u": "https://www.liputan6.com/bisnis/read/8359539/harga-emas-hari-ini-menguat-terdampak-data-inflasi-as",
+     "t": "Banjir hingga Abrasi Pantai Landa Sejumlah Wilayah Luar Jawa",
+     "u": "https://www.liputan6.com/news/read/8360155/banjir-hingga-abrasi-pantai-landa-sejumlah-wilayah-luar-jawa",
      "pop": false
     },
     {
      "o": "kontan",
-     "t": "Harga Emas Dunia Menguat, tapi Masih Dibayangi Penurunan Tiga Pekan Beruntun",
-     "u": "https://internasional.kontan.co.id/news/harga-emas-dunia-menguat-tapi-masih-dibayangi-penurunan-tiga-pekan-beruntun",
+     "t": "BNPB Minta Pemda Petakan Risiko Banjir & Longsor di Kawasan Wisata Saat Libur Nataru",
+     "u": "https://nasional.kontan.co.id/news/bnpb-minta-pemda-petakan-risiko-banjir-longsor-di-kawasan-wisata-saat-libur-nataru",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.75,
-    "volume": 0.435,
+    "sebaran": 0.3,
+    "volume": 0.2,
     "populer": 0.0,
-    "total": 0.559
+    "total": 0.23
    },
-   "w": 6.0
+   "w": 3.1
   },
   {
-   "id": "hambalang",
-   "label": "Malam Natal, Prabowo kumpulkan Wapres dan menteri di Hambalang bahas ekonomi dan rencana kerja 2027",
+   "id": "bts",
+   "label": "Tiket tambahan konser BTS di Jakarta dijual, lightstick raksasa hadir di SCBD",
+   "scope": "id",
+   "cat": "hiburan",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "BTS"
+   ],
+   "summary": "Penjualan tiket tambahan konser BTS di Jakarta dibuka Jumat malam pukul 19.00 WIB, sementara lightstick BTS raksasa dipasang di kawasan SCBD.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "CNBC Indonesia",
+    "CNN Indonesia",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "cnbc",
+     "t": "Link Tiket Tambahan Konser BTS Dibuka Jam 19.00 WIB",
+     "u": "https://www.cnbcindonesia.com/tech/20261225183031-37-797228/link-tiket-tambahan-konser-bts-dibuka-jam-1900-wib",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Siap-siap War! Tiket Tambahan Konser BTS di Jakarta Dijual Malam Ini",
+     "u": "https://cnnindonesia.com/hiburan/20261225190538-227-1442987/siap-siap-war-tiket-tambahan-konser-bts-di-jakarta-dijual-malam-ini",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Lightstick BTS Raksasa Hadir di Kawasan SCBD",
+     "u": "https://liputan6.com/photo/read/8360202/lightstick-bts-raksasa-hadir-di-kawasan-scbd",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.3,
+    "volume": 0.15,
+    "populer": 0.0,
+    "total": 0.217
+   },
+   "w": 3.0
+  },
+  {
+   "id": "iranminyak",
+   "label": "Ancaman Trump terhadap Iran dan serangan tanker di Selat Hormuz jaga harga minyak di kisaran US$90",
+   "scope": "world",
+   "cat": "energi",
+   "group": "energi",
+   "focus": [
+    "energi",
+    "ekonomi"
+   ],
+   "entities": [
+    "Iran",
+    "Donald Trump",
+    "Selat Hormuz",
+    "Brent"
+   ],
+   "summary": "Trump kembali mengancam Iran sehingga prospek perang pada 2027 menjadi sorotan, sementara serangan terhadap kapal tanker di Selat Hormuz berlanjut. Harga minyak dunia bertahan di sekitar US$90 per barel saat Natal.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "Al Jazeera",
+    "CNBC Indonesia",
+    "Kontan"
+   ],
+   "articles": [
+    {
+     "o": "aljazeera",
+     "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+     "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "Harga Minyak Bertahan di US$ 90, Serangan Kapal Tanker di Selat Hormuz Berlanjut",
+     "u": "https://internasional.kontan.co.id/news/harga-minyak-bertahan-di-us-90-serangan-kapal-tanker-di-selat-hormuz-berlanjut",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Natal di Tengah Ancaman Perang, Harga Minyak Dunia Masih Panas",
+     "u": "https://www.cnbcindonesia.com/research/20261225072618-128-797138/natal-di-tengah-ancaman-perang-harga-minyak-dunia-masih-panas",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.3,
+    "volume": 0.15,
+    "populer": 0.0,
+    "total": 0.217
+   },
+   "w": 3.0
+  },
+  {
+   "id": "natalistana",
+   "label": "Semarak Natal di depan Istana Merdeka: atraksi Santa Claus terbang",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Istana Merdeka"
+   ],
+   "summary": "Perayaan Natal di halaman dan seberang Istana Merdeka dimeriahkan atraksi Santa Claus terbang yang menarik pengunjung.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Kumparan",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
+     "u": "https://antaranews.com/berita/5937566/santa-claus-terbang-meriahkan-hari-natal-di-depan-istana-merdeka",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Foto: Semarak Natal di Halaman Istana Merdeka",
+     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-semarak-natal-di-halaman-istana-merdeka-28pofQrqX8T",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Semarak Natal di Seberang Istana Merdeka",
+     "u": "https://visual.republika.co.id/berita/tqm16j375/semarak-natal-di-seberang-istana-merdeka",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.3,
+    "volume": 0.15,
+    "populer": 0.0,
+    "total": 0.217
+   },
+   "w": 3.0
+  },
+  {
+   "id": "siber",
+   "label": "Waspada serangan siber dan penipuan digital selama Nataru: Kemkomdigi dan perbankan beri peringatan",
+   "scope": "id",
+   "cat": "teknologi",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Kemkomdigi",
+    "Perbankan",
+    "Nataru"
+   ],
+   "summary": "Kemkomdigi mewaspadai peningkatan serangan siber selama Natal dan Tahun Baru di tengah ancaman global yang meningkat, sementara bank-bank mengimbau nasabah mewaspadai modus penipuan digital.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "CNBC Indonesia",
+    "Katadata",
+    "Kumparan"
+   ],
+   "articles": [
+    {
+     "o": "katadata",
+     "t": "Kemkomdigi Waspadai Serangan Siber saat Nataru, Ancaman Global 2026 Meningkat",
+     "u": "https://katadata.co.id/berita/nasional/6b2dcfb16f274/kemkomdigi-waspadai-serangan-siber-saat-nataru-ancaman-global-2026-meningkat",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Populer: Bank Asia Waspada Serangan Siber; Harga Emas saat Natal",
+     "u": "https://kumparan.com/tim-kumparan/populer-bank-asia-waspada-serangan-siber-harga-emas-saat-natal-28pl2n1pTkp",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Libur Nataru, bank bjb Imbau Nasabah Waspadai Modus Penipuan Digital",
+     "u": "https://www.cnbcindonesia.com/news/20261225104446-4-797169/libur-nataru-bank-bjb-imbau-nasabah-waspadai-modus-penipuan-digital",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.3,
+    "volume": 0.15,
+    "populer": 0.0,
+    "total": 0.217
+   },
+   "w": 3.0
+  },
+  {
+   "id": "amranpapua",
+   "label": "Wapres Amran berada di Papua saat Natal: rapat dengan Bupati Yalimo, tekankan kekayaan Papua untuk kesejahteraan warga",
    "scope": "id",
    "cat": "politik",
    "group": "politik",
@@ -471,541 +1063,42 @@
     "ekonomi"
    ],
    "entities": [
-    "Prabowo Subianto",
-    "Wakil Presiden",
-    "Kabinet"
+    "Wapres Amran",
+    "Papua"
    ],
-   "summary": "Presiden Prabowo menggelar pertemuan dengan Wakil Presiden, menteri-menteri bidang ekonomi hingga Kapolri di Hambalang pada malam Natal. Rapat itu membahas kondisi ekonomi dan evaluasi Rencana Kerja Pemerintah 2027.",
-   "nOutlets": 6,
-   "nArticles": 7,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "CNN Indonesia",
-    "Detik",
-    "Kumparan",
-    "Liputan6",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "detik",
-     "t": "Prabowo Rapat Bareng Wapres-Menteri di Hambalang, Bahas Rencana Kerja 2027",
-     "u": "https://news.detik.com/berita/d-8812802/prabowo-rapat-bareng-wapres-menteri-di-hambalang-bahas-rencana-kerja-2027",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Prabowo Kumpulkan Wapres hingga Kapolri di Hambalang",
-     "u": "https://www.liputan6.com/news/read/8359877/prabowo-kumpulkan-wapres-hingga-kapolri-di-hambalang",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Prabowo Kumpulkan Menteri Ekonomi di Hambalang, Bahas RKP 2027",
-     "u": "https://tirto.id/prabowo-kumpulkan-menteri-ekonomi-di-hambalang-bahas-rkp-2027-ie8o",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Malam Natal, Prabowo gelar pertemuan dengan Wapres dan menteri-menteri",
-     "u": "https://www.antaranews.com/berita/5936399/malam-natal-prabowo-gelar-pertemuan-dengan-wapres-dan-menteri-menteri",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Prabowo gelar rapat ekonomi di Hambalang evaluasi rencana kerja 2027",
-     "u": "https://www.antaranews.com/berita/5936606/prabowo-gelar-rapat-ekonomi-di-hambalang-evaluasi-rencana-kerja-2027",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Prabowo Kumpulkan Menteri di Hambalang, Bahas Ekonomi dan Agenda 2027",
-     "u": "https://www.cnnindonesia.com/nasional/20261224214700-32-1442772/prabowo-kumpulkan-menteri-di-hambalang-bahas-ekonomi-dan-agenda-2027",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Prabowo Gelar Pertemuan dengan Wapres dan Sejumlah Menteri di Hambalang",
-     "u": "https://kumparan.com/muhammad-lutfan-darmawan/prabowo-gelar-pertemuan-dengan-wapres-dan-sejumlah-menteri-di-hambalang-28pPgJ1lB6D",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.75,
-    "volume": 0.304,
-    "populer": 0.0,
-    "total": 0.526
-   },
-   "w": 5.7
-  },
-  {
-   "id": "pelitaair",
-   "label": "Asap di kabin Pelita Air rute Surabaya–Jakarta, pesawat putar balik ke Juanda; Kemenhub pastikan refund penuh",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Pelita Air",
-    "Kemenhub",
-    "Bandara Juanda"
-   ],
-   "summary": "Pesawat Pelita Air rute Surabaya–Jakarta kembali ke Bandara Juanda setelah asap muncul di kabin, yang menurut laporan dipicu baterai lithium. Maskapai menyebut penanganan sesuai prosedur, sementara Kemenhub memastikan penumpang mendapat opsi pengembalian dana penuh.",
-   "nOutlets": 5,
-   "nArticles": 7,
+   "summary": "Wakil Presiden Amran menggelar rapat dengan Bupati Yalimo pada hari Natal membahas program prioritas, dan menegaskan kekayaan Papua harus menjadi sumber kesejahteraan warganya.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
     "CNBC Indonesia",
-    "Katadata",
-    "Kontan",
-    "Republika",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "cnbc",
-     "t": "Geger Kabin Pelita Air Surabaya-Jakarta Terbakar, Manajemen Buka Suara",
-     "u": "https://www.cnbcindonesia.com/news/20261224100611-4-796987/geger-kabin-pelita-air-surabaya-jakarta-terbakar-manajemen-buka-suara",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Kabin Pelita Air Berasap, Kemenhub Ungkap Biang Kerok-Nasib Penumpang",
-     "u": "https://www.cnbcindonesia.com/news/20261224130632-4-797029/kabin-pelita-air-berasap-kemenhub-ungkap-biang-kerok-nasib-penumpang",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Kronologi Pelita Air Rute Surabaya-Jakarta Putar Balik Usai Muncul Asap di Kabin",
-     "u": "https://katadata.co.id/berita/nasional/6b2c8efa6dc2b/kronologi-pelita-air-rute-surabaya-jakarta-putar-balik-usai-muncul-asap-di-kabin",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Pelita Air Balik ke Bandara Juanda Imbas Ledakan Baterai Lithium",
-     "u": "https://tirto.id/pelita-air-balik-ke-bandara-juanda-imbas-ledakan-baterai-lithium-ie7r",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Pelita Air Penuhi Hak Penumpang usai Insiden Kabin Berasap",
-     "u": "https://tirto.id/pelita-air-penuhi-hak-penumpang-usai-insiden-kabin-berasap-ie7V",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Asap di Kabin, Pelita Air Sebut Penanganan Sesuai Prosedur Keselamatan",
-     "u": "https://ekonomi.republika.co.id/berita/tqjk8g522/asap-di-kabin-pelita-air-sebut-penanganan-sesuai-prosedur-keselamatan",
-     "pop": false
-    },
-    {
-     "o": "kontan",
-     "t": "Insiden Asap di Kabin Pelita Air, Kemenhub Pastikan Opsi Refund 100% bagi Penumpang",
-     "u": "https://industri.kontan.co.id/news/insiden-asap-di-kabin-pelita-air-kemenhub-pastikan-opsi-refund-100-bagi-penumpang",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.625,
-    "volume": 0.304,
-    "populer": 0.0,
-    "total": 0.451
-   },
-   "w": 5.1
-  },
-  {
-   "id": "cuacaekstrem",
-   "label": "Peringatan cuaca ekstrem selama libur Nataru: BMKG beri peringatan, Basarnas siagakan 5 ribu personel, banjir rob di Jakarta Utara",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "BMKG",
-    "Basarnas",
-    "Nataru"
-   ],
-   "summary": "BMKG memperingatkan cuaca ekstrem selama libur Natal dan Tahun Baru, dan Basarnas menyiagakan sekitar 5.000 personel. Di Jakarta, banjir rob melanda dua wilayah Jakarta Utara dan ribuan kapal nelayan bersandar di Muara Angke karena cuaca buruk.",
-   "nOutlets": 4,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "CNBC Indonesia",
-    "Kumparan",
-    "Liputan6"
-   ],
-   "articles": [
-    {
-     "o": "cnbc",
-     "t": "BMKG Warning Cuaca Ekstrem Intai Libur Natal dan Tahun Baru",
-     "u": "https://www.cnbcindonesia.com/news/20261224191635-4-797080/bmkg-warning-cuaca-ekstrem-intai-libur-natal-dan-tahun-baru",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Basarnas siagakan 5 ribu personel antisipasi cuaca ekstrem Nataru",
-     "u": "https://www.antaranews.com/berita/5936570/basarnas-siagakan-5-ribu-personel-antisipasi-cuaca-ekstrem-nataru",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Foto: Ribuan Kapal Nelayan Bersandar di Muara Angke Akibat Cuaca Buruk",
-     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-ribuan-kapal-nelayan-bersandar-di-muara-angke-akibat-cuaca-buruk-28pIClI1wSh",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Dua Wilayah di Jakarta Utara Dilanda Banjir Rob Hari Ini",
-     "u": "https://www.liputan6.com/news/read/8359804/dua-wilayah-di-jakarta-utara-dilanda-banjir-rob-hari-ini",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.5,
-    "volume": 0.174,
-    "populer": 0.0,
-    "total": 0.343
-   },
-   "w": 4.1
-  },
-  {
-   "id": "papua",
-   "label": "Pascakerusuhan Papua: Wapres ingatkan bahaya hoaks, Natal di Enarotali singgung konflik, Pelindo dukung pemulihan",
-   "scope": "id",
-   "cat": "politik",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Papua",
-    "Wakil Presiden"
-   ],
-   "summary": "Setelah kerusuhan di Papua, Wakil Presiden mengingatkan bahaya hoaks di media sosial, dan khotbah Natal di Gereja Enarotali menyinggung konflik yang masih berlangsung. Tempo menelaah apakah proyek pembangunan rumah bisa meredam konflik, sementara Pelindo menyatakan mendukung pemulihan sosial dan logistik Papua.",
-   "nOutlets": 4,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "Kompas",
-    "Republika",
-    "Tempo"
-   ],
-   "articles": [
-    {
-     "o": "kompas",
-     "t": "Pasca-Kerusuhan Papua, Wapres Amran Ingatkan Bahaya Hoaks di Media Sosial",
-     "u": "https://money.kompas.com/read/2026/12/24/153738626/pasca-kerusuhan-papua-wapres-amran-ingatkan-bahaya-hoaks-di-media-sosial",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Bisakah Proyek Pembangunan Rumah Meredam Konflik di Papua",
-     "u": "https://www.tempo.co/politik/bisakah-proyek-pembangunan-rumah-meredam-konflik-di-papua-2311771",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Sukacita Natal di Gereja Enarotali, Pendeta Ortisan Singgung Konflik Papua",
-     "u": "https://news.republika.co.id/berita/tqk1i9484/sukacita-natal-di-gereja-enarotali-pendeta-ortisan-singgung-konflik-papua",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Pelindo dukung pemulihan sosial dan konektivitas logistik Papua",
-     "u": "https://www.antaranews.com/berita/5936696/pelindo-dukung-pemulihan-sosial-dan-konektivitas-logistik-papua",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.5,
-    "volume": 0.174,
-    "populer": 0.0,
-    "total": 0.343
-   },
-   "w": 4.1
-  },
-  {
-   "id": "supermoon",
-   "label": "Supermoon terbesar 2026 menghiasi langit malam Natal",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Supermoon",
-    "BMKG"
-   ],
-   "summary": "Supermoon terakhir sekaligus terbesar sepanjang 2026 muncul pada malam Natal, 24 Desember, dan media memuat jadwal serta cara mengamatinya dari berbagai kota.",
-   "nOutlets": 4,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "CNBC Indonesia",
-    "CNN Indonesia",
-    "Detik",
-    "Kompas"
-   ],
-   "articles": [
-    {
-     "o": "detik",
-     "t": "Supermoon Terbesar 2026 Bertepatan dengan Ayyamul Bidh Rajab",
-     "u": "https://www.detik.com/hikmah/khazanah/d-8811921/supermoon-terbesar-2026-bertepatan-dengan-ayyamul-bidh-rajab",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Supermoon Terbesar Sepanjang 2026 Muncul Malam Ini, Bisa Diamati dari Jakarta, Catat Waktunya",
-     "u": "https://megapolitan.kompas.com/read/2026/12/24/15214911/supermoon-terbesar-sepanjang-2026-muncul-malam-ini-bisa-diamati-dari",
-     "pop": false
-    },
-    {
-     "o": "cnbc",
-     "t": "Fenomena Supermoon Malam Ini 24 Desember, Cek Jadwal-Cara Mengamati",
-     "u": "https://www.cnbcindonesia.com/tech/20261224102548-37-796994/fenomena-supermoon-malam-ini-24-desember-cek-jadwal-cara-mengamati",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Supermoon Terakhir dan Terbesar Sepanjang 2026 di Langit Malam Natal",
-     "u": "https://www.cnnindonesia.com/teknologi/20261224162739-199-1442701/supermoon-terakhir-dan-terbesar-sepanjang-2026-di-langit-malam-natal",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.5,
-    "volume": 0.174,
-    "populer": 0.0,
-    "total": 0.343
-   },
-   "w": 4.1
-  },
-  {
-   "id": "ascina",
-   "label": "AS dan China sepakat perpanjang gencatan perang dagang, Wall Street reli jelang Natal",
-   "scope": "world",
-   "cat": "ekonomi",
-   "group": "ekonomi",
-   "focus": [
-    "ekonomi"
-   ],
-   "entities": [
-    "Amerika Serikat",
-    "China",
-    "Wall Street"
-   ],
-   "summary": "Amerika Serikat dan China sepakat memperpanjang gencatan perang dagang, mendorong Wall Street menguat menjelang Natal dengan saham megacap memimpin. Sengketa cip AI tetap disebut sebagai ancaman bagi kesepakatan itu.",
-   "nOutlets": 3,
-   "nArticles": 5,
-   "nPopular": 0,
-   "outletList": [
-    "Bloomberg",
-    "Kontan",
-    "Tempo"
-   ],
-   "articles": [
-    {
-     "o": "kontan",
-     "t": "Wall Street Dibuka Menguat, AS-China Sepakat Perpanjang Gencatan Dagang",
-     "u": "https://investasi.kontan.co.id/news/wall-street-dibuka-menguat-as-china-sepakat-perpanjang-gencatan-dagang",
-     "pop": false
-    },
-    {
-     "o": "kontan",
-     "t": "Wall Street Reli Jelang Natal, Saham Megacap Bersinar Usai Kesepakatan AS-China",
-     "u": "https://investasi.kontan.co.id/news/wall-street-reli-jelang-natal-saham-megacap-bersinar-usai-kesepakatan-as-china",
-     "pop": false
-    },
-    {
-     "o": "kontan",
-     "t": "Wall Street Menguat pada Malam Natal, Ditopang Optimisme Perdagangan & Saham Megacap",
-     "u": "https://investasi.kontan.co.id/news/wall-street-menguat-pada-malam-natal-ditopang-optimisme-perdagangan-saham-megacap",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "AS-Cina Perpanjang Gencatan Perang Dagang, Sengketa Cip AI Mengancam",
-     "u": "https://www.tempo.co/internasional/dw/as-cina-perpanjang-gencatan-perang-dagang-sengketa-cip-ai-mengancam-12793",
-     "pop": false
-    },
-    {
-     "o": "bloomberg",
-     "t": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.375,
-    "volume": 0.217,
-    "populer": 0.0,
-    "total": 0.279
-   },
-   "w": 3.5
-  },
-  {
-   "id": "banjirsidoarjo",
-   "label": "Banjir rendam enam desa di Sidoarjo, ribuan rumah terdampak dan rel kereta tergenang",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Sidoarjo",
-    "Banjir"
-   ],
-   "summary": "Banjir merendam enam desa di kawasan Trosobo, Sidoarjo, berdampak pada lebih dari 13 ribu jiwa dan sekitar 4.500 rumah, serta menggenangi rel kereta api.",
-   "nOutlets": 3,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "Bisnis Indonesia",
-    "CNN Indonesia",
     "Kumparan"
    ],
    "articles": [
     {
-     "o": "bisnis",
-     "t": "Banjir Rendam Enam Desa di Trosobo Sidoarjo, 13.148 Jiwa dan 4.496 Rumah Terdampak",
-     "u": "https://foto.bisnis.com/view/20261224/2032007/banjir-rendam-enam-desa-di-trosobo-sidoarjo-13148-jiwa-dan-4496-rumah-terdampak",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Foto: Banjir Rendam 4.496 Rumah di Trosobo Sidoarjo, Rel Kereta Api Tergenang",
-     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-banjir-rendam-4-496-rumah-di-trosobo-sidoarjo-rel-kereta-api-tergenang-28pLAqFn9Zf",
-     "pop": false
-    },
-    {
-     "o": "kumparan",
-     "t": "Banjir Terjang Sidoarjo, Ribuan Warga Terdampak",
-     "u": "https://kumparan.com/muhammad-lutfan-darmawan/banjir-terjang-sidoarjo-ribuan-warga-terdampak-28pP2JxwIXK",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Banjir Kepung Sidoarjo, 1.924 KK Terdampak di Empat Kecamatan",
-     "u": "https://www.cnnindonesia.com/nasional/20261224182638-20-1442744/banjir-kepung-sidoarjo-1924-kk-terdampak-di-empat-kecamatan",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.375,
-    "volume": 0.174,
-    "populer": 0.0,
-    "total": 0.268
-   },
-   "w": 3.4
-  },
-  {
-   "id": "natalprabowo",
-   "label": "Prabowo ucapkan selamat Natal 2026, ajak perkuat persatuan dan solidaritas",
-   "scope": "id",
-   "cat": "politik",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Prabowo Subianto",
-    "Natal"
-   ],
-   "summary": "Presiden Prabowo menyampaikan ucapan selamat Natal 2026 dan mengajak masyarakat menjadikan Natal momentum memperkokoh persatuan serta solidaritas bangsa.",
-   "nOutlets": 3,
-   "nArticles": 4,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "CNBC Indonesia",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Prabowo ucapkan selamat Natal 2026, ajak perkokoh persatuan bangsa",
-     "u": "https://www.antaranews.com/berita/5936453/prabowo-ucapkan-selamat-natal-2026-ajak-perkokoh-persatuan-bangsa",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "Presiden ajak rakyat jadikan Natal 2026 momentum perkuat persatuan",
-     "u": "https://antaranews.com/video/5936663/presiden-ajak-rakyat-jadikan-natal-2026-momentum-perkuat-persatuan",
-     "pop": false
-    },
-    {
-     "o": "tirto",
-     "t": "Pesan Natal 2026 Prabowo: Perkuat Solidaritas & Persatuan",
-     "u": "https://tirto.id/pesan-natal-2026-prabowo-perkuat-solidaritas-persatuan-ie8m",
-     "pop": false
-    },
-    {
      "o": "cnbc",
-     "t": "Prabowo Ucapkan Selamat Natal 2026, Beri Pesan Ini",
-     "u": "https://www.cnbcindonesia.com/news/20261224211610-4-797118/prabowo-ucapkan-selamat-natal-2026-beri-pesan-ini",
+     "t": "Amran: Kekayaan Papua Harus Jadi Sumber Kesejahteraan Warganya",
+     "u": "https://www.cnbcindonesia.com/news/20261225095859-4-797156/amran-kekayaan-papua-harus-jadi-sumber-kesejahteraan-warganya",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Di Hari Natal, Wapres Amran Gelar Rapat dengan Bupati Yalimo, Bahas Program Prioritas 2 Tahap",
+     "u": "https://kumparan.com/tri-vosa/di-hari-natal-wapres-amran-gelar-rapat-dengan-bupati-yalimo-bahas-program-prioritas-2-tahap-28pitoqshto",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.375,
-    "volume": 0.174,
+    "sebaran": 0.2,
+    "volume": 0.1,
     "populer": 0.0,
-    "total": 0.268
+    "total": 0.145
    },
-   "w": 3.4
+   "w": 2.3
   },
   {
-   "id": "ganjilgenap",
-   "label": "Ganjil-genap Jakarta ditiadakan selama libur Natal 24–25 Desember",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Jakarta",
-    "Nataru"
-   ],
-   "summary": "Pemberlakuan ganjil-genap di Jakarta ditiadakan pada 24 dan 25 Desember selama libur Natal.",
-   "nOutlets": 3,
-   "nArticles": 3,
-   "nPopular": 0,
-   "outletList": [
-    "CNN Indonesia",
-    "Detik",
-    "Kompas"
-   ],
-   "articles": [
-    {
-     "o": "detik",
-     "t": "Libur Natal, Ganjil Genap Jakarta Ditiadakan Hari Ini dan Besok",
-     "u": "https://news.detik.com/berita/d-8811641/libur-natal-ganjil-genap-jakarta-ditiadakan-hari-ini-dan-besok",
-     "pop": false
-    },
-    {
-     "o": "kompas",
-     "t": "Ganjil Genap Jakarta Ditiadakan Hari Ini sampai Besok Selama Libur Natal 2026",
-     "u": "https://megapolitan.kompas.com/read/2026/12/24/09503851/ganjil-genap-jakarta-ditiadakan-hari-ini-sampai-besok-selama-libur-natal",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Daftar Tanggal Ganjil-Genap di Jakarta Tak Berlaku",
-     "u": "https://www.cnnindonesia.com/nasional/20261224125557-20-1442623/daftar-tanggal-ganjil-genap-di-jakarta-tak-berlaku",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.375,
-    "volume": 0.13,
-    "populer": 0.0,
-    "total": 0.258
-   },
-   "w": 3.3
-  },
-  {
-   "id": "malaysia",
-   "label": "Krisis pemerintahan Anwar: UMNO putuskan jadi oposisi, Raja Malaysia tahan menteri UMNO mundur",
+   "id": "korsel",
+   "label": "Pemakzulan Ketua Mahkamah Agung Korea Selatan picu demo besar mahasiswa",
    "scope": "world",
    "cat": "geopolitik",
    "group": "politik",
@@ -1013,99 +1106,216 @@
     "politik"
    ],
    "entities": [
-    "Malaysia",
-    "Anwar Ibrahim",
-    "UMNO"
+    "Korea Selatan"
    ],
-   "summary": "UMNO resmi memutuskan keluar dan menjadi oposisi pemerintahan Anwar Ibrahim, tetapi Raja Malaysia turun tangan dan menahan para menteri UMNO agar tidak mundur dari kabinet.",
-   "nOutlets": 3,
-   "nArticles": 3,
+   "summary": "Pemakzulan Ketua Mahkamah Agung Korea Selatan memicu demonstrasi besar mahasiswa, yang juga diwarnai kecemasan soal dampak AI terhadap lapangan kerja.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "Bloomberg",
-    "Tempo",
+    "Nikkei Asia",
     "Tirto"
    ],
    "articles": [
     {
      "o": "tirto",
-     "t": "UMNO Resmi Memutuskan Jadi Oposisi Pemerintahan Anwar Ibrahim",
-     "u": "https://tirto.id/umno-resmi-memutuskan-jadi-oposisi-pemerintahan-anwar-ibrahim-ie8k",
+     "t": "Kronologi Pemakzulan Ketua MA Korea hingga Picu Demo Mahasiswa",
+     "u": "https://tirto.id/kronologi-pemakzulan-ketua-mahkamah-agung-korea-selatan-hingga-picu-demo-besar-mahasiswa-ie8T",
      "pop": false
     },
     {
-     "o": "tempo",
-     "t": "Raja Malaysia Intervensi di Tengah Krisis Pemerintahan Anwar",
-     "u": "https://www.tempo.co/internasional/dw/raja-malaysia-intervensi-di-tengah-krisis-pemerintahan-anwar-12796",
-     "pop": false
-    },
-    {
-     "o": "bloomberg",
-     "t": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-24/malaysia-king-blocks-umno-ministers-from-quitting-anwar-s-cabinet",
+     "o": "nikkei",
+     "t": "AI anxiety adds edge to South Korea's student protest against judge impeachment",
+     "u": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korea-s-student-protest-against-judge-impeachment",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.375,
-    "volume": 0.13,
+    "sebaran": 0.2,
+    "volume": 0.1,
     "populer": 0.0,
-    "total": 0.258
+    "total": 0.145
    },
-   "w": 3.3
+   "w": 2.3
   },
   {
-   "id": "steven",
-   "label": "Penyelidikan kematian bos showroom Steven: polisi ungkap isi chat dengan Enji dan percakapan ChatGPT",
-   "scope": "id",
-   "cat": "hukum",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Polda Metro Jaya",
-    "Steven",
-    "Enji"
+   "id": "palestina",
+   "label": "Israel–Palestina: puluhan warga Gaza tewas, Israel kaji 1.047 unit permukiman di Tepi Barat",
+   "scope": "world",
+   "cat": "geopolitik",
+   "group": "politik",
+   "focus": [
+    "politik"
    ],
-   "summary": "Penyelidikan kematian pengusaha showroom Steven di rumah Enji berlanjut dengan diungkapnya percakapan keduanya soal pembelian pistol Glock 26 dan percakapan korban dengan ChatGPT. Media juga melaporkan Enji sempat menonton siaran konferensi pers polisi.",
-   "nOutlets": 3,
-   "nArticles": 3,
+   "entities": [
+    "Israel",
+    "Gaza",
+    "Tepi Barat"
+   ],
+   "summary": "Puluhan warga Gaza dilaporkan tewas sejak Eisenkot memimpin Israel, termasuk menjelang Natal, sementara Israel mengkaji pembangunan 1.047 unit permukiman ilegal di Tepi Barat.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
-    "CNN Indonesia",
-    "Kumparan",
+    "Antara",
+    "CNBC Indonesia"
+   ],
+   "articles": [
+    {
+     "o": "cnbc",
+     "t": "60 Warga Gaza Tewas Usai Eisenkot Pimpin Israel, 38 Wafat Jelang Natal",
+     "u": "https://www.cnbcindonesia.com/news/20261225080712-4-797140/60-warga-gaza-tewas-usai-eisenkot-pimpin-israel-38-wafat-jelang-natal",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Israel kaji pembangunan 1.047 unit permukiman ilegal di Tepi Barat",
+     "u": "https://www.antaranews.com/berita/5937506/israel-kaji-pembangunan-1047-unit-permukiman-ilegal-di-tepi-barat",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.2,
+    "volume": 0.1,
+    "populer": 0.0,
+    "total": 0.145
+   },
+   "w": 2.3
+  },
+  {
+   "id": "s400",
+   "label": "Turki disebut segera kirim sistem rudal S-400 buatan Rusia ke Indonesia",
+   "scope": "id",
+   "cat": "geopolitik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Turki",
+    "Rusia",
+    "S-400",
+    "Kementerian Pertahanan"
+   ],
+   "summary": "Turki dikabarkan akan mengirim sistem pertahanan udara S-400 buatan Rusia miliknya ke Indonesia; media Jerman menilai langkah itu cara Turki menghindari sanksi AS.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "CNBC Indonesia",
     "Tempo"
    ],
    "articles": [
     {
-     "o": "kumparan",
-     "t": "Chat Steven dan Enji soal Pembelian Glock 26 hingga Janji DP Rp 20 Juta",
-     "u": "https://kumparan.com/kumparannews/chat-steven-dan-enji-soal-pembelian-glock-26-hingga-janji-dp-rp-20-juta-28p69eP82JN",
+     "o": "cnbc",
+     "t": "Turki Kirim Sistem Rudal S-400 Rusia ke RI Beberapa Jam Lagi",
+     "u": "https://cnbcindonesia.com/news/20261225042313-4-797121/turki-kirim-sistem-rudal-s-400-rusia-ke-ri-beberapa-jam-lagi",
      "pop": false
     },
     {
      "o": "tempo",
-     "t": "Percakapan ChatGPT dalam Penyelidikan Kematian Steven",
-     "u": "https://www.tempo.co/hukum/percakapan-chatgpt-dalam-penyelidikan-kematian-steven-2311878",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Enji Baskoro Sempat Tonton Siaran Preskon Kasus Tewas Bos Showroom",
-     "u": "https://www.cnnindonesia.com/nasional/20261224165301-12-1442708/enji-baskoro-sempat-tonton-siaran-preskon-kasus-tewas-bos-showroom",
+     "t": "Solusi Sanksi AS, Rudal Rusia S-400 milik Turki Menuju Indonesia?",
+     "u": "https://www.tempo.co/internasional/dw/solusi-sanksi-as-rudal-rusia-s-400-milik-turki-menuju-indonesia-12804",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.375,
-    "volume": 0.13,
+    "sebaran": 0.2,
+    "volume": 0.1,
     "populer": 0.0,
-    "total": 0.258
+    "total": 0.145
    },
-   "w": 3.3
+   "w": 2.3
+  },
+  {
+   "id": "sawit",
+   "label": "Harga CPO tertinggi dalam dua bulan, ekspor sawit 2026 diperkirakan Rp728 triliun",
+   "scope": "id",
+   "cat": "ekonomi",
+   "group": "ekonomi",
+   "focus": [
+    "ekonomi"
+   ],
+   "entities": [
+    "CPO",
+    "Sawit"
+   ],
+   "summary": "Harga minyak sawit mentah (CPO) mencapai level tertinggi dalam dua bulan, sementara nilai ekspor sawit 2026 diperkirakan mencapai Rp728 triliun atau naik 23,3%.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "CNBC Indonesia"
+   ],
+   "articles": [
+    {
+     "o": "cnbc",
+     "t": "Harga CPO Tertinggi 2 Bulan, Pengusaha Sawit Kipas-Kipas Duit di Natal",
+     "u": "https://www.cnbcindonesia.com/research/20261225095927-128-797157/harga-cpo-tertinggi-2-bulan-pengusaha-sawit-kipas-kipas-duit-di-natal",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Ekspor Sawit Bisa Capai Rp728 Triliun pada 2026, Naik 23,3%",
+     "u": "https://market.bisnis.com/read/20261225/94/2032034/ekspor-sawit-bisa-capai-rp728-triliun-pada-2026-naik-233",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.2,
+    "volume": 0.1,
+    "populer": 0.0,
+    "total": 0.145
+   },
+   "w": 2.3
+  },
+  {
+   "id": "sekolahrakyat",
+   "label": "Siswa Sekolah Rakyat tenggelam di sungai, Mensos gelar doa bersama dan perketat pengawasan",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Mensos",
+    "Sekolah Rakyat"
+   ],
+   "summary": "Menteri Sosial menggelar doa bersama untuk siswa Sekolah Rakyat yang meninggal tenggelam di sungai dan memperkuat pengawasan Sekolah Rakyat di Banyuwangi.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Bisnis Indonesia"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Mensos gelar doa bersama untuk siswa SR meninggal tenggelam di sungai",
+     "u": "https://antaranews.com/berita/5937653/mensos-gelar-doa-bersama-untuk-siswa-sr-meninggal-tenggelam-di-sungai",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Mensos Perkuat Pengawasan Sekolah Rakyat Banyuwangi",
+     "u": "https://foto.bisnis.com/view/20261225/2032142/mensos-perkuat-pengawasan-sekolah-rakyat-banyuwangi",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.2,
+    "volume": 0.1,
+    "populer": 0.0,
+    "total": 0.145
+   },
+   "w": 2.3
   },
   {
    "id": "ukraina",
-   "label": "Gencatan senjata Natal Rusia–Ukraina mulai berlaku, kedua pihak saling tuduh melanggar",
+   "label": "Gencatan senjata Natal Rusia–Ukraina dipatuhi meski saling tuduh, Rusia gempur Ukraina sebelumnya",
    "scope": "world",
    "cat": "geopolitik",
    "group": "politik",
@@ -1116,492 +1326,141 @@
     "Rusia",
     "Ukraina"
    ],
-   "summary": "Gencatan senjata Natal antara Rusia dan Ukraina mulai berlaku setelah sehari serangan mematikan, tetapi kedua pihak segera saling menuduh melanggarnya.",
-   "nOutlets": 3,
-   "nArticles": 3,
+   "summary": "Rusia dan Ukraina disebut mematuhi gencatan senjata Natal meskipun saling tuduh, setelah Rusia melancarkan serangan besar sebelum gencatan berlaku dan mengklaim sedang menang.",
+   "nOutlets": 2,
+   "nArticles": 2,
    "nPopular": 0,
    "outletList": [
     "Al Jazeera",
-    "Kontan",
     "Tempo"
    ],
    "articles": [
     {
-     "o": "kontan",
-     "t": "Gencatan Senjata Natal Ukraina-Rusia Dimulai, Kedua Pihak Saling Tuduh Melanggar",
-     "u": "https://internasional.kontan.co.id/news/gencatan-senjata-natal-ukraina-rusia-dimulai-kedua-pihak-saling-tuduh-melanggar",
-     "pop": false
-    },
-    {
      "o": "tempo",
-     "t": "Gencatan Senjata Natal Rusia-Ukraina Mulai Berlaku",
-     "u": "https://www.tempo.co/internasional/dw/gencatan-senjata-natal-rusia-ukraina-mulai-berlaku-12797",
+     "t": "Rusia-Ukraina Patuhi Gencatan Senjata Natal, Meski Saling Tuduh",
+     "u": "https://www.tempo.co/internasional/dw/rusia-ukraina-patuhi-gencatan-senjata-natal-meski-saling-tuduh-12803",
      "pop": false
     },
     {
      "o": "aljazeera",
-     "t": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
-     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "t": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+     "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
      "pop": false
     }
    ],
    "score": {
-    "sebaran": 0.375,
-    "volume": 0.13,
+    "sebaran": 0.2,
+    "volume": 0.1,
     "populer": 0.0,
-    "total": 0.258
+    "total": 0.145
    },
-   "w": 3.3
-  },
-  {
-   "id": "suntikmati",
-   "label": "Tiga warga Batam ajukan permohonan suntik mati: polisi selidiki, Yusril sebut bentuk protes",
-   "scope": "id",
-   "cat": "hukum",
-   "group": "umum",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Batam",
-    "Yusril Ihza Mahendra",
-    "Kemensos"
-   ],
-   "summary": "Kabar tiga warga Batam yang mengajukan permohonan suntik mati diselidiki polisi. Mensos menyebut ketiganya pernah menerima bantuan PKH, sedangkan Yusril menilai permohonan itu sebagai bentuk protes.",
-   "nOutlets": 2,
-   "nArticles": 3,
-   "nPopular": 0,
-   "outletList": [
-    "Republika",
-    "Tempo"
-   ],
-   "articles": [
-    {
-     "o": "republika",
-     "t": "Mensos Ungkap Tiga Warga Batam yang Ajukan Permohonan Suntik Mati Pernah Terima Bantuan PKH",
-     "u": "https://news.republika.co.id/berita/tqk1nn409/mensos-ungkap-tiga-warga-batam-yang-ajukan-permohonan-suntik-mati-pernah-terima-bantuan-pkh",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Polisi Selidiki Kabar Warga Ajukan Permohonan Suntik Mati",
-     "u": "https://www.tempo.co/hukum/polisi-selidiki-kabar-warga-ajukan-permohonan-suntik-mati-2311847",
-     "pop": false
-    },
-    {
-     "o": "tempo",
-     "t": "Yusril: Permohonan Suntik Mati Warga Batam Bentuk Protes",
-     "u": "https://www.tempo.co/politik/yusril-permohonan-suntik-mati-warga-batam-bentuk-protes-2311895",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.13,
-    "populer": 0.0,
-    "total": 0.183
-   },
-   "w": 2.6
-  },
-  {
-   "id": "asnjabar",
-   "label": "Dedi Mulyadi akan potong tunjangan ASN Jabar yang berlibur ke luar negeri saat Nataru",
-   "scope": "id",
-   "cat": "politik",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Dedi Mulyadi",
-    "Jawa Barat",
-    "ASN"
-   ],
-   "summary": "Gubernur Jawa Barat Dedi Mulyadi menyatakan akan memotong tunjangan aparatur sipil negara yang berlibur ke luar negeri selama libur Natal dan Tahun Baru.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "Tirto"
-   ],
-   "articles": [
-    {
-     "o": "tirto",
-     "t": "Dedi Mulyadi akan Potong Tunjangan ASN yang Libur ke Luar Negeri",
-     "u": "https://tirto.id/dedi-mulyadi-akan-potong-tunjangan-asn-yang-libur-ke-luar-negeri-ie7X",
-     "pop": false
-    },
-    {
-     "o": "antara",
-     "t": "KDM ancam potong tunjangan ASN yang libur ke luar negeri saat Nataru",
-     "u": "https://www.antaranews.com/berita/5935979/kdm-ancam-potong-tunjangan-asn-yang-libur-ke-luar-negeri-saat-nataru",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
-  },
-  {
-   "id": "bbmnataru",
-   "label": "Pemerintah tambah stok BBM jelang Nataru, kebutuhan Pertalite naik 6%",
-   "scope": "id",
-   "cat": "energi",
-   "group": "energi",
-   "focus": [
-    "energi"
-   ],
-   "entities": [
-    "Pertamina",
-    "BBM",
-    "Nataru"
-   ],
-   "summary": "Pemerintah menambah stok BBM menjelang Natal dan Tahun Baru setelah kebutuhan Pertalite diperkirakan naik sekitar 6%; penambahan stok disebut sudah dilakukan sejak November.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Katadata",
-    "Liputan6"
-   ],
-   "articles": [
-    {
-     "o": "liputan6",
-     "t": "Jelang Natal dan Tahun Baru, Stok BBM Ditambah Sejak November 2026",
-     "u": "https://www.liputan6.com/bisnis/read/8359785/jelang-natal-dan-tahun-baru-stok-bbm-ditambah-sejak-november-2026",
-     "pop": false
-    },
-    {
-     "o": "katadata",
-     "t": "Kebutuhan Pertalite Naik 6 Persen, Pemerintah Tambah Stok BBM Jelang Nataru",
-     "u": "https://katadata.co.id/berita/energi/6b2cccd8e7c7f/kebutuhan-pertalite-naik-6-persen-pemerintah-tambah-stok-bbm-jelang-nataru",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
-  },
-  {
-   "id": "iran",
-   "label": "Perang Iran: kapal kena ranjau di Hormuz, serangan tanker berlanjut; minyak bertahan di sekitar US$90",
-   "scope": "world",
-   "cat": "geopolitik",
-   "group": "energi",
-   "focus": [
-    "energi",
-    "politik"
-   ],
-   "entities": [
-    "Iran",
-    "Selat Hormuz",
-    "Amerika Serikat"
-   ],
-   "summary": "Sebuah kapal menabrak ranjau di Selat Hormuz dan Iran mengklaim menembak jatuh drone AS, sementara serangan terhadap kapal tanker berlanjut. Harga minyak bertahan di sekitar US$90 per barel di tengah gangguan itu.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Al Jazeera",
-    "Kontan"
-   ],
-   "articles": [
-    {
-     "o": "aljazeera",
-     "t": "Iran war live: Vessel hits mine in Hormuz as Iran claims downed US drones",
-     "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
-     "pop": false
-    },
-    {
-     "o": "kontan",
-     "t": "Harga Minyak Bertahan di US$ 90, Serangan Kapal Tanker di Selat Hormuz Berlanjut",
-     "u": "https://internasional.kontan.co.id/news/harga-minyak-bertahan-di-us-90-serangan-kapal-tanker-di-selat-hormuz-berlanjut",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
-  },
-  {
-   "id": "lebanon",
-   "label": "Lebanon: Hizbullah hentikan sementara protes saat Natal, PM kecam perusuh",
-   "scope": "world",
-   "cat": "geopolitik",
-   "group": "politik",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Lebanon",
-    "Hizbullah"
-   ],
-   "summary": "Demonstrasi pendukung Hizbullah di Beirut sempat meningkat hingga memunculkan kekhawatiran perang saudara, sebelum Hizbullah menghentikan sementara protes untuk Natal dan Perdana Menteri Lebanon mengecam para perusuh.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Al Jazeera",
-    "Republika"
-   ],
-   "articles": [
-    {
-     "o": "aljazeera",
-     "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-     "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "Demonstasi Pendukung Hizbullah di Beirut Meningkat, Lebanon di Ambang Perang Saudara?",
-     "u": "https://news.republika.co.id/berita/tqjwg8320/demonstasi-pendukung-hizbullah-di-beirut-meningkat-lebanon-di-ambang-perang-saudara",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
-  },
-  {
-   "id": "pakistan",
-   "label": "Bom di upacara pemakaman di barat laut Pakistan tewaskan sedikitnya 27 orang",
-   "scope": "world",
-   "cat": "geopolitik",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Pakistan"
-   ],
-   "summary": "Ledakan bom bunuh diri di lokasi salat jenazah di Pakistan barat laut menewaskan sedikitnya 27 orang.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Al Jazeera",
-    "Liputan6"
-   ],
-   "articles": [
-    {
-     "o": "aljazeera",
-     "t": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-     "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
-     "pop": false
-    },
-    {
-     "o": "liputan6",
-     "t": "Ledakan Bom di Lokasi Salat Jenazah di Pakistan Tewaskan Sedikitnya 27 Orang",
-     "u": "https://www.liputan6.com/global/read/8359875/ledakan-bom-di-lokasi-salat-jenazah-di-pakistan-tewaskan-sedikitnya-27-orang",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
-  },
-  {
-   "id": "superleague",
-   "label": "Super League: Borneo FC libas Arema FC 4-0 dan naik ke peringkat 8",
-   "scope": "id",
-   "cat": "olahraga",
-   "group": "umum",
-   "focus": [],
-   "entities": [
-    "Super League",
-    "Borneo FC",
-    "Arema FC"
-   ],
-   "summary": "Borneo FC menang telak 4-0 atas Arema FC dalam lanjutan Super League dan naik ke peringkat delapan klasemen.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "CNN Indonesia",
-    "Kompas"
-   ],
-   "articles": [
-    {
-     "o": "kompas",
-     "t": "Klasemen Super League 2026-2027: Libas Arema FC 4-0, Borneo FC ke Peringkat 8",
-     "u": "https://bola.kompas.com/read/2026/12/24/17451718/klasemen-super-league-2026-2027-libas-arema-fc-4-0-borneo-fc-ke-peringkat-8",
-     "pop": false
-    },
-    {
-     "o": "cnn",
-     "t": "Klasemen Super League setelah Borneo FC Bantai Arema FC 4-0",
-     "u": "https://www.cnnindonesia.com/olahraga/20261224202557-142-1442757/klasemen-super-league-setelah-borneo-fc-bantai-arema-fc-4-0",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
-  },
-  {
-   "id": "thrormas",
-   "label": "Pemprov Jabar larang ormas minta THR Natal, warga diminta lapor ke 110",
-   "scope": "id",
-   "cat": "sosial",
-   "group": "umum",
-   "focus": [
-    "politik"
-   ],
-   "entities": [
-    "Dedi Mulyadi",
-    "Jawa Barat"
-   ],
-   "summary": "Gubernur Jawa Barat Dedi Mulyadi melarang organisasi kemasyarakatan meminta THR Natal dan meminta warga melapor ke layanan 110 bila menemukan praktik tersebut.",
-   "nOutlets": 2,
-   "nArticles": 2,
-   "nPopular": 0,
-   "outletList": [
-    "Antara",
-    "Republika"
-   ],
-   "articles": [
-    {
-     "o": "antara",
-     "t": "Pemprov Jabar larang Ormas minta THR Natal, warga diminta lapor 110",
-     "u": "https://www.antaranews.com/berita/5936558/pemprov-jabar-larang-ormas-minta-thr-natal-warga-diminta-lapor-110",
-     "pop": false
-    },
-    {
-     "o": "republika",
-     "t": "KDM Larang Ormas di Jabar Minta THR Natal, Warga Diminta Lapor ke 110",
-     "u": "https://news.republika.co.id/berita/tqk1a6409/kdm-larang-ormas-di-jabar-minta-thr-natal-warga-diminta-lapor-ke-110",
-     "pop": false
-    }
-   ],
-   "score": {
-    "sebaran": 0.25,
-    "volume": 0.087,
-    "populer": 0.0,
-    "total": 0.172
-   },
-   "w": 2.5
+   "w": 2.3
   }
  ],
  "links": [
   [
-   "mudiknatal",
+   "misanatal",
+   "suharyo",
+   2,
+   "1 artikel membahas keduanya",
+   "co"
+  ],
+  [
+   "emas",
+   "siber",
+   2,
+   "1 artikel membahas keduanya",
+   "co"
+  ],
+  [
+   "lalulintas",
    "misanatal",
    1,
-   "Aktor/entitas sama: Kapolri",
+   "Aktor/entitas sama: Polri",
    "entity"
   ],
   [
-   "mudiknatal",
-   "cuacaekstrem",
+   "lalulintas",
+   "angkutan",
    1,
    "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "mudiknatal",
-   "ganjilgenap",
+   "lalulintas",
+   "cuaca",
    1,
    "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "mudiknatal",
-   "bbmnataru",
+   "lalulintas",
+   "siber",
    1,
    "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "hambalang",
-   "papua",
+   "pesannatal",
+   "suharyo",
    1,
-   "Aktor/entitas sama: Wakil Presiden",
+   "Aktor/entitas sama: Papua",
    "entity"
   ],
   [
-   "hambalang",
-   "natalprabowo",
+   "pesannatal",
+   "amranpapua",
    1,
-   "Aktor/entitas sama: Prabowo Subianto",
+   "Aktor/entitas sama: Papua",
    "entity"
   ],
   [
-   "cuacaekstrem",
-   "supermoon",
+   "suharyo",
+   "amranpapua",
    1,
-   "Aktor/entitas sama: BMKG",
+   "Aktor/entitas sama: Papua",
    "entity"
   ],
   [
-   "cuacaekstrem",
-   "ganjilgenap",
+   "angkutan",
+   "cuaca",
    1,
    "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "cuacaekstrem",
-   "bbmnataru",
+   "angkutan",
+   "siber",
    1,
    "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "ascina",
-   "iran",
-   1,
-   "Aktor/entitas sama: Amerika Serikat",
-   "entity"
-  ],
-  [
-   "ganjilgenap",
-   "bbmnataru",
+   "cuaca",
+   "siber",
    1,
    "Aktor/entitas sama: Nataru",
    "entity"
   ],
   [
-   "asnjabar",
-   "thrormas",
+   "s400",
+   "ukraina",
    1,
-   "Aktor/entitas sama: Dedi Mulyadi, Jawa Barat",
+   "Aktor/entitas sama: Rusia",
    "entity"
   ]
  ],
- "headline": "Puncak arus mudik Natal memimpin pemberitaan, disusul Misa Malam Natal dan pengamanan gereja, pergerakan harga emas, serta rapat Prabowo dengan Wapres dan menteri di Hambalang; insiden asap di kabin Pelita Air juga diberitakan luas",
+ "headline": "Lalu lintas libur Natal ke Puncak dan Anyer memimpin pemberitaan, disusul Misa Natal di Katedral Jakarta yang berdampingan dengan salat Jumat di Istiqlal, remisi Natal untuk 16.236 narapidana, serta pesan Natal para pejabat dan kritik Kardinal Suharyo soal indikator kemiskinan",
  "dek": "Topik trending dihitung dari judul berita 16 media yang dikumpulkan dengan cara yang sama untuk semua media, bukan dari topik yang dipilih lebih dulu. Hari ini halaman indeks tidak dapat dibuka, sehingga judul diambil dari pencarian khusus situs per tanggal. Ukuran simpul menunjukkan skor trending; garis menunjukkan topik yang dibahas bersama dalam satu artikel atau melibatkan aktor yang sama.",
  "cutoff": {
-  "start": "2026-12-24T00:00:00+07:00",
-  "end": "2026-12-25T05:30:00+07:00",
-  "researched": "25 Desember 2026, 05.23–06.05 WIB"
+  "start": "2026-12-25T00:00:00+07:00",
+  "end": "2026-12-26T05:30:00+07:00",
+  "researched": "26 Desember 2026, 05.23–06.20 WIB"
  },
  "method": "Skor trending = 60% sebaran (jumlah media berbeda yang memberitakan topik, dibagi nilai tertinggi hari ini) + 25% volume (jumlah artikel, dibagi nilai tertinggi) + 15% popularitas (jumlah daftar Terpopuler/Trending yang memuat topik). Hari ini tidak ada daftar Terpopuler yang berhasil dibaca, sehingga komponen popularitas bernilai 0 untuk semua topik dan skor maksimum 0,85. Bobot = 1 + 9 × skor (skala 1–10). Topik hanya ditampilkan bila diberitakan minimal 2 media. Judul dikumpulkan lewat pencarian khusus situs per tanggal tanpa kata kunci topik.",
  "stats": {
-  "headlinesRead": 400,
-  "articles": 113,
+  "headlinesRead": 319,
+  "articles": 101,
   "outletsUsed": 16,
   "outletsPlanned": 19,
   "outletsFailed": [
@@ -1609,17 +1468,19 @@
    "AP",
    "BBC"
   ],
-  "topics": 23,
-  "links": 12,
+  "topics": 20,
+  "links": 13,
   "dropped": [
-   "Gibran mundur dari jabatan Wapres dan diterima Prabowo — dalam judul yang terkumpul hanya CNBC Indonesia yang memberitakannya langsung; judul Kompas menyebut \"Wapres Amran\" dalam berita lain (masuk topik Papua), tetapi tidak jelas membahas pengunduran diri itu",
-   "Koalisi partai nonparlemen desak pembahasan RUU Pemilu — hanya Kompas",
-   "Rapat Menhan Sjafrie dengan Kabareskrim dan Jampidsus — hanya CNBC Indonesia",
-   "Eks staf pribadi Kapolri terseret kasus makar dan perubahan UU TNI setelah putusan MK — hanya Tempo",
-   "Tabrakan kapal di Pelabuhan Merak — hanya CNN Indonesia",
-   "Gempa M5,4 Mentawai dan M5,6 Pulau Karatung — hanya Liputan6",
-   "Pembicaraan kerja sama mesin Nissan–Toyota — hanya Nikkei Asia",
-   "Ledakan mobil di Damaskus dan benda terbang ditembak jatuh Finlandia — hanya Al Jazeera"
+   "Rapat Prabowo di Hambalang (lanjutan topik kemarin) — dalam jendela ini hanya Katadata yang pasti bertanggal 25 Des; versi Kontan dan Republika tidak bertanggal jelas",
+   "Pelamar CPNS 2026 tembus 3,57 juta — hanya CNBC Indonesia",
+   "Kapolresta Jambi diperiksa Mabes Polri soal barang bukti sabu — hanya Kompas",
+   "Syarat Operasi Militer Selain Perang TNI setelah putusan MK — hanya Tempo",
+   "Pengesahan FPI baru — hanya Tempo",
+   "KISP usul pilkada berjenjang — hanya Katadata",
+   "Paus Leo XIV serukan damai Natal — hanya Tempo",
+   "Desak-desakan acara amal Natal di Nigeria tewaskan 19 orang dan serangan udara di pelabuhan BBM Yaman — hanya Al Jazeera",
+   "RUU kontrol ekspor cip AI AS dan perpanjangan gencatan dagang China–AS — hanya Bloomberg",
+   "Kebocoran nomor identitas 9.000 warga Jepang — hanya Nikkei Asia"
   ]
  },
  "version": 2,
@@ -1627,97 +1488,97 @@
   "antara": {
    "name": "Antara",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan); ditambah pencarian \"nasional Kamis 24 Desember 2026\"; artikel kanal daerah dipakai hanya bila judulnya merujuk hari ini",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); ditambah pencarian \"nasional Jumat 25 Desember 2026\" (sebagian besar artikel kalender lama dan diabaikan); ID artikel sebelum 5936800 (24 Des) dan artikel kanal daerah yang tanggalnya tidak jelas diabaikan",
    "popular": false
   },
   "detik": {
    "name": "Detik",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan); ditambah pencarian \"nasional Kamis 24 Desember 2026\"; judul dengan ID artikel sebelum d-8811000 (23 Des atau lebih lama) diabaikan",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); ditambah pencarian \"nasional Jumat 25 Desember 2026\" (sebagian besar artikel kalender lama dan diabaikan); judul dengan ID artikel sebelum d-8812900 (24 Des atau lebih lama) dan artikel kalender diabaikan",
    "popular": false
   },
   "kompas": {
    "name": "Kompas",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan); ditambah pencarian \"nasional Kamis 24 Desember 2026\"; URL bertanggal sebelum 2026/12/24 diabaikan",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); ditambah pencarian \"nasional Jumat 25 Desember 2026\" (sebagian besar artikel kalender lama dan diabaikan); URL bertanggal sebelum 2026/12/25 diabaikan",
    "popular": false
   },
   "cnbc": {
    "name": "CNBC Indonesia",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan); URL bertanggal sebelum 20261224 diabaikan",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); URL bertanggal sebelum 20261225 diabaikan",
    "popular": false
   },
   "kontan": {
    "name": "Kontan",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); pencarian data pasar terpisah hanya dipakai untuk metrik",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); URL tanpa tanggal, dipakai hanya bila judul jelas merujuk 25 Des; pencarian data pasar terpisah hanya dipakai untuk metrik",
    "popular": false
   },
   "bisnis": {
    "name": "Bisnis Indonesia",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); artikel bertanggal sebelum 20261224 diabaikan",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); artikel bertanggal sebelum 20261225 diabaikan",
    "popular": false
   },
   "tempo": {
    "name": "Tempo",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); artikel ber-ID lama diabaikan",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); artikel ber-ID sebelum 2311900 dan halaman tag/arsip diabaikan",
    "popular": false
   },
   "liputan6": {
    "name": "Liputan6",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan)",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); ID artikel sebelum 8359900 (24 Des) diabaikan",
    "popular": false
   },
   "cnn": {
    "name": "CNN Indonesia",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan); URL bertanggal sebelum 20261224 diabaikan",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); URL bertanggal sebelum 20261225 diabaikan",
    "popular": false
   },
   "kumparan": {
    "name": "Kumparan",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); ditambah pencarian \"Jumat (25/12/2026)\" untuk dini hari 25 Des (hasilnya sebagian besar artikel kalender lama dan diabaikan); artikel kalender/jadwal lama diabaikan",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); artikel ber-ID huruf besar (24 Des) serta artikel jadwal/kalender diabaikan",
    "popular": false
   },
   "katadata": {
    "name": "Katadata",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); artikel kalender lama dan peringatan cuaca otomatis databoks diabaikan",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); waktu terbit dibaca dari ID artikel, artikel sebelum 25 Des 00.00 WIB, artikel kalender dan peringatan cuaca otomatis databoks diabaikan",
    "popular": false
   },
   "tirto": {
    "name": "Tirto",
    "region": "id",
-   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); pencarian kedua sebagian besar menghasilkan halaman jadwal salat sehingga diabaikan",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); pencarian kedua hanya menghasilkan halaman jadwal salat sehingga diabaikan; artikel ber-ID lama diabaikan",
    "popular": false
   },
   "republika": {
    "name": "Republika",
    "region": "id",
-   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 24 Desember 2026\" dan \"Kamis (24/12/2026)\"); artikel ber-ID lama (sebelum tqj) diabaikan",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 25 Desember 2026\" dan \"Jumat (25/12/2026)\"); artikel ber-ID tqk (24 Des atau tanggal tidak pasti) diabaikan",
    "popular": false
   },
   "aljazeera": {
    "name": "Al Jazeera",
    "region": "world",
-   "via": "Halaman News tidak dapat dibuka; diganti pencarian khusus situs \"news December 24 2026\" dan \"news December 25 2026\" (URL bertanggal 2026/12/24)",
+   "via": "Halaman News tidak dapat dibuka; diganti pencarian khusus situs \"news December 25 2026\" (URL bertanggal 2026/12/25)",
    "popular": false
   },
   "bloomberg": {
    "name": "Bloomberg",
    "region": "world",
-   "via": "Halaman Asia tidak dapat dibuka; diganti satu pencarian khusus situs per tanggal 24 Des (URL bertanggal 2026-12-24)",
+   "via": "Halaman Asia tidak dapat dibuka; diganti satu pencarian khusus situs \"news December 25 2026\"; hasil bertanggal 24 Des waktu AS tidak diberitakan media lain",
    "popular": false
   },
   "nikkei": {
    "name": "Nikkei Asia",
    "region": "world",
-   "via": "Satu pencarian khusus situs per tanggal 24 Des; judul tanpa tanggal di URL, tidak ada yang diberitakan media lain",
+   "via": "Satu pencarian khusus situs \"news December 25 2026\"; judul tanpa tanggal di URL",
    "popular": false
   },
   "reuters": {
@@ -1745,39 +1606,34 @@
  "popularLists": [],
  "radar": [
   {
-   "o": "Tempo",
-   "t": "PGN dan Pertagas Bakal Merger",
-   "u": "https://www.tempo.co/ekonomi/bp-bumn-dan-pertamina-akan-gabungkan-pgn-pertagas--2311717"
-  },
-  {
    "o": "CNBC Indonesia",
-   "t": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
-   "u": "https://www.cnbcindonesia.com/news/20261224063506-4-796967/resmi-tarif-listrik-13-golongan-pelanggan-pln-per-24-desember-2026"
+   "t": "Amankan Pasokan Energi Nataru, PHE Perkuat Operasi di Jawa Barat",
+   "u": "https://www.cnbcindonesia.com/news/20261225092740-4-797153/amankan-pasokan-energi-nataru-phe-perkuat-operasi-di-jawa-barat"
   },
   {
-   "o": "Katadata",
-   "t": "PLN Gandeng Bank Tanah Siapkan Lahan untuk Proyek Listrik dan PLTS 100 GWp",
-   "u": "https://katadata.co.id/berita/energi/6b2cd144093f5/pln-gandeng-bank-tanah-siapkan-lahan-untuk-proyek-listrik-dan-plts-100-gwp"
+   "o": "Bisnis Indonesia",
+   "t": "Mesin Pertumbuhan Baru Pertamina Geothermal (PGEO) Lewat Optimalisasi Aset",
+   "u": "https://ekonomi.bisnis.com/read/20261225/44/2032070/mesin-pertumbuhan-baru-pertamina-geothermal-pgeo-lewat-optimalisasi-aset"
+  },
+  {
+   "o": "Bisnis Indonesia",
+   "t": "RKAB Batu Bara 2027 Dipangkas, Saham Emiten Ini Berpeluang Cuan",
+   "u": "https://market.bisnis.com/read/20261225/192/2032096/rkab-batu-bara-2027-dipangkas-saham-emiten-ini-berpeluang-cuan"
+  },
+  {
+   "o": "Bisnis Indonesia",
+   "t": "Tarif Ekspor DSI 0,5% Bayangi Margin ITMG, SMAR, BUMI, hingga Adaro",
+   "u": "https://premium.bisnis.com/read/20261225/656/2032039/tarif-ekspor-dsi-05-bayangi-margin-itmg-smar-bumi-hingga-adaro"
+  },
+  {
+   "o": "Bisnis Indonesia",
+   "t": "Daftar Harga BBM Terbaru 25 Desember 2026, Mana Paling Murah?",
+   "u": "https://ekonomi.bisnis.com/read/20261225/44/2032047/daftar-harga-bbm-terbaru-25-desember-2026-mana-paling-murah"
   },
   {
    "o": "Kontan",
-   "t": "PLN dan Pertamina Garap Pembangkit Panas Bumi 45 MW, Target Operasi Desember 2028",
-   "u": "https://industri.kontan.co.id/news/pln-dan-pertamina-garap-pembangkit-panas-bumi-45-mw-target-operasi-desember-2028"
-  },
-  {
-   "o": "Republika",
-   "t": "Investasi Infrastruktur Energi Dinilai Topang Pertumbuhan Ekonomi Nasional",
-   "u": "https://ekonomi.republika.co.id/berita/tqk3im487/investasi-infrastruktur-energi-dinilai-topang-pertumbuhan-ekonomi-nasional"
-  },
-  {
-   "o": "Kompas",
-   "t": "Pertamina Pastikan Pasokan BBM Terjaga Pascakebakaran Kendaraan di SPBU Kiniar Minahasa",
-   "u": "https://makassar.kompas.com/read/2026/12/24/172217878/pertamina-pastikan-pasokan-bbm-terjaga-pascakebakaran-kendaraan-di-spbu"
-  },
-  {
-   "o": "Antara",
-   "t": "Pemprov Sumsel usulkan kredit SPBU berlanjut setelah Satgas",
-   "u": "https://www.antaranews.com/video/5936540/pemprov-sumsel-usulkan-kredit-spbu-berlanjut-setelah-satgas"
+   "t": "PLN Siapkan Infrastruktur Listrik untuk Elektrifikasi 2.000 Bus di Jakarta",
+   "u": "https://industri.kontan.co.id/news/pln-siapkan-infrastruktur-listrik-untuk-elektrifikasi-2000-bus-di-jakarta"
   }
  ]
 }
