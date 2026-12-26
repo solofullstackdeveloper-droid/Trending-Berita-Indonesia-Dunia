@@ -1,0 +1,1344 @@
+{
+ "updated": "2026-12-27T06:20:00+07:00",
+ "updatedLabel": "Minggu, 27 Desember 2026 · 06.20 WIB",
+ "window": "Jendela berita: 26 Des 2026 00.00 – 27 Des 2026 05.30 WIB",
+ "metrics": [
+  {
+   "label": "Rupiah spot",
+   "value": "Rp18.430",
+   "unit": "/US$",
+   "change": "menguat",
+   "dir": "up",
+   "note": "Tidak ada perdagangan baru pada 25 Des (libur Natal) dan 26 Des (Sabtu), sehingga angka ini tetap angka penutupan terakhir. Penutupan Kamis 24 Des menurut judul berita Kontan (\"Rupiah Ditutup Menguat ke Rp 18.430 per Dolar AS\"); persentase perubahan tidak tercantum di judul dan isi halaman tidak dapat dibuka pada run ini",
+   "src": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-ke-rp-18430-per-dolar-as-kamis-2412-ini-gerak-valas-asia"
+  },
+  {
+   "label": "IHSG",
+   "value": "5.189,2",
+   "unit": "",
+   "change": "+0,05%",
+   "dir": "up",
+   "note": "Penutupan Rabu 23 Des (CNBC Indonesia), hari bursa terakhir sebelum libur Natal; BEI libur 24–25 Des dan 26 Des jatuh pada hari Sabtu, sehingga belum ada penutupan baru",
+   "src": "https://www.cnbcindonesia.com/market/20261223154810-17-796852/mau-libur-natal-ihsg-ditutup-menguat-005-ke-level-51892"
+  },
+  {
+   "label": "Brent",
+   "value": "US$90,34",
+   "unit": "/barel",
+   "change": "turun",
+   "dir": "down",
+   "note": "Tidak ada perdagangan baru pada 25 Des (libur Natal) dan 26 Des (Sabtu), sehingga angka ini tetap angka penutupan terakhir. Angka dari judul berita Kontan \"Harga Minyak Dunia Kembali Turun Kamis (24/12), Brent ke US$ 90,34 per Barel\"; pencarian di Kontan, CNBC Indonesia dan Bisnis tidak menemukan angka penutupan yang lebih baru",
+   "src": "https://internasional.kontan.co.id/news/harga-minyak-dunia-kembali-turun-kamis-2412-brent-ke-us-9034-per-barel"
+  },
+  {
+   "label": "BI-Rate",
+   "value": "6,25%",
+   "unit": "",
+   "change": "+25 bps",
+   "dir": "up",
+   "note": "Hasil RDG BI 16 Des (naik dari 6,00%), dilaporkan CNBC Indonesia; tidak ada RDG dalam jendela ini (akhir pekan libur Natal) dan tidak ditemukan berita perubahan BI-Rate sesudahnya",
+   "src": "https://www.cnbcindonesia.com/market/20261216154145-17-794819/simak-keputusan-lengkap-bi-kerek-suku-bunga-acuan-jadi-625"
+  }
+ ],
+ "categories": [
+  {
+   "id": "politik",
+   "label": "Politik & Kebijakan"
+  },
+  {
+   "id": "ekonomi",
+   "label": "Ekonomi & Pasar"
+  },
+  {
+   "id": "energi",
+   "label": "Energi & Migas"
+  },
+  {
+   "id": "hukum",
+   "label": "Hukum & Legislasi"
+  },
+  {
+   "id": "sosial",
+   "label": "Sosial & Keamanan"
+  },
+  {
+   "id": "teknologi",
+   "label": "Teknologi"
+  },
+  {
+   "id": "geopolitik",
+   "label": "Geopolitik"
+  },
+  {
+   "id": "olahraga",
+   "label": "Olahraga"
+  },
+  {
+   "id": "hiburan",
+   "label": "Hiburan"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "bts",
+   "label": "Konser BTS \"Arirang\" hari pertama di GBK: ARMY memadati Senayan, pengamanan berlapis Polri, penipu tiket ditangkap",
+   "scope": "id",
+   "cat": "hiburan",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "BTS",
+    "GBK",
+    "Polri",
+    "Prabowo"
+   ],
+   "summary": "Hari pertama rangkaian tiga malam konser BTS \"Arirang\" di Gelora Bung Karno dibuka dengan lagu \"Hooligan\" di hadapan puluhan ribu ARMY. Polri menyiapkan pengamanan berlapis, polisi menangkap pelaku penipuan tiket, UMKM berjualan suvenir, dan Mensesneg ditanya soal kemungkinan Presiden hadir.",
+   "nOutlets": 8,
+   "nArticles": 17,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Bisnis Indonesia",
+    "CNBC Indonesia",
+    "CNN Indonesia",
+    "Kompas",
+    "Kumparan",
+    "Liputan6",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "\"Hooligan\" jadi lagu pembuka konser \"ARIRANG\" di Jakarta",
+     "u": "https://antaranews.com/berita/5938385/hooligan-jadi-lagu-pembuka-konser-arirang-di-jakarta",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Waspada! Begini Prediksi Cuaca di Jakarta saat Ada Konser BTS di GBK",
+     "u": "https://www.cnbcindonesia.com/tech/20261226145055-37-797332/waspada-begini-prediksi-cuaca-di-jakarta-saat-ada-konser-bts-di-gbk",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "BTS Buka Konser dengan Lagu Hooligan, Teriak \"Jakarta Mana Suaranya!\"",
+     "u": "https://www.cnbcindonesia.com/lifestyle/20261226193048-33-797403/bts-buka-konser-dengan-lagu-hooligan-teriak-jakarta-mana-suaranya",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "BTS Guncang GBK! ARMY Membludak, Jungkook Ngomong Bahasa Indonesia",
+     "u": "https://www.cnbcindonesia.com/lifestyle/20261226194550-34-797406/bts-guncang-gbk-army-membludak-jungkook-ngomong-bahasa-indonesia",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Konser BTS di Jakarta Dimulai Hari Ini, Cek Rundown Lengkapnya",
+     "u": "https://www.cnnindonesia.com/hiburan/20261226063355-227-1443022/konser-bts-di-jakarta-dimulai-hari-ini-cek-rundown-lengkapnya",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "ARMY Serbu GBK di Hari Pertama Konser BTS",
+     "u": "https://www.cnnindonesia.com/hiburan/20261226154741-227-1443140/army-serbu-gbk-di-hari-pertama-konser-bts",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Penggemar BTS Mulai Padati GBK",
+     "u": "https://www.liputan6.com/news/read/8360355/penggemar-bts-mulai-padati-gbk",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Konser BTS di GBK, Polri Siapkan Pengamanan Berlapis",
+     "u": "https://www.liputan6.com/news/read/8360405/konser-bts-di-gbk-polri-siapkan-pengamanan-berlapis",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Soal Presiden Prabowo Bakal Hadiri Konser BTS, Mensesneg Jawab Begini",
+     "u": "https://www.liputan6.com/news/read/8360403/soal-presiden-prabowo-bakal-hadiri-konser-bts-mensesneg-jawab-begini",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Foto: ARMY Padati GBK Jelang Konser BTS 'Arirang' Hari Pertama",
+     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-army-padati-gbk-jelang-konser-bts-arirang-hari-pertama-28qA4t2mldU",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Penantian Panjang ARMY Asal Sukabumi: Nabung Sejak SMP, Kini Bisa Nonton Konser BTS di GBK",
+     "u": "https://kumparan.com/kumparannews/penantian-panjang-army-asal-sukabumi-nabung-sejak-smp-kini-bisa-nonton-konser-bts-di-gbk-28q4Zeqjl7L",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "BTS dan Slank Siap Guncang Jakarta Hari Ini",
+     "u": "https://kumparan.com/giovanni/bts-dan-slank-siap-guncang-jakarta-hari-ini-28q53xbvtI1",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Populer: Pertamina Jamin BBM Aman Selama Konser BTS; Antam Hemat Rp 966,7 Juta",
+     "u": "https://kumparan.com/tim-kumparan/populer-pertamina-jamin-bbm-aman-selama-konser-bts-antam-hemat-rp-966-7-juta-28q9ZvYo49Q",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Hari Pertama Konser BTS Diprediksi Hujan, Jangan Lupa Bawa Mantel dan Payung",
+     "u": "https://megapolitan.kompas.com/read/2026/12/26/09373061/hari-pertama-konser-bts-diprediksi-hujan-jangan-lupa-bawa-mantel-dan",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "UMKM Meriahkan Konser BTS dengan Berjualan Suvenir",
+     "u": "https://jakarta.bisnis.com/read/20261226/77/2032195/umkm-meriahkan-konser-bts-dengan-berjualan-suvenir",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Saran Army Agar Bisa Nonton Konser BTS dengan Nyaman di Gelora Bung Karno",
+     "u": "https://ameera.republika.co.id/berita/tqnupe348/saran-army-agar-bisa-nonton-konser-bts-dengan-nyaman-di-gelora-bung-karno",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Polisi Tangkap Pelaku Penipuan Tiket BTS, Modus Terungkap",
+     "u": "https://ameera.republika.co.id/berita/tqn1x3409/polisi-tangkap-pelaku-penipuan-tiket-bts-modus-terungkap",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 1.0,
+    "volume": 1.0,
+    "populer": 0.0,
+    "total": 0.85
+   },
+   "w": 8.6
+  },
+  {
+   "id": "superleague",
+   "label": "Super League akhir paruh musim: Bali United gebuk Persebaya 4-0, Dewa United geser Persija, PSS vs Persija tentukan juara paruh musim",
+   "scope": "id",
+   "cat": "olahraga",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Super League",
+    "Persija"
+   ],
+   "summary": "Pekan terakhir paruh musim Super League pada 26 Desember diwarnai kemenangan 4-0 Bali United atas Persebaya dan pesta lima gol Dewa United ke gawang Java United yang menggeser Persija. Persija yang bertandang ke markas PSS batal kembali ke puncak klasemen.",
+   "nOutlets": 5,
+   "nArticles": 9,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Bisnis Indonesia",
+    "CNN Indonesia",
+    "Detik",
+    "Kompas"
+   ],
+   "articles": [
+    {
+     "o": "cnn",
+     "t": "Hasil Super League: Pesta 5 Gol Lawan Java, Dewa United Gusur Persija",
+     "u": "https://www.cnnindonesia.com/olahraga/20261226165622-142-1443155/hasil-super-league-pesta-5-gol-lawan-java-dewa-united-gusur-persija",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Hasil Super League: Gebuk Persebaya 4-0, Bali United Salip Persib",
+     "u": "https://www.cnnindonesia.com/olahraga/20261226170203-142-1443156/hasil-super-league-gebuk-persebaya-4-0-bali-united-salip-persib",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Klasemen Super League: Persija Batal ke Puncak di Malam Tahun Baru",
+     "u": "https://www.cnnindonesia.com/olahraga/20261226214937-142-1443223/klasemen-super-league-persija-batal-ke-puncak-di-malam-tahun-baru",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Link Live Streaming PSS v Persija: Kans Macan Kemayoran ke Puncak Lagi",
+     "u": "https://www.cnnindonesia.com/olahraga/20261226180511-142-1443191/link-live-streaming-pss-v-persija-kans-macan-kemayoran-ke-puncak-lagi",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Laga kandang, Bali United pesta gol lawan Persebaya Surabaya",
+     "u": "https://bali.antaranews.com/berita/422561/laga-kandang-bali-united-pesta-gol-lawan-persebaya-surabaya",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Jadwal Super League Hari Ini: Ada Bali United Vs Persebaya dan PSS Vs Persija",
+     "u": "https://bola.kompas.com/read/2026/12/26/05213498/jadwal-super-league-hari-ini-ada-bali-united-vs-persebaya-dan-pss-vs-persija",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Prediksi PSS vs Persija: Misi Macan Kemayoran Kunci Juara Paruh Musim",
+     "u": "https://bola.bisnis.com/read/20261226/398/2032222/prediksi-pss-vs-persija-misi-macan-kemayoran-kunci-juara-paruh-musim",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Persija Tatap Juara Paruh Musim, Shin Tae-yong Incar Rekor 10 Tahun",
+     "u": "https://bola.bisnis.com/read/20261226/60/2032187/persija-tatap-juara-paruh-musim-shin-tae-yong-incar-rekor-10-tahun",
+     "pop": false
+    },
+    {
+     "o": "detik",
+     "t": "Jadwal Bola Hari Ini: Laga-laga Sengit Super League hingga Premier League",
+     "u": "https://sport.detik.com/sepakbola/bola-dunia/d-8814170/jadwal-bola-hari-ini-laga-laga-sengit-super-league-hingga-premier-league",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.625,
+    "volume": 0.529,
+    "populer": 0.0,
+    "total": 0.507
+   },
+   "w": 5.6
+  },
+  {
+   "id": "hambalang",
+   "label": "Libur Natal, Prabowo kumpulkan 20 akademisi ekonomi di Hambalang bahas target pertumbuhan 6 persen; Wapres ikut rapat hingga malam",
+   "scope": "id",
+   "cat": "politik",
+   "group": "politik",
+   "focus": [
+    "politik",
+    "ekonomi"
+   ],
+   "entities": [
+    "Prabowo",
+    "Gibran",
+    "Hambalang"
+   ],
+   "summary": "Presiden Prabowo memanfaatkan libur akhir pekan untuk berdiskusi dengan sekitar 20 ekonom kampus di kediamannya di Hambalang, membahas jalan menuju pertumbuhan ekonomi 6 persen. Wakil Presiden juga dilaporkan mengikuti rapat bersama Presiden dari sore sampai malam.",
+   "nOutlets": 5,
+   "nArticles": 6,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "CNN Indonesia",
+    "Liputan6",
+    "Republika",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Akhir pekan, Prabowo diskusi dengan akademisi ekonomi di Hambalang",
+     "u": "https://www.antaranews.com/berita/5938298/akhir-pekan-prabowo-diskusi-dengan-akademisi-ekonomi-di-hambalang",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Hari libur, Wapres rapat bersama Presiden sore sampai malam hari",
+     "u": "https://www.antaranews.com/berita/5938355/hari-libur-wapres-rapat-bersama-presiden-sore-sampai-malam-hari",
+     "pop": false
+    },
+    {
+     "o": "cnn",
+     "t": "Prabowo Menerima 20 Akademisi Ekonomi di Hambalang",
+     "u": "https://www.cnnindonesia.com/nasional/20261226202248-20-1443212/prabowo-menerima-20-akademisi-ekonomi-di-hambalang",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Libur Natal Prabowo Diisi Diskusi Ekonomi Bersama Akademisi",
+     "u": "https://www.liputan6.com/news/read/8360483/libur-natal-prabowo-diisi-diskusi-ekonomi-bersama-akademisi",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Prabowo Kumpulkan Ekonom Kampus di Hambalang Bahas Target Pertumbuhan 6 Persen",
+     "u": "https://news.republika.co.id/berita/tqo6fj1430000/prabowo-kumpulkan-ekonom-kampus-di-hambalang-bahas-target-pertumbuhan-6-persen",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Prabowo Kumpulkan Akademikus di Hambalang saat Libur Natal",
+     "u": "https://www.tempo.co/politik/prabowo-kumpulkan-akademikus-di-hambalang-saat-libur-natal-2312086",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.625,
+    "volume": 0.353,
+    "populer": 0.0,
+    "total": 0.463
+   },
+   "w": 5.2
+  },
+  {
+   "id": "ligainggris",
+   "label": "Boxing Day Liga Inggris: Brighton dan Spurs menang, Aston Villa tekuk Leeds 2-0 dan naik ke posisi kelima",
+   "scope": "world",
+   "cat": "olahraga",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Liga Inggris"
+   ],
+   "summary": "Laga Boxing Day Liga Primer Inggris menjadi sorotan media olahraga: Brighton dan Tottenham meraih kemenangan, Aston Villa mengalahkan Leeds United 2-0 untuk naik ke peringkat kelima, sementara Liverpool dan Manchester City bertanding pada malam harinya.",
+   "nOutlets": 5,
+   "nArticles": 5,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "CNN Indonesia",
+    "Detik",
+    "Kompas",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "cnn",
+     "t": "Hasil Liga Inggris: Brighton dan Spurs Perkasa di Boxing Day",
+     "u": "https://www.cnnindonesia.com/olahraga/20261226234510-142-1443231/hasil-liga-inggris-brighton-dan-spurs-perkasa-di-boxing-day",
+     "pop": false
+    },
+    {
+     "o": "republika",
+     "t": "Aston Villa Tekuk Leeds United 2-0, Naik ke Posisi Kelima Liga Primer Inggris",
+     "u": "https://news.republika.co.id/berita/tqnqxu348/aston-villa-tekuk-leeds-united-20-naik-ke-posisi-kelima-liga-primer-inggris",
+     "pop": false
+    },
+    {
+     "o": "kompas",
+     "t": "Jadwal Liga Inggris Malam Ini: Hull City Vs Liverpool dan Newcastle United Vs Man City",
+     "u": "https://bola.kompas.com/read/2026/12/26/06394178/jadwal-liga-inggris-malam-ini-hull-city-vs-liverpool-dan-newcastle-united-vs-man",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Prediksi Tottenham vs Bournemouth, Head to Head dan Susunan Pemain",
+     "u": "https://bola.bisnis.com/read/20261226/393/2032223/prediksi-tottenham-vs-bournemouth-head-to-head-dan-susunan-pemain",
+     "pop": false
+    },
+    {
+     "o": "detik",
+     "t": "Jadwal Bola Hari Ini: Laga-laga Sengit Super League hingga Premier League",
+     "u": "https://sport.detik.com/sepakbola/bola-dunia/d-8814170/jadwal-bola-hari-ini-laga-laga-sengit-super-league-hingga-premier-league",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.625,
+    "volume": 0.294,
+    "populer": 0.0,
+    "total": 0.449
+   },
+   "w": 5.0
+  },
+  {
+   "id": "arusnatal",
+   "label": "Libur Natal: 386 ribu kendaraan keluar Jakarta, penumpang angkutan umum dan kapal naik, puncak arus balik diprediksi 27 Desember",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [
+    "ekonomi"
+   ],
+   "entities": [
+    "Polri",
+    "Pelindo",
+    "Nataru"
+   ],
+   "summary": "Sehari setelah Natal, data arus libur menunjukkan sekitar 386 ribu kendaraan keluar Jakarta, penumpang angkutan umum dan pelabuhan Pelindo naik dibanding tahun lalu, dan kunjungan wisatawan ke Banten diprediksi tembus 2 juta. Puncak arus balik libur Natal diperkirakan terjadi pada 27 Desember.",
+   "nOutlets": 4,
+   "nArticles": 6,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "Kumparan",
+    "Liputan6",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "liputan6",
+     "t": "Libur Natal, 386 Ribu Kendaraan Keluar Jakarta",
+     "u": "https://www.liputan6.com/news/read/8360310/libur-natal-386-ribu-kendaraan-keluar-jakarta",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Puncak Arus Balik Libur Natal Diprediksi Terjadi 27 Desember",
+     "u": "https://kumparan.com/jonathan-nathaniel/puncak-arus-balik-libur-natal-diprediksi-terjadi-27-desember-28q7Gbb0mS1",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Pelindo Layani 1,25 Juta Penumpang hingga H+1 Natal 2026, Naik 7,03 Persen",
+     "u": "https://kumparan.com/kumparanstudio/pelindo-layani-1-25-juta-penumpang-hingga-h-1-natal-2026-naik-7-03-persen-28qAgAHyxEF",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Polri Pantau Arus Transportasi Nasional, Masyarakat Diimbau Utamakan Keselamatan Saat Libur Nataru",
+     "u": "https://kumparan.com/tim-kumparan/polri-pantau-arus-transportasi-nasional-masyarakat-diimbau-utamakan-keselamatan-saat-libur-nataru-28q1pgHSff2",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Jumlah Penumpang Angkutan Umum Natal 2026 Naik",
+     "u": "https://www.tempo.co/ekonomi/jumlah-penumpang-angkutan-umum-natal-2026-naik-2311980",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Libur Nataru 2026/2027, Kunjungan Wisatawan ke Banten Diprediksi Tembus 2 Juta Orang",
+     "u": "https://foto.bisnis.com/view/20261226/2032201/libur-nataru-20262027-kunjungan-wisatawan-ke-banten-diprediksi-tembus-2-juta-orang",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.353,
+    "populer": 0.0,
+    "total": 0.388
+   },
+   "w": 4.5
+  },
+  {
+   "id": "emas",
+   "label": "Harga emas Antam dan Pegadaian stabil di akhir pekan 26 Desember",
+   "scope": "id",
+   "cat": "ekonomi",
+   "group": "ekonomi",
+   "focus": [
+    "ekonomi"
+   ],
+   "entities": [
+    "Antam",
+    "Pegadaian"
+   ],
+   "summary": "Media ekonomi melaporkan harga emas Antam, Galeri 24 dan UBS di Pegadaian pada Sabtu 26 Desember yang bertahan tanpa perubahan di akhir pekan.",
+   "nOutlets": 4,
+   "nArticles": 5,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "CNBC Indonesia",
+    "Kompas",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "kompas",
+     "t": "Harga Emas Hari Ini di Pegadaian 26 Desember 2026: Galeri 24-UBS",
+     "u": "https://money.kompas.com/read/2026/12/26/081941026/harga-emas-hari-ini-di-pegadaian-26-desember-2026-galeri-24-ubs",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Harga Emas Antam di Pegadaian Hari Ini, Sabtu 26 Desember 2026",
+     "u": "https://market.bisnis.com/read/20261226/235/2032162/harga-emas-antam-di-pegadaian-hari-ini-sabtu-26-desember-2026",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Harga Emas Antam 26 Desember 2026 Stabil, Cek Daftar Terbarunya",
+     "u": "https://www.liputan6.com/bisnis/read/8360247/harga-emas-antam-26-desember-2026-stabil-cek-daftar-terbarunya",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Harga Emas Antam Tak Tergoyahkan di Akhir Pekan, Ini Rinciannya",
+     "u": "https://www.cnbcindonesia.com/research/20261226084619-128-797286/harga-emas-antam-tak-tergoyahkan-di-akhir-pekan-ini-rinciannya",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini, Cek Daftarnya",
+     "u": "https://www.cnbcindonesia.com/research/20261226074621-128-797281/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-cek-daftarnya",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.294,
+    "populer": 0.0,
+    "total": 0.374
+   },
+   "w": 4.4
+  },
+  {
+   "id": "pertamina",
+   "label": "Pertamina jaga pasokan dan layanan BBM selama Nataru: Kilang Balongan, jaminan BBM saat konser BTS, layanan maritim Transkoport",
+   "scope": "id",
+   "cat": "energi",
+   "group": "energi",
+   "focus": [
+    "energi"
+   ],
+   "entities": [
+    "Pertamina"
+   ],
+   "summary": "Pertamina menyatakan pasokan BBM aman selama libur Natal dan Tahun Baru, termasuk lewat Kilang Balongan dan saat konser BTS di Jakarta. Di daerah, Pertamina Patra Niaga menyiapkan layanan khusus Nataru, sementara bersama Ditjen Hubla meluncurkan Transkoport untuk pelayanan maritim.",
+   "nOutlets": 4,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
+    "Bisnis Indonesia",
+    "CNBC Indonesia",
+    "Kumparan",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "tempo",
+     "t": "Pertamina Jamin Pasokan BBM Lewat Kilang Balongan",
+     "u": "https://www.tempo.co/ekonomi/pertamina-jamin-pasokan-bbm-lewat-kilang-balongan-2312038",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Populer: Pertamina Jamin BBM Aman Selama Konser BTS; Antam Hemat Rp 966,7 Juta",
+     "u": "https://kumparan.com/tim-kumparan/populer-pertamina-jamin-bbm-aman-selama-konser-bts-antam-hemat-rp-966-7-juta-28q9ZvYo49Q",
+     "pop": false
+    },
+    {
+     "o": "bisnis",
+     "t": "Strategi Pertamina Patra Niaga Jatimbalinus Beri Pengalaman Baru saat Nataru",
+     "u": "https://surabaya.bisnis.com/read/20261226/531/2032182/strategi-pertamina-patra-niaga-jatimbalinus-beri-pengalaman-baru-saat-nataru",
+     "pop": false
+    },
+    {
+     "o": "cnbc",
+     "t": "Pertamina & Ditjen Hubla Luncurkan Transkoport, Jaga Pelayanan Maritim",
+     "u": "https://www.cnbcindonesia.com/news/20261226122406-4-797304/pertamina-ditjen-hubla-luncurkan-transkoport-jaga-pelayanan-maritim",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.5,
+    "volume": 0.235,
+    "populer": 0.0,
+    "total": 0.359
+   },
+   "w": 4.2
+  },
+  {
+   "id": "ukraina",
+   "label": "Gencatan senjata Natal berakhir, Rusia kembali gempur Kyiv dengan rudal",
+   "scope": "world",
+   "cat": "geopolitik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Rusia",
+    "Ukraina"
+   ],
+   "summary": "Begitu gencatan senjata Natal berakhir, Rusia kembali menyerang Kyiv dengan rudal dan menewaskan sedikitnya satu orang; Ukraina menuduh Moskow memakai rudal buatan Korea Utara untuk menghantam pembangkit listrik.",
+   "nOutlets": 3,
+   "nArticles": 4,
+   "nPopular": 0,
+   "outletList": [
+    "Al Jazeera",
+    "Katadata",
+    "Kontan"
+   ],
+   "articles": [
+    {
+     "o": "katadata",
+     "t": "Abaikan Seruan Eropa, Rusia Langsung Gempur Ukraina Usai Gencatan Senjata Natal",
+     "u": "https://katadata.co.id/berita/internasional/6b2f6dc2570cb/abaikan-seruan-eropa-rusia-langsung-gempur-ukraina-usai-gencatan-senjata-natal",
+     "pop": false
+    },
+    {
+     "o": "kontan",
+     "t": "Gencatan Senjata Natal Berakhir, Kyiv Kembali Diserang Rudal",
+     "u": "https://internasional.kontan.co.id/news/gencatan-senjata-natal-berakhir-kyiv-kembali-diserang-rudal",
+     "pop": false
+    },
+    {
+     "o": "aljazeera",
+     "t": "Russian missile attack kills one in Ukraine after Christmas truce ends",
+     "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+     "pop": false
+    },
+    {
+     "o": "aljazeera",
+     "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+     "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.375,
+    "volume": 0.235,
+    "populer": 0.0,
+    "total": 0.284
+   },
+   "w": 3.6
+  },
+  {
+   "id": "enji",
+   "label": "Kasus narkoba Enji: tes urine positif amfetamin, hasil tes berbeda, Polda Metro periksa 25 saksi",
+   "scope": "id",
+   "cat": "hukum",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Polda Metro Jaya",
+    "Polri"
+   ],
+   "summary": "Polda Metro Jaya menyatakan tes urine Enji positif amfetamin dan metamfetamin, sementara hasil tes narkoba yang berbeda membuat polisi memeriksa 25 saksi dan enam ahli; pengacaranya mengungkap pengakuan kliennya soal narkoba.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "CNN Indonesia",
+    "Katadata",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "cnn",
+     "t": "Polda Metro: Tes Urine Enji Positif Amphetamine dan Methampethamine",
+     "u": "https://www.cnnindonesia.com/nasional/20261226133841-12-1443088/polda-metro-tes-urine-enji-positif-amphetamine-dan-methampethamine",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "Enji Dibawa ke Rumah, Pengacara Ungkap Pengakuan soal Narkoba",
+     "u": "https://www.liputan6.com/news/read/8360527/enji-dibawa-ke-rumah-pengacara-ungkap-pengakuan-soal-narkoba",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Hasil Tes Narkoba Enji Berbeda, Polda Metro Periksa 25 Saksi dan 6 Ahli",
+     "u": "https://katadata.co.id/berita/nasional/6b2faee212296/hasil-tes-narkoba-enji-berbeda-polda-metro-periksa-25-saksi-dan-6-ahli",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.375,
+    "volume": 0.176,
+    "populer": 0.0,
+    "total": 0.269
+   },
+   "w": 3.4
+  },
+  {
+   "id": "israel",
+   "label": "Serangan Israel berlanjut: warga Gaza tewas, target kepala staf Hizbullah di Beirut, kekerasan pemukim di Tepi Barat cetak rekor",
+   "scope": "world",
+   "cat": "geopolitik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Israel",
+    "Hizbullah",
+    "Palestina"
+   ],
+   "summary": "Serangan Israel di Gaza menewaskan sedikitnya 11 warga Palestina, militer Israel mengklaim menyerang kepala staf Hizbullah di Beirut, dan PBB mencatat serangan pemukim Israel di Tepi Barat mencapai rekor tertinggi sepanjang 2026.",
+   "nOutlets": 3,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "Al Jazeera",
+    "Kumparan",
+    "Liputan6"
+   ],
+   "articles": [
+    {
+     "o": "aljazeera",
+     "t": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+     "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Militer Israel Klaim Serang Kepala Staf Hizbullah di Beirut",
+     "u": "https://kumparan.com/fadjar-hadi/militer-israel-klaim-serang-kepala-staf-hizbullah-di-beirut-28qJwEJEanh",
+     "pop": false
+    },
+    {
+     "o": "liputan6",
+     "t": "PBB: Serangan Pemukim Israel di Tepi Barat Capai Rekor Tertinggi pada 2026",
+     "u": "https://www.liputan6.com/global/read/8360201/pbb-serangan-pemukim-israel-di-tepi-barat-capai-rekor-tertinggi-pada-2026",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.375,
+    "volume": 0.176,
+    "populer": 0.0,
+    "total": 0.269
+   },
+   "w": 3.4
+  },
+  {
+   "id": "natalkondusif",
+   "label": "Pejabat apresiasi perayaan Natal yang kondusif di Papua dan Makassar; Puan soroti warga Papua dan korban bencana",
+   "scope": "id",
+   "cat": "politik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Papua",
+    "Puan Maharani",
+    "Kementerian HAM"
+   ],
+   "summary": "Kapolda di Tanah Papua dan Menteri HAM menilai perayaan Natal berlangsung aman dan kondusif, sementara Ketua DPR Puan Maharani dalam pesan Natalnya menyoroti warga Papua dan para korban bencana.",
+   "nOutlets": 2,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "Antara",
+    "Katadata"
+   ],
+   "articles": [
+    {
+     "o": "antara",
+     "t": "Kapolda apresiasi masyarakat jaga keamanan saat Natal di Tanah Papua",
+     "u": "https://www.antaranews.com/berita/5938211/kapolda-apresiasi-masyarakat-jaga-keamanan-saat-natal-di-tanah-papua",
+     "pop": false
+    },
+    {
+     "o": "antara",
+     "t": "Menteri HAM apresiasi perayaan Natal di Makassar yang kondusif",
+     "u": "https://www.antaranews.com/berita/5938220/menteri-ham-apresiasi-perayaan-natal-di-makassar-yang-kondusif",
+     "pop": false
+    },
+    {
+     "o": "katadata",
+     "t": "Puan Maharani Soroti Warga Papua dan Korban Bencana dalam Pesan Natal",
+     "u": "https://katadata.co.id/berita/nasional/6b2f7ac98b232/puan-maharani-soroti-warga-papua-dan-korban-bencana-dalam-pesan-natal",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.176,
+    "populer": 0.0,
+    "total": 0.194
+   },
+   "w": 2.7
+  },
+  {
+   "id": "slank",
+   "label": "Konser 43 tahun Slank di Ancol jadi ajang nostalgia penggemar",
+   "scope": "id",
+   "cat": "hiburan",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Slank",
+    "Ancol"
+   ],
+   "summary": "Slank merayakan 43 tahun berkarya lewat konser di Ancol pada malam yang sama dengan konser BTS, menarik penggemar dari berbagai daerah yang datang untuk bernostalgia.",
+   "nOutlets": 2,
+   "nArticles": 3,
+   "nPopular": 0,
+   "outletList": [
+    "Kompas",
+    "Kumparan"
+   ],
+   "articles": [
+    {
+     "o": "kompas",
+     "t": "Cerita Penggemar Slank, Jauh-jauh ke Ancol demi Bernostalgia dengan Sang Idola",
+     "u": "https://megapolitan.kompas.com/read/2026/12/26/22395651/cerita-penggemar-slank-jauh-jauh-ke-ancol-demi-bernostalgia-dengan-sang",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Foto: 43 Tahun Berkarya, Slank Kembali Guncang Panggung Ancol",
+     "u": "https://kumparan.com/dzaki-fadilah-1769404930948412040/foto-43-tahun-berkarya-slank-kembali-guncang-panggung-ancol-28qFli2DXem",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "BTS dan Slank Siap Guncang Jakarta Hari Ini",
+     "u": "https://kumparan.com/giovanni/bts-dan-slank-siap-guncang-jakarta-hari-ini-28q53xbvtI1",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.176,
+    "populer": 0.0,
+    "total": 0.194
+   },
+   "w": 2.7
+  },
+  {
+   "id": "cpns",
+   "label": "Pendaftaran CPNS 2026 berakhir 27 Desember; Kemenkes periksa media sosial pelamar",
+   "scope": "id",
+   "cat": "politik",
+   "group": "umum",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "CPNS",
+    "Kemenkes"
+   ],
+   "summary": "Pendaftaran CPNS 2026 yang sempat diperpanjang ditutup pada 27 Desember, sementara Kementerian Kesehatan menjelaskan alasan memeriksa akun media sosial para pelamar.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "CNBC Indonesia",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "cnbc",
+     "t": "Catat! Pendaftaran CPNS 2026 Ternyata Berakhir Besok 27 Desember",
+     "u": "https://www.cnbcindonesia.com/news/20261226071556-4-797279/catat-pendaftaran-cpns-2026-ternyata-berakhir-besok-27-desember",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Alasan Kemenkes Periksa Medsos Pelamar CPNS 2026",
+     "u": "https://www.tempo.co/politik/alasan-kemenkes-periksa-medsos-pelamar-cpns-2026-2312045",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.118,
+    "populer": 0.0,
+    "total": 0.179
+   },
+   "w": 2.6
+  },
+  {
+   "id": "cuaca",
+   "label": "BMKG: 23 wilayah siaga hujan lebat, waspada cuaca ekstrem hingga malam Tahun Baru 2027",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "BMKG"
+   ],
+   "summary": "BMKG menetapkan status siaga hujan lebat di 23 wilayah dan mengingatkan potensi hujan lebat hingga malam pergantian tahun.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "CNBC Indonesia",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "cnbc",
+     "t": "Peringatan Terbaru BMKG! 23 Wilayah RI Siaga Hujan Lebat",
+     "u": "https://www.cnbcindonesia.com/news/20261226065321-4-797276/peringatan-terbaru-bmkg-23-wilayah-ri-siaga-hujan-lebat",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Waspada Hujan Lebat Saat Malam Tahun Baru 2027",
+     "u": "https://www.tempo.co/lingkungan/hujan-lebat-malam-tahun-baru-2027-2311986",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.118,
+    "populer": 0.0,
+    "total": 0.179
+   },
+   "w": 2.6
+  },
+  {
+   "id": "irak",
+   "label": "Kataib Hezbollah ancam pemerintah Irak, Baghdad perketat keamanan",
+   "scope": "world",
+   "cat": "geopolitik",
+   "group": "politik",
+   "focus": [
+    "politik"
+   ],
+   "entities": [
+    "Irak",
+    "Kataib Hezbollah"
+   ],
+   "summary": "Kelompok bersenjata pro-Iran Kataib Hezbollah \"mendeklarasikan perang\" terhadap Perdana Menteri Irak dan memperingatkan warga menjauhi Kedutaan Besar AS, sehingga pemerintah memperketat keamanan di seluruh Baghdad.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Al Jazeera",
+    "Republika"
+   ],
+   "articles": [
+    {
+     "o": "republika",
+     "t": "Kataib Hezbollah ‘Deklarasikan Perang’ Terhadap Perdana Menteri Irak",
+     "u": "https://news.republika.co.id/berita/tqnnll409/kataib-hezbollah-deklarasikan-perang-terhadap-perdana-menteri-irak",
+     "pop": false
+    },
+    {
+     "o": "aljazeera",
+     "t": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+     "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.118,
+    "populer": 0.0,
+    "total": 0.179
+   },
+   "w": 2.6
+  },
+  {
+   "id": "suntikmati",
+   "label": "Permohonan suntik mati tiga warga Batam karena himpitan ekonomi berujung penyelidikan polisi",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [
+    "ekonomi"
+   ],
+   "entities": [
+    "Batam",
+    "Polri"
+   ],
+   "summary": "Tiga warga Batam mengajukan permohonan suntik mati dengan alasan hidup sangat miskin. Polisi kemudian menyelidiki kasus ini, termasuk dugaan penyebaran kabar bohong.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Republika",
+    "Tempo"
+   ],
+   "articles": [
+    {
+     "o": "republika",
+     "t": "Polisi Selidiki Permohonan Suntik Mati Tiga Warga Batam, Ada Dugaan Penyebaran Kabar Bohong",
+     "u": "https://news.republika.co.id/berita/tqntn8348/polisi-selidiki-permohonan-suntik-mati-tiga-warga-batam-ada-dugaan-penyebaran-kabar-bohong",
+     "pop": false
+    },
+    {
+     "o": "tempo",
+     "t": "Hidup Miskin Sekali sampai Minta Suntik Mati",
+     "u": "https://www.tempo.co/politik/permohonan-suntik-mati-warga-batam-2311991",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.118,
+    "populer": 0.0,
+    "total": 0.179
+   },
+   "w": 2.6
+  },
+  {
+   "id": "tsunamiaceh",
+   "label": "Peringatan 22 tahun tsunami Aceh: ziarah kuburan massal dan harapan pesisir lestari",
+   "scope": "id",
+   "cat": "sosial",
+   "group": "umum",
+   "focus": [],
+   "entities": [
+    "Aceh"
+   ],
+   "summary": "Warga Aceh memperingati 22 tahun bencana tsunami 26 Desember 2004 dengan ziarah ke kuburan massal, disertai refleksi tentang luka masa lalu dan upaya menjaga pesisir.",
+   "nOutlets": 2,
+   "nArticles": 2,
+   "nPopular": 0,
+   "outletList": [
+    "Kompas",
+    "Kumparan"
+   ],
+   "articles": [
+    {
+     "o": "kompas",
+     "t": "Peringatan 22 Tahun Tsunami Aceh, Luka Masa Lalu, dan Harapan Pesisir Lestari",
+     "u": "https://regional.kompas.com/read/2026/12/26/180947578/peringatan-22-tahun-tsunami-aceh-luka-masa-lalu-dan-harapan-pesisir-lestari",
+     "pop": false
+    },
+    {
+     "o": "kumparan",
+     "t": "Foto: Ziarah Kuburan Massal, Mengenang 22 Tahun Tsunami Aceh",
+     "u": "https://kumparan.com/magang-foto/foto-ziarah-kuburan-massal-mengenang-22-tahun-tsunami-aceh-28q7BcSrREO",
+     "pop": false
+    }
+   ],
+   "score": {
+    "sebaran": 0.25,
+    "volume": 0.118,
+    "populer": 0.0,
+    "total": 0.179
+   },
+   "w": 2.6
+  }
+ ],
+ "links": [
+  [
+   "bts",
+   "pertamina",
+   2,
+   "1 artikel membahas keduanya",
+   "co"
+  ],
+  [
+   "bts",
+   "slank",
+   2,
+   "1 artikel membahas keduanya",
+   "co"
+  ],
+  [
+   "superleague",
+   "ligainggris",
+   2,
+   "1 artikel membahas keduanya",
+   "co"
+  ],
+  [
+   "bts",
+   "hambalang",
+   1,
+   "Aktor/entitas sama: Prabowo",
+   "entity"
+  ],
+  [
+   "bts",
+   "arusnatal",
+   1,
+   "Aktor/entitas sama: Polri",
+   "entity"
+  ],
+  [
+   "bts",
+   "enji",
+   1,
+   "Aktor/entitas sama: Polri",
+   "entity"
+  ],
+  [
+   "bts",
+   "suntikmati",
+   1,
+   "Aktor/entitas sama: Polri",
+   "entity"
+  ],
+  [
+   "arusnatal",
+   "enji",
+   1,
+   "Aktor/entitas sama: Polri",
+   "entity"
+  ],
+  [
+   "arusnatal",
+   "suntikmati",
+   1,
+   "Aktor/entitas sama: Polri",
+   "entity"
+  ],
+  [
+   "enji",
+   "suntikmati",
+   1,
+   "Aktor/entitas sama: Polri",
+   "entity"
+  ]
+ ],
+ "headline": "Konser BTS \"Arirang\" hari pertama di GBK memimpin pemberitaan, disusul laga akhir paruh musim Super League, diskusi Prabowo dengan 20 akademisi ekonomi di Hambalang, Boxing Day Liga Inggris, serta arus libur Natal dengan puncak arus balik diprediksi 27 Desember",
+ "dek": "Topik trending dihitung dari judul berita 16 media yang dikumpulkan dengan cara yang sama untuk semua media, bukan dari topik yang dipilih lebih dulu. Hari ini halaman indeks tidak dapat dibuka, sehingga judul diambil dari pencarian khusus situs per tanggal. Ukuran simpul menunjukkan skor trending; garis menunjukkan topik yang dibahas bersama dalam satu artikel atau melibatkan aktor yang sama.",
+ "cutoff": {
+  "start": "2026-12-26T00:00:00+07:00",
+  "end": "2026-12-27T05:30:00+07:00",
+  "researched": "27 Desember 2026, 05.23–06.20 WIB"
+ },
+ "method": "Skor trending = 60% sebaran (jumlah media berbeda yang memberitakan topik, dibagi nilai tertinggi hari ini) + 25% volume (jumlah artikel, dibagi nilai tertinggi) + 15% popularitas (jumlah daftar Terpopuler/Trending yang memuat topik). Hari ini tidak ada daftar Terpopuler yang berhasil dibaca, sehingga komponen popularitas bernilai 0 untuk semua topik dan skor maksimum 0,85. Bobot = 1 + 9 × skor (skala 1–10). Topik hanya ditampilkan bila diberitakan minimal 2 media. Judul dikumpulkan lewat pencarian khusus situs per tanggal tanpa kata kunci topik.",
+ "stats": {
+  "headlinesRead": 330,
+  "articles": 75,
+  "outletsUsed": 16,
+  "outletsPlanned": 19,
+  "outletsFailed": [
+   "Reuters",
+   "AP",
+   "BBC"
+  ],
+  "topics": 17,
+  "links": 10,
+  "dropped": [
+   "Kasus narkoba 1.090 di Jakarta Pusat sepanjang 2026 — hanya Antara",
+   "5 pilot dan pramugari di Soekarno-Hatta positif narkoba — hanya Kumparan",
+   "Gempa M 5,6 di perairan Tolitoli dan 4 penambang emas tewas tertimbun longsor di Tanah Laut — hanya Kompas",
+   "Wabah campak, 2 bank tutup, dan izin kembang api malam Tahun Baru di Jakarta — hanya CNBC Indonesia",
+   "Strategi Kemkomdigi persempit gerak bandar judi daring dan pernyataan SBY soal demokrasi — hanya Liputan6",
+   "Revisi UU Peradilan Militer, IEU-CEPA, beban bunga utang negara, dan desakan Perpres guru PPPK — hanya Tempo",
+   "Pemulihan Wamena pascakerusuhan — Republika; versi Kontan tidak bertanggal jelas",
+   "Cina peringatkan kekacauan rantai pasok akibat pengetatan ekspor cip AS — hanya Bisnis (artikel Bloomberg terkait bertanggal 24 Des)",
+   "Pengeboman di Damaskus dan kebakaran hutan di Selandia Baru — hanya Antara",
+   "Boko Haram tewaskan 56 tentara Chad, pelanggaran wilayah udara Polandia–Finlandia, evakuasi banjir El Nino di Paraguay — hanya Al Jazeera (artikel CNBC Indonesia soal Paraguay terbit 25 Des)"
+  ]
+ },
+ "version": 2,
+ "outlets": {
+  "antara": {
+   "name": "Antara",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); ditambah pencarian \"nasional Sabtu 26 Desember 2026\" (sebagian besar artikel kalender lama dan diabaikan); ID artikel sebelum 5938150 (25 Des atau tanggal tidak pasti) diabaikan",
+   "popular": false
+  },
+  "detik": {
+   "name": "Detik",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); ditambah pencarian \"nasional Sabtu 26 Desember 2026\" (sebagian besar artikel kalender lama dan diabaikan); artikel kalender, jadwal salat, renungan dan prakiraan cuaca serta ID sebelum d-8814000 diabaikan",
+   "popular": false
+  },
+  "kompas": {
+   "name": "Kompas",
+   "region": "id",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); ditambah pencarian \"nasional Sabtu 26 Desember 2026\" (sebagian besar artikel kalender lama dan diabaikan); URL bertanggal sebelum 2026/12/26 dan artikel kalender diabaikan",
+   "popular": false
+  },
+  "cnbc": {
+   "name": "CNBC Indonesia",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); URL bertanggal sebelum 20261226 diabaikan",
+   "popular": false
+  },
+  "kontan": {
+   "name": "Kontan",
+   "region": "id",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); URL tanpa tanggal, dipakai hanya bila judul jelas merujuk 26 Des atau untuk radar; pencarian data pasar terpisah hanya dipakai untuk metrik",
+   "popular": false
+  },
+  "bisnis": {
+   "name": "Bisnis Indonesia",
+   "region": "id",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); artikel bertanggal sebelum 20261226 diabaikan",
+   "popular": false
+  },
+  "tempo": {
+   "name": "Tempo",
+   "region": "id",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); artikel ber-ID sebelum 2311950 dan halaman edisi/tag diabaikan",
+   "popular": false
+  },
+  "liputan6": {
+   "name": "Liputan6",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); ID artikel sebelum 8360200 (25 Des) dan artikel kalender diabaikan",
+   "popular": false
+  },
+  "cnn": {
+   "name": "CNN Indonesia",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); URL bertanggal sebelum 20261226 diabaikan",
+   "popular": false
+  },
+  "kumparan": {
+   "name": "Kumparan",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); hanya artikel ber-ID 28q (26 Des) yang dipakai",
+   "popular": false
+  },
+  "katadata": {
+   "name": "Katadata",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); waktu terbit dibaca dari ID artikel, artikel kalender dan peringatan cuaca otomatis databoks diabaikan",
+   "popular": false
+  },
+  "tirto": {
+   "name": "Tirto",
+   "region": "id",
+   "via": "Pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); pencarian kedua hanya menghasilkan halaman jadwal salat; artikel yang tanggalnya tidak pasti diabaikan sehingga tidak ada judul yang dipakai",
+   "popular": false
+  },
+  "republika": {
+   "name": "Republika",
+   "region": "id",
+   "via": "Halaman indeks/terpopuler tidak dapat dibuka pada run otomatis ini (izin pengambilan halaman tidak dijawab); diganti pencarian khusus situs per tanggal tanpa kata kunci topik (\"berita 26 Desember 2026\" dan \"Sabtu (26/12/2026)\"); hanya artikel ber-ID tqn/tqo (26 Des) yang dipakai",
+   "popular": false
+  },
+  "aljazeera": {
+   "name": "Al Jazeera",
+   "region": "world",
+   "via": "Halaman News tidak dapat dibuka; diganti pencarian khusus situs \"news December 26 2026\" (URL bertanggal 2026/12/26)",
+   "popular": false
+  },
+  "bloomberg": {
+   "name": "Bloomberg",
+   "region": "world",
+   "via": "Halaman Asia tidak dapat dibuka; diganti satu pencarian khusus situs \"news December 26 2026\"; hanya URL bertanggal 2026-12-26 yang dipakai",
+   "popular": false
+  },
+  "nikkei": {
+   "name": "Nikkei Asia",
+   "region": "world",
+   "via": "Satu pencarian khusus situs \"news December 26 2026\"; judul tanpa tanggal di URL sehingga tidak ada yang dipakai",
+   "popular": false
+  },
+  "reuters": {
+   "name": "Reuters",
+   "region": "world",
+   "via": "Pencarian khusus situs ditolak oleh layanan pencarian (HTTP 400)",
+   "popular": false,
+   "failed": true
+  },
+  "ap": {
+   "name": "AP",
+   "region": "world",
+   "via": "Pencarian khusus situs ditolak oleh layanan pencarian (HTTP 400)",
+   "popular": false,
+   "failed": true
+  },
+  "bbc": {
+   "name": "BBC",
+   "region": "world",
+   "via": "Pencarian khusus situs ditolak oleh layanan pencarian (HTTP 400)",
+   "popular": false,
+   "failed": true
+  }
+ },
+ "popularLists": [],
+ "radar": [
+  {
+   "o": "Bisnis Indonesia",
+   "t": "Update Harga BBM di Seluruh SPBU, Berlaku 26 Desember 2026",
+   "u": "https://ekonomi.bisnis.com/read/20261226/44/2032168/update-harga-bbm-di-seluruh-spbu-berlaku-26-desember-2026"
+  },
+  {
+   "o": "Kontan",
+   "t": "PLN Teken 18 Kontrak Infrastruktur Listrik, Eksekusi RUPTL Mulai Diuji",
+   "u": "https://industri.kontan.co.id/news/pln-teken-18-kontrak-infrastruktur-listrik-eksekusi-ruptl-mulai-diuji"
+  },
+  {
+   "o": "Antara",
+   "t": "PLN hemat Rp8,3 miliar per tahun usai operasikan SUTT dan GI Tambu",
+   "u": "https://www.antaranews.com/berita/5938184/pln-hemat-rp83-miliar-per-tahun-usai-operasikan-sutt-dan-gi-tambu"
+  },
+  {
+   "o": "Kontan",
+   "t": "Virtus Ekspansi ke Bisnis Panel Surya, Bidik Pasar PLTS Komersial dan Industri",
+   "u": "https://industri.kontan.co.id/news/virtus-ekspansi-ke-bisnis-panel-surya-bidik-pasar-plts-komersial-dan-industri"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+   "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027"
+  }
+ ]
+}
